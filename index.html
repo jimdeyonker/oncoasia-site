@@ -240,20 +240,20 @@
           <p>Bernstein's 2027 list spans Hengrui, Innovent and Hansoh, with mazdutide and BRUKINSA in focus.</p>
           <div class="meta"><span class="src-chip">Investing.com · Yahoo Finance UK</span> · 2026-12-10</div>
         </article>
-<article class="card" data-cat="ipo">
-          <span class="cat-chip">IPO Watch · 科创板</span>
-          <h3><a href="story/sse-star-pipeline.html">IPO Radar: 新通药物's STAR Market bid draws scrutiny — over 98% of revenue via a single distributor</a></h3>
-          <div class="meta"><span class="src-chip cn zh">界面新闻 · 东方财富</span> · 2026-12-10</div>
+<article class="card" data-cat="markets">
+          <span class="cat-chip">Markets · 港股18A</span>
+          <h3><a href="story/xueqiu-18a.html">瑞博生物-B (06938.HK) surges over 12% on up-to-US$4.4bn siRNA deal with Sweden's Sobi</a></h3>
+          <div class="meta"><span class="src-chip cn zh">时代财经 · 东方财富</span> · 2026-12-10</div>
         </article>
 <article class="card" data-cat="policy">
           <span class="cat-chip green">Policy · CDE</span>
           <h3><a href="story/caixin-rwe.html">CDE issues guidance on using real-world evidence to expand pediatric indications for marketed drugs</a></h3>
           <div class="meta"><span class="src-chip cn zh">新浪财经 · 看点资讯</span> · 2026-12-10</div>
         </article>
-<article class="card" data-cat="markets">
-          <span class="cat-chip">Markets · 港股18A</span>
-          <h3><a href="story/xueqiu-18a.html">瑞博生物-B (06938.HK) surges over 12% on up-to-US$4.4bn siRNA deal with Sweden's Sobi</a></h3>
-          <div class="meta"><span class="src-chip cn zh">时代财经 · 东方财富</span> · 2026-12-10</div>
+<article class="card" data-cat="ipo">
+          <span class="cat-chip">IPO Watch · 科创板</span>
+          <h3><a href="story/sse-star-pipeline.html">IPO Radar: 新通药物's STAR Market bid draws scrutiny — over 98% of revenue via a single distributor</a></h3>
+          <div class="meta"><span class="src-chip cn zh">界面新闻 · 东方财富</span> · 2026-12-10</div>
         </article>
 <!-- /GEN:thirdparty -->
 </div>
@@ -1072,7 +1072,7 @@ loadDir(); setInterval(loadDir,60000);
 <div id="storyPage" hidden>
   <div class="sp-topbar">
     <div class="wrap sp-topbar-inner">
-      <a class="sp-back" href="#">← Back to front page · 返回首页</a>
+      <a class="sp-back" href="index.html">← Back to front page · 返回首页</a>
       <span>OncoAsia · Story view</span>
     </div>
   </div>
@@ -1501,7 +1501,7 @@ function storyHtml(id,notFound){
     h+='<div class="related"><h3>More from this thread</h3>';
     a.related.forEach(rid=>{
       const r=ARTICLES[rid]; if(!r) return;
-      h+='<a href="#story/'+rid+'">'+r.title+'<small>'+r.source+' · '+r.date+'</small></a>';
+      h+='<a href="story/'+rid+'.html">'+r.title+'<small>'+r.source+' · '+r.date+'</small></a>';
     });
     h+='</div>';
   }
