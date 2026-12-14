@@ -1,6 +1,7 @@
 // OncoAsia shared widget code: companies directory, live quotes, watchlist,
-// profile support and the Catalyst Call poll. Extracted from index.html;
-// each subsystem is try/catch-guarded so a page hosting only some widgets stays clean.
+// profile support and the Catalyst Call poll. Extracted from index.html.
+// One shared scope (subsystems reference each other's functions and data);
+// optional DOM hooks are null-guarded so a page hosting only some widgets stays clean.
 let toastTimer;
 function showToast(msg){
   const t=document.getElementById('toast');
@@ -149,9 +150,6 @@ renderCompanies();
 const coFilterEl=document.getElementById('coFilter');
 if(coFilterEl) coFilterEl.addEventListener('input',e=>filterCompanies(e.target.value));
 
-} catch (err) { console.warn('widget subsystem skipped:', err && err.message); }
-
-try {
 /* ---------- directory live quotes: CNBC delayed feed (HKEX/SSE/TSE/SGX; KRX not browser-accessible) ---------- */
 const MKT={HK:{cur:'HK$',dec:2},SH:{cur:'¥',dec:2},SZ:{cur:'¥',dec:2},KS:{cur:'₩',dec:0},KQ:{cur:'₩',dec:0},T:{cur:'¥',dec:0},SI:{cur:'S$',dec:2}};
 const DIRQ={};
@@ -201,9 +199,6 @@ async function loadDir(){
   renderDirQuotes();
 }
 
-} catch (err) { console.warn('widget subsystem skipped:', err && err.message); }
-
-try {
 /* ---------- watchlist / profile (localStorage, per-browser) ---------- */
 const WL_KEY='oncoasia_watchlist';
 function getWL(){ try{ const a=JSON.parse(localStorage.getItem(WL_KEY)); return Array.isArray(a)?a:[]; }catch(e){ return []; } }
@@ -258,9 +253,6 @@ function subscribeNews(){
   showToast("Subscribed — "+(freq==="weekly"?"weekly digest":"daily brief")+" to "+email+". Demo — no email is actually sent.");
 }
 
-} catch (err) { console.warn('widget subsystem skipped:', err && err.message); }
-
-try {
 /* ---------- profile: signup, newsletter prefs, Catalyst Call performance ---------- */
 const PKEY='oncoasia_profile';
 const CO_ALERTS=['9926.HK','1801.HK','9688.HK','6160.HK','9995.HK','600276.SH','1877.HK'];
@@ -296,7 +288,8 @@ function openProfileModal(){
   setTimeout(()=>{ const n=document.getElementById('pmName'); if(n)n.focus(); },50);
 }
 function closeProfileModal(){ const m=document.getElementById('profModal'); if(m)m.hidden=true; }
-document.getElementById('pmForm').addEventListener('submit',function(e){
+const pmFormEl=document.getElementById('pmForm');
+if(pmFormEl) pmFormEl.addEventListener('submit',function(e){
   e.preventDefault();
   const name=document.getElementById('pmName').value.trim();
   const email=document.getElementById('pmEmail').value.trim();
@@ -385,11 +378,14 @@ function renderNlBox(){
     ok.textContent="✓ Subscribed — "+(p.nl.freq==="weekly"?"weekly digest":"daily brief")+" to "+p.email+(nc?" + "+nc+" company alert"+(nc>1?"s":""):"")+((p.nl.watchlist&&wlN)?" + watchlist":"")+". Manage in your profile.";
   }
 }
-document.getElementById('pmCancel').addEventListener('click',closeProfileModal);
-document.getElementById('profModal').addEventListener('click',function(e){ if(e.target===this)closeProfileModal(); });
+const pmCancelEl=document.getElementById('pmCancel');
+if(pmCancelEl) pmCancelEl.addEventListener('click',closeProfileModal);
+const pmModalEl=document.getElementById('profModal');
+if(pmModalEl) pmModalEl.addEventListener('click',function(e){ if(e.target===this)closeProfileModal(); });
 document.addEventListener('keydown',function(e){ if(e.key==="Escape")closeProfileModal(); });
 window.oncoCallsChanged=function(){ renderProfPanel(); renderNlBox(); };
-document.getElementById('coGroups').addEventListener('click',e=>{
+const cgHostEl=document.getElementById('coGroups');
+if(cgHostEl) cgHostEl.addEventListener('click',e=>{
   const b=e.target.closest('.co-star'); if(b) toggleWL(b.dataset.tkr);
 });
 const wlHostEl=document.getElementById('wlList');
