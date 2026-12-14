@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jimdeyonker.github.io/oncoasia-site/sitemap.xml
+Sitemap: https://oncoasia.com/sitemap.xml
