@@ -7,7 +7,7 @@
 <meta name="description" content="Your starred companies with live delayed quotes.">
 <link rel="canonical" href="https://oncoasia.com/markets.html">
 <link rel="icon" type="image/svg+xml" href="assets/logos/logo1.svg">
-<link rel="stylesheet" href="assets/site.css?v=202612261659">
+<link rel="stylesheet" href="assets/site.css?v=202612262102">
 </head>
 <body>
 <nav class="mainnav">
@@ -27,9 +27,9 @@
       <li><a href="policy.html" data-en="Policy &amp; NMPA" data-zh="政策监管">Policy &amp; NMPA</a></li>
     </ul>
     <div class="nav-right">
-      <a class="nav-profile" href="index.html#profile" data-en="My Profile" data-zh="我的资料">My Profile<span id="wlCount" class="wl-badge" hidden>0</span></a>
-      <a class="nav-lang" href="#" data-en="中文" data-zh="EN">中文</a>
-      <div class="nav-search" title="Search">🔍</div>
+      <a class="nav-profile" href="#profile" data-en="My Profile" data-zh="我的资料">My Profile<span id="wlCount" class="wl-badge" hidden>0</span></a>
+      <a class="nav-lang" href="index.html" data-en="中文" data-zh="EN">中文</a>
+      <div class="nav-search" title="Search" onclick="var f=document.getElementById('coFilter'); if(f){f.scrollIntoView({block:'center'});f.focus();}else{location.href='companies.html';}">🔍</div>
     </div>
   </div>
 </nav>
@@ -46,6 +46,37 @@
 </section>
 <div id="coGroups" hidden></div>
 </main>
+<!-- profile signup modal -->
+<div class="modal-back" id="profModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+    <h3 id="pmTitle">Create your profile</h3>
+    <p class="modal-sub">Subscribe to the brief — stored in this browser, no account needed.</p>
+    <form id="pmForm" novalidate>
+      <label class="fld">Display name
+        <input type="text" id="pmName" maxlength="24" required placeholder="e.g. H. Zhang · Shanghai" autocomplete="nickname">
+      </label>
+      <label class="fld">Email
+        <input type="email" id="pmEmail" required placeholder="you@fund.com" autocomplete="email">
+      </label>
+      <fieldset>
+        <legend>OncoAsia Brief</legend>
+        <label class="opt"><input type="radio" name="pmFreq" value="daily" checked> Daily — 07:00 Beijing time</label>
+        <label class="opt"><input type="radio" name="pmFreq" value="weekly"> Weekly digest — Mondays</label>
+        <label class="opt"><input type="radio" name="pmFreq" value="none"> No newsletter</label>
+      </fieldset>
+      <fieldset>
+        <legend>Company-specific alerts</legend>
+        <div class="pm-co-grid" id="pmCos"></div>
+        <label class="opt"><input type="checkbox" id="pmWL"> Also alert me on my watchlist companies</label>
+      </fieldset>
+      <p class="modal-err" id="pmErr" hidden></p>
+      <div class="modal-actions">
+        <button type="button" class="btn ghost" id="pmCancel">Cancel</button>
+        <button type="submit" class="btn primary" id="pmSave">Create profile</button>
+      </div>
+    </form>
+  </div>
+</div>
 <div class="toast" id="toast"></div>
 <footer>
   <div class="wrap footer-grid">
@@ -70,5 +101,5 @@
     © 2026 OncoAsia. Market quotes: CNBC quote service (HKEX, SSE, TSE, SGX lines and global indices) — all delayed; KRX lines unavailable browser-side. Official releases link to company/exchange sources; the Akeso HARMONi-GI1 item uses the official release text (Oct 25, 2026), condensed. News items are summarized from their cited sources, with links to the originals.
   </div>
 </footer>
-<script src="assets/widgets.js?v=202612261659"></script>
+<script src="assets/widgets.js?v=202612262102"></script>
 </body></html>
