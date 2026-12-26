@@ -366,7 +366,7 @@
         <tr data-q="10"><td class="zh">信达生物 Innovent</td><td class="tkr">1801.HK</td><td><span class="mkt-badge">HKEX</span></td><td data-f="px">—</td><td data-f="pct">—</td><td>Oncology · IO</td><td><a href="https://en.innoventbio.com/InvestorsAndMedia/PressRelease" target="_blank" rel="noopener" class="out">innoventbio.com</a></td></tr>
         <tr data-q="11"><td class="zh">康方生物 Akeso</td><td class="tkr">9926.HK</td><td><span class="mkt-badge">HKEX</span></td><td data-f="px">—</td><td data-f="pct">—</td><td>Bispecifics · BTC</td><td><a href="https://www.akesobio.com/en/media/akeso-news/" target="_blank" rel="noopener" class="out">akesobio.com</a></td></tr>
         <tr data-q="12"><td class="zh">再鼎医药 Zai Lab</td><td class="tkr">9688.HK</td><td><span class="mkt-badge">HKEX</span></td><td data-f="px">—</td><td data-f="pct">—</td><td>Oncology · ADC</td><td><a href="https://www.zailaboratory.com/press/" target="_blank" rel="noopener" class="out">zailaboratory.com</a></td></tr>
-        <tr data-q="13"><td class="zh">科济药业 Keymed</td><td class="tkr">2171.HK</td><td><span class="mkt-badge">HKEX</span></td><td data-f="px">—</td><td data-f="pct">—</td><td>Cell therapy</td><td><a href="https://www.hkexnews.hk/latestnews/main/index.jhtml" target="_blank" rel="noopener" class="out">HKEXnews</a></td></tr>
+        <tr data-q="13"><td class="zh">科济药业 CARsgen</td><td class="tkr">2171.HK</td><td><span class="mkt-badge">HKEX</span></td><td data-f="px">—</td><td data-f="pct">—</td><td>Cell therapy</td><td><a href="https://www.carsgen.com/" target="_blank" rel="noopener" class="out">carsgen.com</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -476,7 +476,7 @@ const QUOTES=[
   {id:'1801-HK',cn:'信达生物',   en:'Innovent',   cur:'HK$',dec:2,px:92.85,   pct:2.09},
   {id:'9926-HK',cn:'康方生物',   en:'Akeso',      cur:'HK$',dec:2,px:88.20,   pct:0.17},
   {id:'9688-HK',cn:'再鼎医药',   en:'Zai Lab',    cur:'HK$',dec:2,px:19.59,   pct:1.24},
-  {id:'2171-HK',cn:'科济药业',   en:'Keymed',     cur:'HK$',dec:2,px:9.02,    pct:-0.33}
+  {id:'2171-HK',cn:'科济药业',   en:'CARsgen',    cur:'HK$',dec:2,px:9.02,    pct:-0.33}
 ];
 
 function fmtPx(q){ return q.cur + q.px.toLocaleString('en-US',{minimumFractionDigits:q.dec,maximumFractionDigits:q.dec}); }
@@ -600,6 +600,7 @@ document.getElementById('langToggle').addEventListener('click',()=>{
   document.querySelectorAll('[data-en]').forEach(el=>{ el.textContent=zhMode?el.dataset.zh:el.dataset.en; });
   showToast(zhMode?'中文界面已切换（示例：仅导航与栏目）':'Switched to English (demo: nav & section titles only)');
 });
+document.querySelector('.nav-lang').addEventListener('click',e=>{e.preventDefault();document.getElementById('langToggle').click();});
 document.getElementById('loadMore').addEventListener('click',()=>showToast('Demo — in production this fetches the next page of stories'));
 let toastTimer;
 function showToast(msg){
@@ -625,7 +626,7 @@ const COMPANIES=[
     {tkr:"6185.HK",en:"CanSino Biologics",loc:"康希诺",focus:"Vaccines (Ad5-vector)"},
     {tkr:"6160.HK",en:"BeOne Medicines (ex-BeiGene)",loc:"百济神州",focus:"Oncology (BRUKINSA)",site:"https://beonemedicines.com/"},
     {tkr:"9688.HK",en:"Zai Lab",loc:"再鼎医药",focus:"Oncology · ADC",site:"https://www.zailaboratory.com/"},
-    {tkr:"2171.HK",en:"Keymed Biosciences",loc:"科济药业",focus:"Cell therapy · CAR-T",site:"https://www.keymedbio.com/"}
+    {tkr:"2171.HK",en:"CARsgen Therapeutics",loc:"科济药业",focus:"Cell therapy · CAR-T",site:"https://www.carsgen.com/"}
   ]},
   {flag:"🇨🇳",mkt:"SSE STAR Market",zh:"科创板",note:"Shanghai",companies:[
     {tkr:"688235.SH",en:"BeOne Medicines (ex-BeiGene)",loc:"百济神州",focus:"Oncology (BRUKINSA)",site:"https://www.beigene.com.cn/"},
