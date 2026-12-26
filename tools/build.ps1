@@ -430,15 +430,13 @@ foreach ($hd in $hubDefs) {
   $genLog += ('hub ' + $hd.File + ': ' + $cards.Count + ' cards')
 }
 
-# --- widget pages: poll / companies / markets share assets/widgets.js ---
-$pollSec = [regex]::Match($raw, '(?s)<section class="wrap" id="poll">.*?</section>').Value
+# --- widget pages: companies / markets share assets/widgets.js ---
 $coSec = [regex]::Match($raw, '(?s)<section class="wrap companies-sec" id="companies">.*?</section>').Value
 $wlSec = [regex]::Match($raw, '(?s)<section class="wrap profile-sec" id="profile">.*?</section>').Value
 $wlSec = $wlSec.Replace('href="#companies"', 'href="companies.html"')
-if (-not $pollSec -or -not $coSec -or -not $wlSec) { throw 'widget section skeletons not found in index' }
+if (-not $coSec -or -not $wlSec) { throw 'widget section skeletons not found in index' }
 $navW = $navBlock.Replace('href="#profile"', 'href="index.html#profile"')
 $widgetDefs = @(
-  @{ File = 'poll.html';      Title = 'Catalyst Call';      Sub = 'Trial-outcome, approval and out-licensing calls — answer Yes or No and track your record.'; Sections = @($pollSec) },
   @{ File = 'companies.html'; Title = 'Public Companies';   Sub = 'Directory of China biotech and oncology listings with live delayed quotes and watchlist stars.'; Sections = @($coSec, $wlSec) },
   @{ File = 'markets.html';   Title = 'Markets · Watchlist'; Sub = 'Your starred companies with live delayed quotes.'; Sections = @($wlSec) }
 )
@@ -493,7 +491,7 @@ $static = [ordered]@{
     '<h1>Privacy Policy</h1>',
     '<p><em>Last updated: December 2026.</em></p>',
     '<h2>What we store</h2>',
-    '<p>OncoAsia does not run a user account system. The catalyst-call poll and the profile star counter are stored only in your own browser (localStorage); nothing is transmitted to a server.</p>',
+    '<p>OncoAsia does not run a user account system. Your profile, newsletter preferences and company watchlist are stored only in your own browser (localStorage); nothing is transmitted to a server.</p>',
     '<h2>Analytics and advertising</h2>',
     '<p>When analytics or advertising is enabled, a privacy consent choice will be presented first for visitors in regions that require it, and cookies will be used only as described at that point.</p>',
     '<h2>External links</h2>',
