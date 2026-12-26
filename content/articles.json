@@ -11699,5 +11699,41 @@
                                                               "akeso-harmoni-gi1",
                                                               "fierce-pd1vegf"
                                                           ]
-                                          }
+                                          },
+    "wire-62c16392dd":  {
+                            "eyebrow":  "Wire - Innovent Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "Puhe Biopharma: Innovent to Pay RMB 1.5 Billion in Cash",
+                            "source":  "Witfire",
+                            "sourceUrl":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b2ff256d9e24a858cf46679031cc0d3\u0026url=https%3a%2f%2fthewitfire.in%2fpuhe-biopharma-innovent-biologics-acquisition-rmb-1-5-billion-cash-100-percent-equity-ras-prmt5-mat2a-stat6-small-molecule-contingent-payments%2f\u0026c=14851284830685254392\u0026mkt=en-ca",
+                            "date":  "2026-12-26",
+                            "read":  "1 min",
+                            "dek":  "Puhe Biopharma will become a wholly owned Innovent unit for RMB 1.5 billion in cash plus later payments. Its RAS, PRMT5, MAT2A and STAT6 work moves across.",
+                            "body":  [
+                                         "Puhe Biopharma will become a wholly owned Innovent unit for RMB 1.5 billion in cash plus later payments. Its RAS, PRMT5, MAT2A and STAT6 work moves across.",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-8bc3e5682f":  {
+                            "eyebrow":  "Wire - Simcere Pharmaceutical",
+                            "sourceType":  "thirdparty",
+                            "title":  "Simcere Pharmaceutical Group Ltd",
+                            "source":  "Financial Times",
+                            "sourceUrl":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b2ff25665e34f1a8940a924974ed66b\u0026url=https%3a%2f%2fmarkets.ft.com%2fdata%2fequities%2ftearsheet%2fsummary%3fs%3d2096%3aHKG.HZ\u0026c=3596835466345507013\u0026mkt=en-ca",
+                            "date":  "2026-12-23",
+                            "read":  "1 min",
+                            "dek":  "Simcere Pharmaceutical Group Ltd is a company engaged in research and development, production and sales of drugs. The Company\u0027s main products are generic drugs, including Bicun used for central ...",
+                            "body":  [
+                                         "Simcere Pharmaceutical Group Ltd is a company engaged in research and development, production and sales of drugs. The Company\u0027s main products are generic drugs, including Bicun used for central ...",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        }
 }
