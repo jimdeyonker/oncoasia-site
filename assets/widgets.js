@@ -26,7 +26,7 @@ const COMPANIES=[
     {tkr:"6185.HK",en:"CanSino Biologics",loc:"康希诺",focus:"Vaccines (Ad5-vector)"},
     {tkr:"6160.HK",en:"BeOne Medicines (ex-BeiGene)",loc:"百济神州",focus:"Oncology (BRUKINSA)",site:"https://beonemedicines.com/"},
     {tkr:"9688.HK",en:"Zai Lab",loc:"再鼎医药",focus:"Oncology · ADC",site:"https://www.zailaboratory.com/"},
-    {tkr:"2171.HK",en:"Keymed Biosciences",loc:"科济药业",focus:"Cell therapy · CAR-T",site:"https://www.keymedbio.com/"}
+    {tkr:"2171.HK",en:"CARsgen Therapeutics",loc:"科济药业",focus:"Cell therapy · CAR-T",site:"https://www.carsgen.com/"}
   ]},
   {flag:"🇨🇳",mkt:"SSE STAR Market",zh:"科创板",note:"Shanghai",companies:[
     {tkr:"688235.SH",en:"BeOne Medicines (ex-BeiGene)",loc:"百济神州",focus:"Oncology (BRUKINSA)",site:"https://www.beigene.com.cn/"},
