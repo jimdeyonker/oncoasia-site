@@ -1,0 +1,16 @@
+# --- ephemeral run artifacts (never commit) ---
+logs/
+*.tmp
+*.lock
+
+# --- secrets: supplied via GitHub Actions secrets at runtime, never commit ---
+content/ga4-token.json
+content/ga4-client-secret.txt
+content/ga4-key.json
+content/github-deploy.txt
+content/oncoasia-*.json
+
+# --- derived popularity cache: refetched from GA4 on every run.
+#     build.ps1 tolerates its absence (falls back to recency + curation),
+#     and committing it would churn the history every cycle. ---
+content/analytics.json
