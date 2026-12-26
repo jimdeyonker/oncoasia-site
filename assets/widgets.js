@@ -153,6 +153,9 @@ if(coFilterEl) coFilterEl.addEventListener('input',e=>filterCompanies(e.target.v
 /* ---------- directory live quotes: CNBC delayed feed (HKEX/SSE/TSE/SGX; KRX not browser-accessible) ---------- */
 const MKT={HK:{cur:'HK$',dec:2},SH:{cur:'¥',dec:2},SZ:{cur:'¥',dec:2},KS:{cur:'₩',dec:0},KQ:{cur:'₩',dec:0},T:{cur:'¥',dec:0},SI:{cur:'S$',dec:2}};
 const DIRQ={};
+const CNBC_Q='https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=';
+function cnbcNum(s){ const n=parseFloat(String(s).replace(/,/g,'')); return isFinite(n)?n:null; }
+function cnbcPct(s){ if(s==null||s==='UNCH') return 0; const n=parseFloat(String(s).replace(/[^0-9.\-]/g,'')); return isFinite(n)?n:0; }
 COMPANIES.forEach(g=>g.companies.forEach(c=>{
   const p=c.tkr.split('.'), m=p[1], code=p[0];
   if(m==='HK') c._sl=code.replace(/^0+/,'')+'-HK';
@@ -188,6 +191,7 @@ async function loadDir(){
   if(!sls.length) return;
   try{
     const r=await fetch(CNBC_Q+encodeURIComponent(sls.join('|'))+'&output=json');
+    if(!r.ok) throw new Error('quote feed HTTP '+r.status);
     const j=await r.json();
     const rev={}; all.forEach(c=>{ if(c._sl) rev[c._sl]=c.tkr; });
     ((j.FormattedQuoteResult&&j.FormattedQuoteResult.FormattedQuote)||[]).forEach(q=>{
@@ -264,6 +268,7 @@ function profGet(){
 function profSave(p){ try{ localStorage.setItem(PKEY,JSON.stringify(p)); }catch(e){} }
 function openProfileModal(){
   const m=document.getElementById('profModal'); if(!m)return;
+  if(!document.getElementById('pmForm'))return;
   const p=profGet();
   document.getElementById('pmName').value=p.created?(p.name||""):"";
   document.getElementById('pmName').placeholder=p.created?"":"e.g. H. Zhang · Shanghai";
