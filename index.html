@@ -6,7 +6,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/logos/logo1.svg">
 <title>OncoAsia — China Biotech &amp; Oncology Market Watch</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%230b1f36'/%3E%3Cpath%20d='M10%2040h10l6-16%208%2028%206-18%204%206h10'%20fill='none'%20stroke='%23d92b2b'%20stroke-width='6'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=cc1">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3WLEHN8GK3"></script>
 <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-3WLEHN8GK3');</script>
@@ -170,22 +170,28 @@
     </div>
   </section>
 
-  <!-- ================= CATALYST POLL ================= -->
-  <section class="wrap" id="poll">
+  <!-- ================= COMPANY FOCUS ================= -->
+  <section class="wrap cc-sec" id="cc" aria-label="Covered company cards">
     <div class="section-head">
-      <h2 data-en="Catalyst Call" data-zh="催化剂投票">Catalyst Call</h2>
-      <span style="font-size:12px;color:var(--mut)">Trial-outcome, CN/US-approval and named-asset out-licensing calls · sample poll</span>
+      <h2 data-en="Company Focus" data-zh="公司聚焦">Company Focus</h2>
+      <div class="cc-ctrl">
+        <span class="cc-count" id="ccCount"></span>
+        <button class="tab" id="ccPrev" title="Previous">‹</button>
+        <button class="tab" id="ccNext" title="Next">›</button>
+        <button class="tab" id="ccPause">⏸ Pause</button>
+      </div>
     </div>
-    <p class="section-sub">Five catalyst calls — one in the next month, two in the next quarter, two within six months — spanning HKEX names and the US-listed Zai Lab (ZLAB) and BeOne (BGNE, ex-BeiGene): each a trial outcome, a CN/US approval or a named-asset out-licensing call with a void-by date, linked to its catalyst brief. Resolved calls are replaced by the next catalyst in the pool. Answer Yes or No on each call — a correct answer lands a ★ on your profile; Top Callers ranks everyone.</p>
-    <div class="prof-bar" id="profBar"></div>
-    <div class="poll-grid">
-      <div class="poll-card" id="pollCard" role="group" aria-label="Catalyst poll: answer Yes or No on whether each catalyst will hit"></div>
-      <aside class="lead-card" aria-label="Top Callers leaderboard">
-        <h3 class="lead-h">Top Callers <span>· leaderboard</span></h3>
-        <ol class="lead-list" id="leadList"></ol>
-        <p class="lead-note">★ = a correct Yes/No call on a catalyst. Sample callers; your row updates live.</p>
-      </aside>
+    <p class="section-sub">One card per covered Asian biotech — <b>market cap</b>, <b>delayed quote</b> with per-exchange market status, and the <b>next three catalysts</b> from recent filings. Cards rotate every <b>10 seconds, soonest catalyst first</b>. A catalyst <b>hit</b> pins its card for ≥ 48 hours (re-pinning on newer hits); two or more simultaneous hits trigger the <b>hype train</b>.</p>
+    <div class="cc-progress"><i id="ccProg"></i></div>
+    <div class="cc-hype" id="ccHype" hidden><span class="cc-hype-dot"></span><span id="ccHypeTxt"></span><span class="cc-hype-dot"></span></div>
+    <div class="cc-pin-row" id="ccPinRow" hidden></div>
+    <div class="cc-row" id="ccRow">
+      <div class="cc-pin-slot" id="ccPinSlot" hidden></div>
+      <div class="cc-view" id="ccView"><div class="cc-track" id="ccTrack"></div></div>
     </div>
+    <div class="cc-dots" id="ccDots"></div>
+    <div class="cc-chips" id="ccChips" aria-label="Jump to company"></div>
+    <p class="cc-note" id="ccNote"></p>
   </section>
 
   <!-- ================= MAIN + SIDEBAR ================= -->
@@ -386,7 +392,7 @@
     <h2>My Profile <span class="zh" style="font-weight:400;color:var(--mut);font-size:14px">· 我的资料</span> &amp; Watchlist</h2>
     <span style="font-size:12px;color:var(--mut)" id="wlMeta"></span>
   </div>
-  <p class="section-sub">Create a profile to subscribe to the OncoAsia Brief — daily, weekly, or company-specific alerts — and track your performance on Catalyst Calls. Everything is stored in this browser; no account needed. Star a company in the directory above and it lands on your watchlist, prioritized at the top of every brief.</p>
+  <p class="section-sub">Create a profile to subscribe to the OncoAsia Brief — daily, weekly, or company-specific alerts. Everything is stored in this browser; no account needed. Star a company in the directory above and it lands on your watchlist, prioritized at the top of every brief.</p>
   <div class="pf-card" id="profPanel"></div>
   <div id="wlList"></div>
   <p class="co-empty" id="wlEmpty">Nothing starred yet. Open <a href="#companies">Public Companies</a> and tap ☆ beside any company to track it here with live quotes.</p>
@@ -421,7 +427,7 @@
 <div class="modal-back" id="profModal" hidden>
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
     <h3 id="pmTitle">Create your profile</h3>
-    <p class="modal-sub">Subscribe to the brief and track your Catalyst Call record — stored in this browser, no account needed.</p>
+    <p class="modal-sub">Subscribe to the brief — stored in this browser, no account needed.</p>
     <form id="pmForm" novalidate>
       <label class="fld">Display name
         <input type="text" id="pmName" maxlength="24" required placeholder="e.g. H. Zhang · Shanghai" autocomplete="nickname">
@@ -846,7 +852,7 @@ function subscribeNews(){
   showToast("Subscribed — "+(freq==="weekly"?"weekly digest":"daily brief")+" to "+email+". Demo — no email is actually sent.");
 }
 
-/* ---------- profile: signup, newsletter prefs, Catalyst Call performance ---------- */
+/* ---------- profile: signup, newsletter prefs ---------- */
 const PKEY='oncoasia_profile';
 const CO_ALERTS=['9926.HK','1801.HK','9688.HK','6160.HK','9995.HK','600276.SH','1877.HK'];
 function profGet(){
@@ -913,44 +919,21 @@ function renderProfPanel(){
   const host=document.getElementById('profPanel'); if(!host)return;
   const p=profGet();
   if(!p.created){
-    host.innerHTML='<div class="pf-top"><div><span class="pf-name">'+(p.name||"Guest")+'</span> <span class="pf-mail">· guest profile — your Catalyst Call record is tracked, but nothing is subscribed yet</span></div>'+
+    host.innerHTML='<div class="pf-top"><div><span class="pf-name">'+(p.name||"Guest")+'</span> <span class="pf-mail">· guest profile — nothing is subscribed yet</span></div>'+
       '<button type="button" class="btn primary pf-edit" id="pfCreate">Create profile →</button></div>'+
-      '<p class="pf-blurb">Create a profile to subscribe to the OncoAsia Brief — <b>daily</b>, <b>weekly</b>, or <b>company-specific</b> alerts — and keep a running record of your Catalyst Calls: every Yes/No call, its outcome, and your ★ record. Stored in this browser, no account needed.</p>';
+      '<p class="pf-blurb">Create a profile to subscribe to the OncoAsia Brief — <b>daily</b>, <b>weekly</b>, or <b>company-specific</b> alerts. Stored in this browser, no account needed.</p>';
     const b=document.getElementById('pfCreate'); if(b)b.onclick=openProfileModal;
     return;
   }
-  const calls=Array.isArray(p.calls)?p.calls:[];
-  let res=0,ok=0;
-  calls.forEach(c=>{ if(c.st==="hit"||c.st==="miss"){ res++; if((c.call==="yes")===(c.st==="hit"))ok++; } });
-  const pend=calls.length-res;
-  const acc=res?Math.round(ok/res*100)+"%":"—";
   const nl=p.nl||{};
   const cos=(Array.isArray(nl.companies)?nl.companies:[]).map(t=>{ const f=coFind(t); return f?f.c.en:t; });
   const freqTxt=nl.freq==="weekly"?"Weekly digest · Mondays":(nl.freq==="daily"?"Daily brief · 07:00 Beijing":"Not subscribed");
   const wlN=getWL().length;
   const since=p.joined?new Date(p.joined).toLocaleDateString("en-GB",{year:"numeric",month:"short",day:"numeric"}):"";
-  let hist="";
-  if(calls.length){
-    hist='<div class="pf-hist"><h4>Catalyst Call record</h4>'+calls.map(c=>{
-      const yes=c.call==="yes";
-      const out=c.st==="pending"
-        ?'<span class="pf-out pend">Pending'+(c.win?" · "+c.win:"")+'</span>'
-        :(c.st==="hit"
-          ?'<span class="pf-out '+(yes?"ok":"bad")+'">★ HIT — your '+(yes?"YES":"NO")+' call was '+(yes?"correct":"wrong")+'</span>'
-          :'<span class="pf-out '+(yes?"bad":"ok")+'">MISS — your '+(yes?"YES":"NO")+' call was '+(yes?"wrong":"correct")+'</span>');
-      return '<div class="pf-row"><span class="co">'+c.co+'</span><span class="pf-callchip '+(yes?"cy":"cn")+'">'+(yes?"YES":"NO")+'</span>'+out+'</div>';
-    }).join('')+'</div>';
-  }
   host.innerHTML=
     '<div class="pf-top"><div><span class="pf-name">'+p.name+'</span>'+(p.email?' <span class="pf-mail">'+p.email+'</span>':'')+(since?'<div class="pf-since">Profile created '+since+' · stored in this browser</div>':'')+'</div>'+
     '<button type="button" class="btn ghost pf-edit" id="pfEdit">Edit profile</button></div>'+
-    '<div class="pf-nl"><b>Newsletter:</b> '+freqTxt+(cos.length?" · company alerts: "+cos.join(", "):"")+((nl.watchlist&&wlN)?" · watchlist companies ("+wlN+")":"")+'</div>'+
-    '<div class="pf-stats">'+
-      '<div class="pf-stat star"><b>★ '+p.stars+'</b><span>Stars earned</span></div>'+
-      '<div class="pf-stat"><b>'+p.misses+'</b><span>Wrong calls</span></div>'+
-      '<div class="pf-stat"><b>'+acc+'</b><span>Accuracy</span></div>'+
-      '<div class="pf-stat"><b>'+calls.length+'</b><span>Calls made'+(pend?" · "+pend+" pending":"")+'</span></div>'+
-    '</div>'+hist;
+    '<div class="pf-nl"><b>Newsletter:</b> '+freqTxt+(cos.length?" · company alerts: "+cos.join(", "):"")+((nl.watchlist&&wlN)?" · watchlist companies ("+wlN+")":"")+'</div>';
   const eb=document.getElementById('pfEdit'); if(eb)eb.onclick=openProfileModal;
 }
 function renderNlBox(){
@@ -1493,168 +1476,213 @@ route();
 })();
 </script>
 <script>
-/* Catalyst Call poll + caller profile stars + Top Callers leaderboard */
+/* ================= Company Focus cards =================
+   One card per covered Asian biotech: total market cap, last/delayed stock quote with a
+   per-exchange OPEN/CLOSED market-status chip, and the next three catalysts from recent
+   filings. Cards rotate every 10s, soonest catalyst first; a catalyst hit pins that card to
+   the front page for >= 48h (a newer hit re-pins it); two or more simultaneous hits raise the
+   hype-train banner and show all pinned cards together.
+   Wrapped in an IIFE: the page's main script already declares CNBC_Q / fmtPx / loadQuotes at
+   top level, and re-declaring those consts here would be a SyntaxError.
+   Catalyst dates + the pinned example are illustrative until the filings-ingest backend lands
+   (auto-extract from HKEXnews / SSE / CNINFO with a 2-agent accuracy review). */
 (function(){
-  /* Catalyst pool: 5 active calls — window coverage of next month / next quarter / within
-     6 months, spanning HKEX names and US-listed Zai Lab (ZLAB) and BeOne (BGNE, ex-BeiGene)
-     — plus 2 reserve catalysts. When an active call resolves (hit, or void at its deadline)
-     it is replaced by the next reserve catalyst. */
-  var POOL=[
-    {co:"Akeso Biologics 康方生物",tick:"HKEX: 9926.HK",win:"next month",wo:1,cat:"CN approval: NMPA priority-review decision on ivonescimab + chemo in first-line biliary tract cancer, after the Phase III HARMONi-GI1 overall-survival win — decision by 11 Jan 2027 or the call is void.",v:186,vy:131,vn:55,st:"pending",res:"NMPA decision expected by 11 Jan 2027",lnk:"story/akeso-harmoni-gi1.html",out:"hit"},
-    {co:"Innovent Biologics 信达生物",tick:"HKEX: 1801.HK",win:"next quarter",wo:2,cat:"Named-asset out-licensing: Innovent's IBI363 (PD-1/VEGF) lands at an MNC — first signed deal by 31 Mar 2027 or the call is void.",v:121,vy:74,vn:47,st:"pending",res:"first signed IBI363 deal expected by 31 Mar 2027",lnk:"story/fierce-pd1vegf.html",out:"hit"},
-    {co:"Zai Lab 再鼎医药",tick:"Nasdaq: ZLAB · HKEX: 9688.HK",win:"next quarter",wo:3,cat:"Clinical outcome: Zoci (zocilurtatug pelitecan, DLL3 ADC) Phase 1/2 neuroendocrine-carcinoma expansion — ORR confirmed in updated analysis by 28 Feb 2027, following the FDA orphan-drug designation.",v:104,vy:69,vn:35,st:"pending",res:"updated analysis expected by 28 Feb 2027",lnk:"story/zailab-zoci.html",out:"hit"},
-    {co:"BeOne Medicines 百济神州 (ex-BeiGene)",tick:"Nasdaq: BGNE · HKEX: 6160.HK",win:"within 6 months",wo:4,cat:"US approval: FDA decision on a new BRUKINSA (zanubrutinib) indication — US decision by 30 Jun 2027 or the call is void.",v:96,vy:41,vn:55,st:"pending",res:"FDA decision expected by 30 Jun 2027",lnk:"story/fda-foreign-clinical-data.html",out:"miss"},
-    {co:"RemeGen 荣昌生物",tick:"HKEX: 9995.HK",win:"within 6 months",wo:5,cat:"CN approval or named-asset out-licensing: Aidixi (disitamab vedotin) HER2 urothelial-cancer expansion — approval or signed deal by 30 Jun 2027 or the call is void.",v:143,vy:66,vn:77,st:"pending",res:"decision or signed deal expected by 30 Jun 2027",lnk:"story/wuxi-fresenius-adc.html",out:"miss"},
-    {co:"Akeso Biologics 康方生物",tick:"HKEX: 9926.HK",win:"next quarter",wo:6,cat:"Clinical outcome: HARMONi-6 updated Phase III analysis confirms the PFS win for ivonescimab + chemo in 1L squamous NSCLC — readout by 28 Feb 2027.",v:97,vy:60,vn:37,st:"pending",res:"readout expected by 28 Feb 2027",lnk:"story/akeso-harmoni-gi1.html",out:"hit"},
-    {co:"RemeGen 荣昌生物",tick:"HKEX: 9995.HK",win:"within 6 months",wo:7,cat:"US approval: FDA decision on Aidixi (disitamab vedotin) in HER2 urothelial cancer — US decision by 30 Jun 2027 or the call is void.",v:88,vy:39,vn:49,st:"pending",res:"FDA decision expected by 30 Jun 2027",lnk:"story/wuxi-fresenius-adc.html",out:"miss"}
-  ];
-  var SAMPLE=[
-    {n:"H. Zhang · Shanghai",s:14,m:3},
-    {n:"M. Tanaka · Tokyo",s:11,m:5},
-    {n:"P. Silva · Hong Kong",s:9,m:2},
-    {n:"A. Iyer · Mumbai",s:7,m:4},
-    {n:"K. Park · Seoul",s:5,m:6}
-  ];
-  var card=document.getElementById("pollCard");
-  var profBar=document.getElementById("profBar");
-  var leadList=document.getElementById("leadList");
-  if(!card||!profBar||!leadList)return;
-  var VKEY="oncoasia_poll_vote",PKEY="oncoasia_profile",RKEY="oncoasia_poll_pool";
-  var active=[0,1,2,3,4],resolved={};
+/* ================= data: covered companies =================
+   px/pct/mc = baked fallbacks fetched 2026-12-26 from the CNBC feed; refreshed live below.
+   next = date of the soonest catalyst (drives the "soonest first" rotation order).
+   st:'late' = expected date passed without confirmation -> kept and tagged delayed/awaiting. */
+const CO=[
+ {id:'688235.SS',en:'BeOne Medicines',zh:'百济神州',tkr:'SSE STAR 688235',mono:'BG',color:'#7048b6',cur:'¥',dec:2,px:272.00,pct:-0.97,mc:'419.5B',next:'2027-02-15',
+  cats:[{w:'Feb 2027',t:'fin',l:'RESULTS',x:'Q4 & FY2026 results — SSE + Nasdaq (BGNE) filing',s:'SSE / Nasdaq'},
+        {w:'H1 2027',t:'appr',l:'APPROVAL',x:'FDA / EMA decisions — zanubrutinib combination label expansions (CLL, Waldenström)',s:'company IR'},
+        {w:'2027',t:'data',l:'DATA',x:'tislelizumab Phase III updates (1L HCC, ESCC) + pipeline ADC data',s:'company IR'}]},
+ {id:'600276.SS',en:'Hengrui Pharma',zh:'恒瑞医药',tkr:'SSE 600276',mono:'HR',color:'#0e2a47',cur:'¥',dec:2,px:43.22,pct:-1.50,mc:'286.9B',next:'2027-03-10',
+  cats:[{w:'Mar 2027',t:'fin',l:'RESULTS',x:'FY2026 annual results + 2027 R&D pipeline guidance',s:'SSE filing'},
+        {w:'H1 2027',t:'data',l:'DATA',x:'HRS-9531 (GIP/GLP-1 dual agonist) Phase III topline data',s:'company IR'},
+        {w:'2027',t:'appr',l:'APPROVAL',x:'NMPA decisions — HRS-5346 oral Lp(a) programme + new BLA filings',s:'CNINFO / SSE'}]},
+ {id:'2269-HK',en:'WuXi Biologics',zh:'药明生物',tkr:'HKEX 2269',mono:'WX',color:'#15803d',cur:'HK$',dec:2,px:52.50,pct:3.65,mc:'216.2B',next:'2027-03-22',
+  cats:[{w:'Mar 2027',t:'fin',l:'RESULTS',x:'FY2026 results + 2027 revenue & capex guidance',s:'HKEXnews'},
+        {w:'Rolling',t:'mile',l:'MILESTONE',x:'New large-molecule / peptide (TIDES) capacity & contract-win disclosures',s:'HKEXnews'},
+        {w:'2027',t:'mile',l:'MILESTONE',x:'Backlog conversion & global capacity utilisation update',s:'company IR'}]},
+ {id:'1801-HK',en:'Innovent Biologics',zh:'信达生物',tkr:'HKEX 1801',mono:'IN',color:'#1a56db',cur:'HK$',dec:2,px:85.35,pct:0.71,mc:'149.2B',next:'2026-12-01',
+  cats:[{w:'Dec 2026',st:'late',t:'data',l:'DATA',x:'Mazdutide China obesity Phase III interim — expected date passed; awaiting company confirmation',s:'HKEXnews'},
+        {w:'2027',t:'data',l:'DATA',x:'IBI363 (IL-2) combination data updates — ASCO / ESMO 2027',s:'company IR'},
+        {w:'Mar 2027',t:'fin',l:'RESULTS',x:'FY2026 results + Ollin Biosciences (ophthalmology) integration update',s:'HKEXnews'}]},
+ {id:'688506.SS',en:'Baili Tianheng',zh:'百利天恒',tkr:'SSE STAR 688506',mono:'BL',color:'#4338ca',cur:'¥',dec:2,px:229.40,pct:-2.79,mc:'94.7B',next:'2027-04-12',
+  cats:[{w:'2027',t:'data',l:'DATA',x:'BL-B01D1 (EGFR×HER3 ADC) Phase III toplines with BMS — multiple indications',s:'SSE filing'},
+        {w:'Rolling',t:'mile',l:'MILESTONE',x:'BMS development & regulatory milestone payments (co-development deal)',s:'SSE filings'},
+        {w:'Apr 2027',t:'fin',l:'RESULTS',x:'FY2026 annual results',s:'SSE filing'}]},
+ {id:'9926-HK',en:'Akeso',zh:'康方生物',tkr:'HKEX 9926',mono:'AK',color:'#b91c1c',cur:'HK$',dec:2,px:82.15,pct:0.61,mc:'77.3B',next:'2027-03-05',
+  cats:[{w:'H1 2027',t:'appr',l:'APPROVAL',x:'NMPA approval decision — ivonescimab + chemo 1L biliary tract cancer (HARMONi-GI1 sNDA, priority review)',s:'HKEXnews'},
+        {w:'2027',t:'data',l:'DATA',x:'HARMONi-6 (1L esophageal squamous) OS update + global Phase III start',s:'HKEXnews'},
+        {w:'Mar 2027',t:'fin',l:'RESULTS',x:'FY2026 annual results',s:'HKEXnews'}]},
+ {id:'688331.SS',en:'RemeGen',zh:'荣昌生物',tkr:'SSE STAR 688331',mono:'RG',color:'#be185d',cur:'¥',dec:2,px:90.16,pct:-2.41,mc:'50.9B',next:'2027-04-20',
+  cats:[{w:'2027',t:'appr',l:'APPROVAL',x:'Disitamab vedotin (RC48) US regulatory / Phase III update — HER2 urothelial & gastric',s:'company IR'},
+        {w:'H1 2027',t:'data',l:'DATA',x:'Telitacicept Phase III readouts (lupus nephritis, Sjögren\u2019s)',s:'company IR'},
+        {w:'Apr 2027',t:'fin',l:'RESULTS',x:'FY2026 annual results',s:'SSE filing'}]},
+ {id:'688180.SS',en:'Junshi Biosciences',zh:'君实生物',tkr:'SSE STAR 688180',mono:'JS',color:'#b45309',cur:'¥',dec:2,px:25.16,pct:-3.34,mc:'25.8B',next:'2027-04-08',
+  cats:[{w:'H1 2027',t:'appr',l:'APPROVAL',x:'Toripalimab new-indication NMPA decisions (1L NSCLC combinations, NPC)',s:'CNINFO / SSE'},
+        {w:'2027',t:'data',l:'DATA',x:'Pipeline milestones — JS207 / JS213 IND-stage updates',s:'SSE filings'},
+        {w:'Apr 2027',t:'fin',l:'RESULTS',x:'FY2026 annual results',s:'SSE filing'}]},
+ /* ---- pinned example: catalyst hit 26h ago -> card stays on the front page >= 48h ---- */
+ {id:'9688-HK',en:'Zai Lab',zh:'再鼎医药',tkr:'HKEX 9688',mono:'ZL',color:'#0f766e',cur:'HK$',dec:2,px:18.90,pct:1.45,mc:'23.8B',next:'2027-02-20',
+  pin:{hoursAgo:26,event:'FDA orphan drug designation — Zoci (zocilurtatug pelitecan, DLL3 ADC) for neuroendocrine carcinomas',src:'Zai Lab IR · Nasdaq filing'},
+  cats:[{w:'2027',t:'data',l:'DATA',x:'Zoci (DLL3 ADC) Phase III initiation / first-patient-dosed update',s:'company IR'},
+        {w:'H1 2027',t:'data',l:'DATA',x:'Orilvimab (anti-CD47) Phase 2 combination data',s:'company IR'},
+        {w:'Feb 2027',t:'fin',l:'RESULTS',x:'FY2026 results — HKEX + Nasdaq (ZLAB) filing',s:'HKEXnews'}]},
+ {id:'2171-HK',en:'CARsgen Therapeutics',zh:'科济药业',tkr:'HKEX 2171',mono:'CS',color:'#0369a1',cur:'HK$',dec:2,px:8.89,pct:0.79,mc:'5.3B',next:'2027-03-28',
+  cats:[{w:'2027',t:'appr',l:'APPROVAL',x:'Relma-cel (CT053, BCMA CAR-T) global registration — US BLA timeline update',s:'HKEXnews'},
+        {w:'H1 2027',t:'data',l:'DATA',x:'CT041 (CLDN18.2 CAR-T) Phase 1/2 data update — gastroesophageal cancer',s:'HKEXnews'},
+        {w:'Mar 2027',t:'fin',l:'RESULTS',x:'FY2026 annual results',s:'HKEXnews'}]}
+];
+
+/* ORDER/PINS/ROT are computed by rebuild(): soonest-catalyst-first; pinned cards excluded from rotation */
+
+/* ================= helpers ================= */
+const $=id=>document.getElementById(id);
+function fmtPx(c){return c.cur+c.px.toLocaleString('en-US',{minimumFractionDigits:c.dec,maximumFractionDigits:c.dec});}
+function chgHtml(pct){
+  if(pct>0)return '<span class="up">▲ +'+pct.toFixed(2)+'%</span>';
+  if(pct<0)return '<span class="down">▼ −'+Math.abs(pct).toFixed(2)+'%</span>';
+  return '<span class="flat">— 0.00%</span>';
+}
+function fmtMc(s){const m=String(s).trim().match(/^([\d,.]+)\s*([BMT])?$/i);return m?(parseFloat(m[1].replace(/,/g,''))).toFixed(1)+(m[2]||'').toUpperCase():s;}
+function hitDate(c){return new Date(Date.now()-c.pin.hoursAgo*3600e3);}
+function fmtDay(d){return d.toLocaleDateString('en-US',{month:'short',day:'numeric'});}
+
+/* per-exchange trading hours (local time; weekends closed. Production adds exchange holidays.) */
+const EXH={HKEX:{tz:'Asia/Hong_Kong',a:'09:30',b:'12:00',c:'13:00',d:'16:00'},STAR:{tz:'Asia/Shanghai',a:'09:30',b:'11:30',c:'13:00',d:'15:00'},SSE:{tz:'Asia/Shanghai',a:'09:30',b:'11:30',c:'13:00',d:'15:00'},NASDAQ:{tz:'America/New_York',a:'09:30',b:null,c:null,d:'16:00'}};
+function exchOf(c){const t=c.tkr;return t.indexOf('HKEX')===0?'HKEX':t.indexOf('SSE STAR')===0?'STAR':t.indexOf('SSE')===0?'SSE':'NASDAQ';}
+function mktOpen(c){const e=EXH[exchOf(c)],now=new Date();const wd=now.toLocaleDateString('en-US',{timeZone:e.tz,weekday:'short'});if(wd==='Sat'||wd==='Sun')return false;const hm=now.toLocaleTimeString('en-GB',{timeZone:e.tz,hour:'2-digit',minute:'2-digit'});return e.b?(hm>=e.a&&hm<=e.b)||(hm>=e.c&&hm<=e.d):hm>=e.a&&hm<=e.d;}
+function paintMkt(){document.querySelectorAll('#cc .cc-card').forEach(el=>{const c=CO.find(x=>x.id===el.dataset.sym),m=el.querySelector('[data-f="mkt"]');if(!c||!m)return;const open=mktOpen(c);m.className='cc-mkt '+(open?'open':'closed');m.innerHTML='<span class="cc-mkt-dot"></span>'+exchOf(c)+' · '+(open?'OPEN':'CLOSED');});}
+
+/* ================= cards =================
+   Layout: [pinned card (fixed slot, if any)] + [rotating viewport].
+   Only the NON-pinned cards rotate, so a hit catalyst's card stays on
+   the front page (min 48h) while the rest cycle behind it. */
+let start=0,paused=false,hoverPause=false;const GAP=16,MS=10000; /* 10s rotation cadence */
+let ORDER=[],PINS=[],PIN=null,ROT=[];
+function rebuild(){ORDER=CO.slice().sort((a,b)=>((a.next||'9999-99')<(b.next||'9999-99'))?-1:1);PINS=ORDER.filter(c=>c.pin);PIN=PINS[0]||null;ROT=ORDER.filter(c=>!c.pin);start=0;renderCards();paintAll();restartProg();}
+function perView(){const w=window.innerWidth;return w>=1000?3:(w>=640?2:1);}
+function geom(){const mob=window.innerWidth<640;const rotPv=mob?1:perView()-(PIN&&PINS.length<2?1:0);return{mob,rotPv:Math.max(1,rotPv)};}
+function maxStart(){return Math.max(0,ROT.length-geom().rotPv);}
+function cardHtml(c){
+  const pinned=!!c.pin;
+  let h='<article class="cc-card'+(pinned?' pinned':'')+'" data-sym="'+c.id+'" aria-label="'+c.en+' card">';
+  if(pinned)h+='<div class="cc-ribbon">📌 CATALYST HIT · PINNED ≥ 48H</div>';
+  h+='<div class="cc-head"><div class="cc-mono" style="background:'+c.color+'">'+c.mono+'</div>'
+   +'<div class="cc-names"><b>'+c.en+'</b><small class="zh">'+c.zh+'</small></div>'
+   +'<span class="cc-tkr">'+c.tkr+'</span><span class="cc-mkt" data-f="mkt"></span></div>';
+  h+='<div class="cc-stats"><div class="cc-stat"><label>Market cap · 市值</label><b data-f="mc">'+c.cur+c.mc+'</b></div>'
+   +'<div class="cc-stat"><label>Quote · delayed</label><b data-f="px">'+fmtPx(c)+'</b>'
+   +'<span class="cc-chg" data-f="chg">'+chgHtml(c.pct)+'</span></div></div>';
+  if(pinned){const hd=hitDate(c);
+    h+='<div class="cc-hit">✓ <b>Hit '+fmtDay(hd)+':</b> '+c.pin.event+'<span class="cc-hitsrc">source: '+c.pin.src+' — detected by ingest, pins this card to the front page</span></div>';}
+  h+='<div class="cc-cats-h">Next 3 catalysts <span>· from recent filings</span></div><div class="cc-cats">';
+  c.cats.forEach(k=>{h+='<div class="cc-cat"><div class="cc-cat-top"><span class="cc-when">'+k.w+'</span>'
+    +'<span class="cc-type t-'+k.t+'">'+k.l+'</span>'+(k.st==='late'?'<span class="cc-type t-late">⏳ DELAYED · AWAITING</span>':'')+'<span class="cc-src">'+k.s+'</span></div>'
+    +'<div class="cc-txt">'+k.x+'</div></div>';});
+  h+='</div>';
+  if(pinned){const hLeft=Math.max(0,Math.ceil((hitDate(c).getTime()+48*3600e3-Date.now())/3600e3));
+    h+='<div class="cc-pinfoot">📌 Front-page pin expires in ~'+hLeft+'h — minimum 48h from hit; a newer hit re-pins the card. Then it returns to rotation.</div>';}
+  return h+'</article>';
+}
+function chipHtml(c,pinned){
+  return '<span class="cc-cmono" style="background:'+c.color+'">'+c.mono+'</span>'+(pinned?'📌 ':'')+c.en+' '
+    +'<span class="cc-cpx '+(c.pct>0?'up':c.pct<0?'down':'flat')+'">'+(c.pct>0?'▲':c.pct<0?'▼':'—')+Math.abs(c.pct).toFixed(2)+'%</span>';
+}
+function renderCards(){
+  const slot=$('ccPinSlot'),track=$('ccTrack'),pinRow=$('ccPinRow'),hype=$('ccHype');const multi=PINS.length>=2;
+  if(multi){hype.hidden=false;$('ccHypeTxt').textContent='CATALYST CALL HYPE TRAIN IN PROGRESS! — '+PINS.length+' catalyst hits pinned: '+PINS.map(p=>p.en).join(' · ');slot.hidden=true;slot.innerHTML='';pinRow.hidden=false;pinRow.innerHTML=PINS.map(cardHtml).join('');}
+  else{hype.hidden=true;$('ccHypeTxt').textContent='';pinRow.hidden=true;pinRow.innerHTML='';
+    if(PIN){slot.hidden=false;slot.innerHTML=cardHtml(PIN);}else{slot.hidden=true;slot.innerHTML='';}}
+  track.innerHTML=ROT.map(cardHtml).join('');
+  layout();
+}
+function layout(){
+  const g=geom(),row=$('ccRow'),slot=$('ccPinSlot'),track=$('ccTrack');
+  const rowW=row.clientWidth;const multi=PINS.length>=2;
+  const slotW=PIN&&!multi&&!g.mob?(rowW-GAP*(perView()-1))/perView():rowW;
+  if(PIN&&!multi){slot.style.width=slotW+'px';if(slot.firstElementChild)slot.firstElementChild.style.width='100%';}
+  const viewW=PIN&&!multi&&!g.mob?rowW-slotW-GAP:rowW;
+  const cw=(viewW-GAP*(g.rotPv-1))/g.rotPv;
+  Array.prototype.forEach.call(track.children,el=>{el.style.width=cw+'px';});
+  const ms=maxStart();if(start>ms)start=ms;
+  track.style.transform='translateX('+(-start*(cw+GAP))+'px)';
+  renderCount(g);renderDots();renderChips(g);
+}
+function renderCount(g){
+  const a=Math.min(start+1,ROT.length),b=Math.min(start+g.rotPv,ROT.length);
+  $('ccCount').textContent=(PINS.length>1?'🚂 '+PINS.length+' pinned · ':PIN?'📌 pinned · ':'')+'rotating '+a+'–'+b+' of '+ROT.length;
+}
+function renderDots(){
+  const d=$('ccDots');d.innerHTML='';
+  ROT.forEach((c,i)=>{const b=document.createElement('button');
+    if(i===start)b.className='on';b.title=c.en;
+    b.onclick=()=>{start=Math.min(i,maxStart());layout();restartProg();};
+    d.appendChild(b);});
+}
+function renderChips(g){
+  const w=$('ccChips');w.innerHTML='';
+  PINS.forEach(p=>{const b=document.createElement('button');b.className='cc-chip on';
+    b.title='Pinned — catalyst hit; stays on the front page ≥ 48h (re-pins on a newer hit)';
+    b.innerHTML=chipHtml(p,true);
+    b.onclick=()=>(PINS.length>=2?$('ccPinRow'):$('ccPinSlot')).scrollIntoView({behavior:'smooth',block:'center'});
+    w.appendChild(b);});
+  ROT.forEach((c,i)=>{const b=document.createElement('button');
+    b.className='cc-chip'+(i>=start&&i<start+g.rotPv?' on':'');
+    b.innerHTML=chipHtml(c,false);
+    b.onclick=()=>{start=Math.min(i,maxStart());layout();restartProg();};
+    w.appendChild(b);});
+}
+function restartProg(){const p=$('ccProg');p.style.animation='none';void p.offsetWidth;
+  p.style.animation='ccfill '+MS+'ms linear forwards';p.style.animationPlayState=(paused||hoverPause)?'paused':'running';}
+function tick(){if(paused||hoverPause||document.hidden)return;
+  start=start>=maxStart()?0:start+1;layout();restartProg();}
+function setPaused(v){paused=v;$('ccPause').textContent=v?'▶ Resume':'⏸ Pause';restartProg();}
+$('ccPrev').onclick=()=>{start=Math.max(0,start-1);layout();restartProg();};
+$('ccNext').onclick=()=>{start=Math.min(maxStart(),start+1);layout();restartProg();};
+$('ccPause').onclick=()=>setPaused(!paused);
+const sec=$('cc');
+sec.addEventListener('mouseenter',()=>{hoverPause=true;restartProg();});
+sec.addEventListener('mouseleave',()=>{hoverPause=false;restartProg();});
+window.addEventListener('resize',()=>{renderCards();});
+setInterval(tick,MS);restartProg();
+
+/* ================= live quotes (same CNBC feed as the rest of the page) ================= */
+const CNBC_Q='https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=';
+function setQuoteStatus(ok){
+  $('ccNote').textContent=(ok?'Quotes & market caps: LIVE from CNBC delayed feed — each card shows its own exchange market status. ':'Quotes offline — showing cached values. ')
+    +'Rules: rotate every 10s, soonest catalyst first · a hit pins its card ≥ 48h and a newer hit re-pins · 2+ simultaneous hits trigger the hype train · passed dates are kept and tagged delayed/awaiting. '
+    +'Catalysts here are illustrative; production auto-extracts them from HKEXnews / SSE / CNINFO filings with a 2-agent accuracy review (backend phase).';
+}
+async function loadQuotes(){
   try{
-    var rs=JSON.parse(localStorage.getItem(RKEY));
-    if(rs&&rs.active&&rs.active.length===5&&rs.active.every(function(i){return typeof i==="number"&&POOL[i];})){
-      active=rs.active;resolved=rs.res||{};
-      active.forEach(function(i){if(i>=0&&resolved[i])POOL[i].st=resolved[i];});
-    }
-  }catch(e){}
-  var prof=null;
-  try{prof=JSON.parse(localStorage.getItem(PKEY));}catch(e){}
-  if(!prof||typeof prof.stars!=="number"||typeof prof.name!=="string"){
-    prof={name:"Guest-"+(1000+Math.floor(Math.random()*9000)),stars:0,misses:0,calls:[]};
-    try{localStorage.setItem(PKEY,JSON.stringify(prof));}catch(e){}
-  }
-  var votes={};
-  try{var raw=localStorage.getItem(VKEY);if(raw){var o=JSON.parse(raw);if(o&&o.calls&&typeof o.calls==="object")votes=o.calls;}}catch(e){}
-  function saveVotes(){try{localStorage.setItem(VKEY,JSON.stringify({calls:votes}));}catch(e){}}
-  function saveProf(){try{localStorage.setItem(PKEY,JSON.stringify(prof));}catch(e){}}
-  function savePool(){try{localStorage.setItem(RKEY,JSON.stringify({active:active,res:resolved}));}catch(e){}}
-  window.OncoProf={get:function(){return prof;},save:saveProf,refresh:function(){renderProf();renderLead();}};
-  function renderProf(){
-    profBar.innerHTML='<span class="prof-chip">Your profile</span> <button type="button" class="prof-name" id="profName" title="'+(prof.created?"Edit your profile":"Create your profile")+'">'+prof.name+'</button>'+
-      '<span class="prof-star" title="Stars earned from correct Yes/No calls">★ '+prof.stars+'</span>'+
-      '<span class="prof-meta">'+prof.calls.length+' call'+(prof.calls.length===1?"":"s")+' · '+prof.misses+' miss'+(prof.misses===1?"":"es")+'</span>'+
-      (prof.created?'':'<button type="button" class="prof-cta" id="profCreate" title="Subscribe to the brief and track your Catalyst Call record">Create profile →</button>');
-    document.getElementById("profName").onclick=function(){ openProfileModal(); };
-    var pc=document.getElementById("profCreate");
-    if(pc)pc.onclick=function(){ openProfileModal(); };
-  }
-  function renderLead(){
-    var rows=SAMPLE.slice(0,4);
-    rows.push({n:prof.name+" · you",s:prof.stars,m:prof.misses,you:true});
-    rows.sort(function(a,b){return b.s-a.s||a.m-b.m;});
-    leadList.innerHTML="";
-    rows.forEach(function(r,idx){
-      var li=document.createElement("li");
-      if(r.you)li.className="you";
-      li.innerHTML='<span class="lead-rank">'+(idx+1)+'</span><span class="lead-nm">'+r.n+'</span><span class="lead-sc">★ '+r.s+'<small>'+r.s+' hit · '+r.m+' miss</small></span>';
-      leadList.appendChild(li);
-    });
-  }
-  function resolveNearest(){
-    var pend=[];active.forEach(function(i){if(i>=0&&POOL[i].st==="pending")pend.push(i);});
-    if(!pend.length)return;
-    pend.sort(function(a,b){return POOL[a].wo-POOL[b].wo;});
-    var i=pend[0],p=POOL[i],slot=active.indexOf(i);
-    p.st=p.out;resolved[i]=p.st;
-    var k=5;while(k<POOL.length&&active.indexOf(k)!==-1)k++;
-    var msg=p.co.split(" ")[0]+" resolved "+(p.st==="hit"?"as a hit ★":"as missed")+" — ";
-    if(k<POOL.length){active[slot]=k;msg+="replaced by "+POOL[k].co.split(" ")[0]+" · "+POOL[k].win+".";}
-    else{active[slot]=-1;msg+="no reserve left — slot closed.";}
-    for(var c=0;c<prof.calls.length;c++){
-      if(prof.calls[c].i===i){
-        var yn=prof.calls[c].call;
-        prof.calls[c].st=p.st;
-        if(yn!=="yes"&&yn!=="no")continue;
-        if((yn==="yes")===(p.st==="hit")){prof.stars++;msg+=" Your "+yn.toUpperCase()+" call was correct — ★.";}
-        else{prof.misses++;msg+=" Your "+yn.toUpperCase()+" call was wrong.";}
-      }
-    }
-    saveProf();savePool();showToast(msg);render();renderProf();renderLead();
-    if(window.oncoCallsChanged)window.oncoCallsChanged();
-  }
-  function answerCall(pi,yn){
-    var p=POOL[pi];
-    if(!p||p.st!=="pending")return;
-    if(yn!=="yes"&&yn!=="no")return;
-    var cur=votes[pi];
-    if(cur===yn)return;
-    if(cur==="yes")p.vy--;else if(cur==="no")p.vn--;
-    if(yn==="yes")p.vy++;else p.vn++;
-    votes[pi]=yn;
-    var found=false;
-    for(var c=0;c<prof.calls.length;c++){
-      if(prof.calls[c].i===pi){prof.calls[c].call=yn;prof.calls[c].st=p.st;found=true;break;}
-    }
-    if(!found)prof.calls.push({i:pi,co:p.co,call:yn,st:p.st,win:p.win});
-    saveProf();saveVotes();
-    showToast(cur?("Call changed — "+(yn==="yes"?"YES, catalyst hits":"NO, it does not hit")+"."):(yn==="yes"?"Vote locked — YES, catalyst hits. The ★ lands when it resolves.":"Vote locked — NO, it does not hit. A correct NO earns a ★ if it misses."));
-    render();renderProf();renderLead();
-    if(window.oncoCallsChanged)window.oncoCallsChanged();
-  }
-  function callText(pi,p){
-    var yn=votes[pi];
-    if(!yn)return p.st==="hit"?"resolved: ★ HIT":"resolved: MISS";
-    var ok=(yn==="yes")===(p.st==="hit");
-    return "your call: "+yn.toUpperCase()+" — "+(ok?"correct ★":"wrong");
-  }
-  function render(){
-    card.innerHTML="";
-    active.forEach(function(pi){
-      if(pi<0)return;
-      var p=POOL[pi];
-      var tv=p.vy+p.vn,yp=tv?Math.round(p.vy/tv*100):0,np=tv?100-yp:0;
-      var answered=votes[pi]==="yes"||votes[pi]==="no";
-      var done=p.st!=="pending";
-      var chip=done?(p.st==="hit"?'<span class="st-chip hit">★ HIT</span>':'<span class="st-chip miss">MISS</span>'):"";
-      var b=document.createElement("div");
-      b.className="poll-opt";
-      b.innerHTML='<span class="poll-top"><span class="poll-co">'+p.co+'</span><span class="poll-tick">'+p.tick+' · '+p.win+'</span><a class="poll-link" href="'+p.lnk+'" onclick="event.stopPropagation()">catalyst brief →</a>'+chip+'</span>'+
-        '<span class="poll-cat">'+p.cat+'</span>'+
-        (done?'<span class="poll-res">'+p.res+'</span>':'')+
-        (!done
-          ?'<span class="poll-vote">'+
-             '<button type="button" class="poll-yn yes'+(votes[pi]==="yes"?" on":"")+'" data-pi="'+pi+'" data-yn="yes">Yes, catalyst hits</button>'+
-             '<button type="button" class="poll-yn no'+(votes[pi]==="no"?" on":"")+'" data-pi="'+pi+'" data-yn="no">No, it does not hit</button>'+
-             (answered?'<span class="poll-yourcall">your call: '+votes[pi].toUpperCase()+' — tap the other side to change</span>':'')+
-           '</span>'
-          :'')+
-        ((answered||done)
-          ?'<span class="poll-bar show"><i class="py" data-w="'+yp+'"></i><i class="pn" data-w="'+np+'"></i></span>'+
-           '<span class="poll-row2 show"><span>Yes '+p.vy+' ('+yp+'%) · No '+p.vn+' ('+np+'%)</span><span>'+(done?callText(pi,p):"")+'</span></span>'
-          :'');
-      if(!done){
-        var btns=b.querySelectorAll(".poll-yn");
-        for(var q=0;q<btns.length;q++){
-          (function(btn){btn.onclick=function(){answerCall(parseInt(btn.getAttribute("data-pi"),10),btn.getAttribute("data-yn"));};})(btns[q]);
-        }
-      }
-      card.appendChild(b);
-    });
-    var f=document.createElement("div");
-    f.className="poll-foot";
-    f.innerHTML="Answer <b>Yes</b> or <b>No</b> on each catalyst — you can vote on every one, and change a call until it resolves. A correct call (Yes + hit, or No + miss) earns a ★; a wrong call counts as a miss. Resolved catalysts are replaced by the next in the pool. Sample poll — not investment advice. "
-      +'<button type="button" class="poll-demo" id="pollDemo">Sample: resolve nearest catalyst →</button>';
-    card.appendChild(f);
-    var db=document.getElementById("pollDemo");
-    if(db)db.onclick=resolveNearest;
-    requestAnimationFrame(function(){
-      var bars=card.querySelectorAll(".poll-bar i");
-      for(var i=0;i<bars.length;i++)bars[i].style.width=bars[i].getAttribute("data-w")+"%";
-    });
-  }
-  render();renderProf();renderLead();
-  if(window.oncoCallsChanged)window.oncoCallsChanged();
+    const r=await fetch(CNBC_Q+encodeURIComponent(ORDER.map(c=>c.id).join('|'))+'&output=json');
+    const j=await r.json();const map={};
+    ((j.FormattedQuoteResult&&j.FormattedQuoteResult.FormattedQuote)||[]).forEach(q=>{if(+q.code===0)map[q.symbol]=q;});
+    let live=false;
+    ORDER.forEach(c=>{const d=map[c.id];if(!d)return;
+      const px=parseFloat(String(d.last).replace(/,/g,''));
+      if(isFinite(px)&&px>0){c.px=px;
+        const p=parseFloat(String(d.change_pct).replace(/[^0-9.\-]/g,''));if(isFinite(p))c.pct=p;
+        if(d.mktcapView)c.mc=fmtMc(d.mktcapView);live=true;}});
+    setQuoteStatus(live);
+  }catch(e){setQuoteStatus(false);}
+  paintAll();
+}
+function paintAll(){
+  /* cards: refresh dynamic fields in place */
+  document.querySelectorAll('#cc .cc-card').forEach(el=>{
+    const c=CO.find(x=>x.id===el.dataset.sym);if(!c)return;
+    el.querySelector('[data-f="mc"]').textContent=c.cur+c.mc;
+    el.querySelector('[data-f="px"]').textContent=fmtPx(c);
+    el.querySelector('[data-f="chg"]').innerHTML=chgHtml(c.pct);
+  });
+  paintMkt();
+  renderChips(geom());
+}
+rebuild();loadQuotes();setInterval(loadQuotes,60000);setInterval(paintMkt,30000);
 })();
 </script>
 </body>
