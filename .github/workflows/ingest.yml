@@ -1,0 +1,73 @@
+name: OncoAsia ingest
+
+# Polls news RSS feeds, adds any new wire stories to content/articles.json,
+# rebuilds the static site, and pushes the result to this repo. GitHub Pages
+# then redeploys automatically. This runs on GitHub's servers, so your computer
+# does NOT need to be turned on.
+#
+# One-time setup: add two repository secrets (Settings -> Secrets and variables
+# -> Actions) so popularity scoring keeps working:
+#   GA4_TOKEN_JSON     = full contents of content\ga4-token.json
+#   GA4_CLIENT_SECRET  = full contents of content\ga4-client-secret.txt
+# If they are not set the ingest still runs; story ranking simply falls back to
+# recency + curation instead of live view counts.
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'   # every 15 minutes (UTC). GitHub may delay a run a few minutes under load.
+  workflow_dispatch:          # adds a manual "Run workflow" button
+
+permissions:
+  contents: write             # required to push the rebuilt site back to main
+
+concurrency:
+  group: oncoasia-ingest      # never let two ingest runs overlap
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: windows-latest   # matches the scripts' tested Windows PowerShell 5.1 environment
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Write GA4 credentials from secrets (if configured)
+        shell: powershell
+        env:
+          GA4_TOKEN_JSON: ${{ secrets.GA4_TOKEN_JSON }}
+          GA4_CLIENT_SECRET: ${{ secrets.GA4_CLIENT_SECRET }}
+        run: |
+          if ($env:GA4_TOKEN_JSON) {
+            [IO.File]::WriteAllText((Join-Path $env:GITHUB_WORKSPACE 'content\ga4-token.json'), $env:GA4_TOKEN_JSON, (New-Object System.Text.UTF8Encoding($false)))
+            Write-Host 'GA4: wrote content/ga4-token.json from secret'
+          } else {
+            Write-Host 'GA4: GA4_TOKEN_JSON secret not set - ranking falls back to recency + curation'
+          }
+          if ($env:GA4_CLIENT_SECRET) {
+            [IO.File]::WriteAllText((Join-Path $env:GITHUB_WORKSPACE 'content\ga4-client-secret.txt'), $env:GA4_CLIENT_SECRET, (New-Object System.Text.UTF8Encoding($false)))
+            Write-Host 'GA4: wrote content/ga4-client-secret.txt from secret'
+          }
+
+      - name: Run ingest + rebuild site
+        shell: powershell
+        run: |
+          & (Join-Path $env:GITHUB_WORKSPACE 'tools\update.ps1')
+
+      - name: Commit and push changes
+        shell: powershell
+        run: |
+          git config user.name 'oncoasia-ingest'
+          git config user.email 'ingest@users.noreply.github.com'
+          git add -A
+          $changed = @(git diff --staged --name-only)
+          if ($changed.Count -eq 0) {
+            Write-Host 'No changes this cycle (no new stories) - nothing to publish.'
+          } else {
+            Write-Host ('Changed files: ' + ($changed -join ', '))
+            $msg = 'auto-ingest ' + (Get-Date).ToUniversalTime().ToString('yyyy-MM-dd HH:mm:ss') + ' UTC'
+            git commit -m $msg
+            git pull --rebase origin main
+            git push
+            Write-Host 'Pushed rebuilt site to main; GitHub Pages will redeploy.'
+          }
