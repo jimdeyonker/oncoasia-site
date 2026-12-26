@@ -28,6 +28,7 @@ if (Test-Path -LiteralPath $anaPath) {
 
 # --- shared chrome extracted from the live page so story pages always match ---
 $css    = [regex]::Match($raw, '(?s)<style>(.*?)</style>').Groups[1].Value
+if (-not $css.Trim()) { $css = [IO.File]::ReadAllText("$Root\assets\site.css") }
 $navRaw = [regex]::Match($raw, '(?s)<nav[\s\S]*?</nav>').Value
 $fotRaw = [regex]::Match($raw, '(?s)<footer[\s\S]*?</footer>').Value
 
@@ -121,6 +122,13 @@ function StoryBody($id, $a) {
     $h += '<a class="btn primary" href="' + $a.sourceUrl + '" target="_blank" rel="noopener">' + (Esc $lbl) + ' <span class="out"></span></a>'
   }
   $h += '</div>'
+  if ($a.alsoCoveredBy -and @($a.alsoCoveredBy).Count -gt 0) {
+    $ac = @()
+    foreach ($lk in @($a.alsoCoveredBy)) {
+      if ($lk -and $lk.url) { $ac += '<a href="' + $lk.url + '" target="_blank" rel="noopener">' + (Esc $lk.source) + '</a>' }
+    }
+    if ($ac.Count -gt 0) { $h += '<div class="also-covered"><b>Also covered by:</b> ' + ($ac -join ' · ') + '</div>' }
+  }
   if ($a.note) { $h += '<div class="sample-note">' + (Esc $a.note) + '</div>' }
   if ($a.related -and @($a.related).Count -gt 0) {
     $rel = @()
@@ -216,23 +224,32 @@ function Get-Score($a, [string]$slug, [bool]$hasBank) {
   $pop = 6 * [Math]::Log(1 + (Get-Views $slug), 10)
   $cur = 0.0
   if ($hasBank) { $cur = 2 }
+  if ($a.pinUntil) {
+    try { if ((Get-Date) -le [datetime]::Parse([string]$a.pinUntil)) { return 1000 + $rec + $pop + $cur } } catch {}
+  }
   return $rec + $pop + $cur
 }
 function GenericCard([string]$sec, [string]$slug, $a) {
+  $prio = ''
+  if ($a.pinUntil) {
+    try { if ((Get-Date) -le [datetime]::Parse([string]$a.pinUntil)) { $prio = '<span class="src-chip prio">PRIORITY · OncoC4</span>' } } catch {}
+  }
   if ($sec -eq 'thirdparty') {
     $cat = 'oncology'
     if ($a.eyebrow -like 'Wire - HKEX 18A*') { $cat = 'ipo' }
     elseif ($a.eyebrow -like 'Wire - NMPA*') { $cat = 'policy' }
     elseif ($a.eyebrow -like '*licensing*') { $cat = 'deals' }
+    $wch = if ($a.sourceType -eq 'official') { 'Official release' } else { 'Wire · auto feed' }
     return '<article class="card" data-cat="' + $cat + '">' +
-      '<span class="cat-chip">Wire · auto feed</span>' +
+      $prio + '<span class="cat-chip">' + $wch + '</span>' +
       '<h3><a href="story/' + $slug + '.html">' + (Esc $a.title) + '</a></h3>' +
       '<p>' + (Esc (Plain $a.dek)) + '</p>' +
       '<div class="meta"><span class="src-chip">' + (Esc $a.source) + '</span> · ' + (Esc $a.date) + '</div>' +
       '</article>'
   }
+  $och = if ($a.sourceType -eq 'official') { 'OFFICIAL RELEASE' } else { 'WIRE · AUTO FEED' }
   return '<div class="off-card">' +
-    '<span class="src-chip official">WIRE · AUTO FEED</span><span class="src-chip">' + (Esc $a.source) + '</span>' +
+    $prio + '<span class="src-chip official">' + $och + '</span><span class="src-chip">' + (Esc $a.source) + '</span>' +
     '<h3><a href="story/' + $slug + '.html">' + (Esc $a.title) + '</a></h3>' +
     '<p>' + (Esc (Plain $a.dek)) + '</p>' +
     '<div class="meta">' + (Esc $a.source) + ' · ' + (Esc $a.date) + ' · discovered automatically</div>' +
@@ -312,7 +329,7 @@ $genLog += ('rolling coverage: ' + $rollLines.Count + ' items')
 
 # --- hero side column: four newest stories from official / deals / industry only ---
 $heroSecMap = [ordered]@{ official = 'Official news'; deals = 'Deals'; thirdparty = 'Industry' }
-$heroLabelMap = @{ 1 = 'Deals'; 2 = 'Official news'; 3 = 'Industry' }
+$heroLabelMap = @{ 0 = 'Priority · OncoC4'; 1 = 'Deals'; 2 = 'Official news'; 3 = 'Industry' }
 $heroProps = @($arts.PSObject.Properties | Where-Object {
     $a = $_.Value
     $ok = $true
@@ -324,7 +341,10 @@ $heroProps = @($arts.PSObject.Properties | Where-Object {
   } | ForEach-Object {
     $a = $_.Value
     $tier = 9
-    if (@($a.sections) -contains 'deals') {
+    if ($a.pinUntil) {
+      try { if ((Get-Date) -le [datetime]::Parse([string]$a.pinUntil)) { $tier = 0 } } catch {}
+    }
+    if ($tier -eq 9 -and @($a.sections) -contains 'deals') {
       # deals tier requires an actual transaction keyword and excludes
       # conference-attendance / preview headlines ("heads to JP Morgan" class)
       if (([string]$a.title) -match '(?i)(licens|acquisit|purchas|joint venture|\bjv\b|co-develop|option agreement|partnership|deal)' -and
