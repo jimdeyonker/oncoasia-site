@@ -106,12 +106,79 @@ try {
   $artsPath = Join-Path $Root 'content\articles.json'
   $arts = [IO.File]::ReadAllText($artsPath) | ConvertFrom-Json
 
+  # rebuild trigger: fire when articles.json changed outside the wire loop too
+  $artsHash = (Get-FileHash -LiteralPath $artsPath -Algorithm SHA256).Hash
+  $statePath = Join-Path $Root 'content\build-state.json'
+  $stateHash = ''
+  if (Test-Path -LiteralPath $statePath) {
+    try { $stateHash = [string](([IO.File]::ReadAllText($statePath) | ConvertFrom-Json).hash) } catch { $stateHash = '' }
+  }
+  $corpusChanged = ($stateHash -ne $artsHash)
+
   $existingUrls = @{}
   $existingTitles = @{}
   foreach ($pr in $arts.PSObject.Properties) {
     $a = $pr.Value
     if ($a.sourceUrl) { $existingUrls[$a.sourceUrl.ToLower()] = $true }
     $existingTitles[(NormTitle $a.title)] = $true
+  }
+
+  # --- cross-source dedupe: token index over existing titles + rare-token doc-freq ---
+  $stopWords = @('the','a','an','of','in','on','for','to','and','with','at','is','are','as','by','its','new','says','said','from','after','over','into','amid','taps','shows','show','report','reports','announce','announces','announced','inc','ltd','co','vs')
+  function Toks([string]$s) {
+    if (-not $s) { return @() }
+    $w = $s.ToLower() -split '[^a-z0-9]+' | Where-Object { $_.Length -ge 3 -and $stopWords -notcontains $_ }
+    return @($w | Select-Object -Unique)
+  }
+  $corpusToks = @{}
+  $tokDf = @{}
+  foreach ($pr in $arts.PSObject.Properties) {
+    $t = Toks $pr.Value.title
+    $corpusToks[$pr.Name] = $t
+    foreach ($x in $t) { $tokDf[$x] = 1 + [int]$tokDf[$x] }
+  }
+  $rareCut = [Math]::Max(2, [int]($arts.PSObject.Properties.Count * 0.02))
+  function TokSim([string[]]$ta, [string[]]$tb) {
+    $sa = @{}
+    foreach ($x in $ta) { $sa[$x] = 1 }
+    $inter = 0
+    foreach ($x in $tb) { if ($sa.ContainsKey($x)) { $inter++ } }
+    $union = $ta.Count + $tb.Count - $inter
+    if ($union -le 0) { return 0.0 }
+    return $inter / [double]$union
+  }
+  function Find-DupStory([string]$title, [datetime]$pub) {
+    $tk = Toks $title
+    if ($tk.Count -lt 5) { return $null }
+    $best = $null
+    $bestJ = 0.0
+    $bestRare = 0
+    foreach ($pr in $arts.PSObject.Properties) {
+      $a = $pr.Value
+      $d = [datetime]::MinValue
+      if (-not [datetime]::TryParse([string]$a.date, [ref]$d)) { continue }
+      if ([Math]::Abs(($d - $pub).TotalDays) -gt 30) { continue }
+      $ot = $corpusToks[$pr.Name]
+      if (-not $ot -or $ot.Count -lt 5) { continue }
+      $j = TokSim $tk $ot
+      if ($j -le $bestJ) { continue }
+      $rare = 0
+      foreach ($x in $tk) {
+        $dfx = 999
+        if ($tokDf.ContainsKey($x)) { $dfx = [int]$tokDf[$x] }
+        if ($dfx -le $rareCut -and ($ot -contains $x)) { $rare++ }
+      }
+      if ($j -ge 0.7 -or ($rare -ge 1 -and $j -ge 0.3)) {
+        $best = $pr.Name
+        $bestJ = $j
+        $bestRare = $rare
+      }
+    }
+    if (-not $best) { return $null }
+    if ($bestJ -ge 0.7 -or ($bestRare -ge 1 -and $bestJ -ge 0.45)) {
+      return @{ Id = $best; Action = 'link'; Score = $bestJ }
+    }
+    return @{ Id = $best; Action = 'flag'; Score = $bestJ }
   }
 
   $logPath = Join-Path $Root 'content\ingest-log.json'
@@ -220,57 +287,142 @@ try {
     }
   }
 
+  # --- priority company feed: OncoC4 Inc. (private, US) - official news page, no RSS ---
+  $ocHtml = FetchFeed 'https://oncoc4.com/en/news-resources/news/'
+  if ($ocHtml) {
+    $ocRx = [regex]'<div class="news-item"[^>]*data-content="(?<c>[\s\S]*?)"\s*>\s*<a href="(?<h>/en/news-resources/news/[^"]+)"\s+title="(?<t>[^"]*)"[^>]*>\s*<div class="published-date">(?<d>[^<]+)</div>'
+    $ocItems = @($ocRx.Matches($ocHtml))
+    foreach ($m in $ocItems) {
+      $pd2 = [datetime]::MinValue
+      if (-not [datetime]::TryParseExact($m.Groups['d'].Value, 'MMMM dd, yyyy', [System.Globalization.CultureInfo]::InvariantCulture, [System.Globalization.DateTimeStyles]::None, [ref]$pd2)) { continue }
+      if ($pd2 -lt $cutoff) { continue }
+      $ocTitle = ([System.Net.WebUtility]::HtmlDecode($m.Groups['t'].Value)).Trim()
+      $ocNorm = NormTitle $ocTitle
+      if (-not $ocNorm) { continue }
+      if ($seenSet[$ocNorm]) { continue }
+      if ($existingTitles[$ocNorm]) { continue }
+      $ocLink = 'https://oncoc4.com' + $m.Groups['h'].Value
+      if ($existingUrls[$ocLink.ToLower()]) { continue }
+      $ocPlain = [System.Net.WebUtility]::HtmlDecode($m.Groups['c'].Value)
+      $ocPlain = $ocPlain -replace '<[^>]+>', ' '
+      $ocPlain = ($ocPlain -replace '\s+', ' ').Trim()
+      if ($ocPlain.Length -gt 240) { $ocPlain = $ocPlain.Substring(0, 240).TrimEnd() + '...' }
+      $candidates += [pscustomobject]@{ Topic = 'OncoC4'; Link = $ocLink; Title = $ocTitle; Norm = $ocNorm; Snip = $ocPlain; Src = 'OncoC4 (official)'; Kind = 'official'; Pub = $pd2 }
+    }
+    Log ('oncoc4 official page: ' + $ocItems.Count + ' items parsed')
+  } else {
+    Log 'oncoc4 official page FETCH FAIL'
+  }
+
   # quality gate: direct trade publishers pass as-is; aggregator items must look
   # topically relevant and not match junk patterns (net-worth listicles, forum posts,
   # stock-quote pages, undervalued clickbait)
   $relRx = '(?i)(oncolog|cancer|tumor|biotech|bio|pharm|nmpa|fda|ema|mhra|hkex|star market|ipo|listing|licens|approval|approved|clinical|phase|trial|study|readout|investor|\badc\b|bispecific|car-t|antibod|vaccine|drug|therapeut|biosimilar|cdmo|\bcro\b|regulatory|reimburse|nhsa|indication|survival|\bos\b|\bpfs\b|\borr\b|biomarker|cell therapy|gene)'
   $junkRx = '(?i)(net worth|stock price|quote and history|price target|undervalued|overvalued|\bforum\b|podcast|dividend|earnings preview|ranked|top \d+)'
   $candidates = @($candidates | Where-Object {
-      $_.Kind -eq 'direct' -or (
+      @('direct', 'official') -contains $_.Kind -or (
         (([string]$_.Title + ' ' + [string]$_.Snip) -match $relRx) -and
         (-not (([string]$_.Title + ' ' + [string]$_.Snip) -match $junkRx))
       )
     })
-  $candidates = @($candidates | Sort-Object -Property Pub -Descending)
+  $candidates = @($candidates | Sort-Object @{ Expression = { if ($_.Kind -eq 'official') { 0 } else { 1 } } }, @{ Expression = { $_.Pub }; Descending = $true })
   $added = @()
+  $linked = @()
+  $reviewQ = @()
   $addedNorms = @()
   $cycleNorms = @{}
   foreach ($c in $candidates) {
     if ($added.Count -ge $MaxNew) { break }
     if ($cycleNorms[$c.Norm]) { continue }
     $cycleNorms[$c.Norm] = $true
+    $dupHit = Find-DupStory $c.Title $c.Pub
+    if ($dupHit) {
+      if ($dupHit.Action -eq 'link') {
+        $tgt = $arts.PSObject.Properties[$dupHit.Id]
+        if ($tgt) {
+          $lk = @($tgt.Value.alsoCoveredBy) | Where-Object { $_ }
+          $have = $false
+          foreach ($x in $lk) { if ($x.url -eq $c.Link) { $have = $true } }
+          if (-not $have) {
+            $lkArr = @($lk) + @([pscustomobject]@{ source = $c.Src; url = $c.Link; date = $c.Pub.ToString('yyyy-MM-dd') })
+            $tgt.Value | Add-Member -MemberType NoteProperty -Name alsoCoveredBy -Value $lkArr -Force
+            $linked += $dupHit.Id
+            Log ('dedup link: "' + $c.Title + '" -> ' + $dupHit.Id + ' (j=' + [math]::Round($dupHit.Score, 2) + ')')
+          }
+          $seenSet[$c.Norm] = $true
+          continue
+        }
+      } else {
+        $c.DupOf = $dupHit.Id
+        $reviewQ += [pscustomobject]@{ title = $c.Title; src = $c.Src; url = $c.Link; matched = $dupHit.Id; jaccard = [math]::Round($dupHit.Score, 3); at = (Get-Date).ToString('o') }
+        Log ('dedup review: "' + $c.Title + '" flagged vs ' + $dupHit.Id)
+      }
+    }
     $bytes = $md5.ComputeHash([Text.Encoding]::UTF8.GetBytes($c.Norm))
     $slug = 'wire-' + ([BitConverter]::ToString($bytes).Replace('-', '').Substring(0, 10).ToLower())
     if ($arts.PSObject.Properties[$slug]) { continue }
     $autoNote = 'Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet.'
     $secs = @('thirdparty')
     if ($topicSec.ContainsKey($c.Topic)) { $secs = $topicSec[$c.Topic] }
-    $obj = [ordered]@{
-      eyebrow    = 'Wire - ' + $c.Topic
-      sourceType = 'thirdparty'
-      title      = $c.Title
-      source     = $c.Src
-      sourceUrl  = $c.Link
-      date       = $c.Pub.ToString('yyyy-MM-dd')
-      read       = '1 min'
-      dek        = $c.Snip
-      body       = @($c.Snip, $autoNote)
-      sections   = $secs
-      wire       = $true
+    $midDot = [string][char]0x00B7
+    if ($c.Kind -eq 'official') {
+      $obj = [ordered]@{
+        eyebrow    = 'Official Release ' + $midDot + ' Oncology'
+        sourceType = 'official'
+        title      = $c.Title
+        source     = $c.Src
+        sourceUrl  = $c.Link
+        date       = $c.Pub.ToString('yyyy-MM-dd')
+        read       = '2 min'
+        dek        = $c.Snip
+        body       = @($c.Snip, $autoNote)
+        sections   = @('official', 'thirdparty')
+        wire       = $true
+        priority   = $true
+        pinUntil   = $c.Pub.AddDays(7).ToString('yyyy-MM-dd')
+      }
+    } else {
+      $obj = [ordered]@{
+        eyebrow    = 'Wire - ' + $c.Topic
+        sourceType = 'thirdparty'
+        title      = $c.Title
+        source     = $c.Src
+        sourceUrl  = $c.Link
+        date       = $c.Pub.ToString('yyyy-MM-dd')
+        read       = '1 min'
+        dek        = $c.Snip
+        body       = @($c.Snip, $autoNote)
+        sections   = $secs
+        wire       = $true
+      }
     }
     $arts | Add-Member -MemberType NoteProperty -Name $slug -Value $obj -Force
+    if ($c.DupOf) { $arts.PSObject.Properties[$slug].Value | Add-Member -MemberType NoteProperty -Name dupCandidateOf -Value $c.DupOf -Force }
     $added += $slug
     $addedNorms += $c.Norm
     $seenSet[$c.Norm] = $true
   }
 
-  if ($added.Count -gt 0) {
-    $tmp = $artsPath + '.tmp'
-    [IO.File]::WriteAllText($tmp, ($arts | ConvertTo-Json -Depth 60), (New-Object System.Text.UTF8Encoding($false)))
-    Move-Item -LiteralPath $tmp -Destination $artsPath -Force
-    $seenList = @($addedNorms) + @($seen) | Select-Object -First 5000
-    $logObj = [ordered]@{ seen = $seenList; lastRun = (Get-Date).ToString('o'); addedLast = $added }
-    [IO.File]::WriteAllText($logPath, ($logObj | ConvertTo-Json -Depth 5), (New-Object System.Text.UTF8Encoding($false)))
+  if ($reviewQ.Count -gt 0) {
+    $rqPath = Join-Path $Root 'content\dedup-review.json'
+    $rqOld = @()
+    if (Test-Path -LiteralPath $rqPath) { try { $rqOld = @(([IO.File]::ReadAllText($rqPath) | ConvertFrom-Json)) } catch { $rqOld = @() } }
+    $rqAll = (@($rqOld) + @($reviewQ)) | Select-Object -First 200
+    [IO.File]::WriteAllText($rqPath, ($rqAll | ConvertTo-Json -Depth 5), (New-Object System.Text.UTF8Encoding($false)))
+  }
+
+  # rebuild when wires landed, when dedup linked coverage, or when articles.json
+  # changed outside this loop (manual edits / seed merges)
+  $needBuild = (($added.Count -gt 0) -or ($linked.Count -gt 0) -or $corpusChanged)
+  if ($needBuild) {
+    if (($added.Count -gt 0) -or ($linked.Count -gt 0)) {
+      $tmp = $artsPath + '.tmp'
+      [IO.File]::WriteAllText($tmp, ($arts | ConvertTo-Json -Depth 60), (New-Object System.Text.UTF8Encoding($false)))
+      Move-Item -LiteralPath $tmp -Destination $artsPath -Force
+      $seenList = @($addedNorms) + @($seen) | Select-Object -First 5000
+      $logObj = [ordered]@{ seen = $seenList; lastRun = (Get-Date).ToString('o'); addedLast = $added }
+      [IO.File]::WriteAllText($logPath, ($logObj | ConvertTo-Json -Depth 5), (New-Object System.Text.UTF8Encoding($false)))
+    }
     $buildOut = (& (Join-Path $PSScriptRoot 'build.ps1') 2>&1 | Out-String)
     $lastGood = (@($buildOut -split "`n") | Where-Object { $_.Trim() } | Select-Object -Last 1)
     Log ('rebuilt site; build tail: ' + $lastGood.Trim())
@@ -285,9 +437,22 @@ try {
         Log ('deployed to GitHub: ' + $depTail)
       } catch { Log ('deploy FAILED: ' + $_.Exception.Message) }
     }
+
+    # orphan cleanup: drop story pages whose article no longer exists in articles.json
+    $storyDir = Join-Path $Root 'story'
+    if (Test-Path -LiteralPath $storyDir) {
+      $keep = @{}
+      foreach ($pr2 in $arts.PSObject.Properties) { $keep[$pr2.Name.ToLower() + '.html'] = $true }
+      foreach ($f in (Get-ChildItem -LiteralPath $storyDir -Filter '*.html')) {
+        if (-not $keep[$f.Name.ToLower()]) { Remove-Item -LiteralPath $f.FullName -Force; Log ('orphan story page removed: ' + $f.Name) }
+      }
+    }
+    $newHash = (Get-FileHash -LiteralPath $artsPath -Algorithm SHA256).Hash
+    $stateObj = [ordered]@{ hash = $newHash; at = (Get-Date).ToString('o') }
+    [IO.File]::WriteAllText($statePath, ($stateObj | ConvertTo-Json -Depth 3), (New-Object System.Text.UTF8Encoding($false)))
   }
 
-  Log ('run complete: feeds ok=' + $feedOk + ' fail=' + $feedFail + ' candidates=' + $candidates.Count + ' added=' + $added.Count)
+  Log ('run complete: feeds ok=' + $feedOk + ' fail=' + $feedFail + ' candidates=' + $candidates.Count + ' added=' + $added.Count + ' linked=' + $linked.Count + ' rebuild=' + $needBuild)
 } finally {
   Remove-Item -LiteralPath $LockFile -Force -ErrorAction SilentlyContinue
 }
