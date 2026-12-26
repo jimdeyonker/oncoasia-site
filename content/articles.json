@@ -12754,5 +12754,41 @@
                                              "policy"
                                          ],
                             "wire":  true
+                        },
+    "wire-0be5e8cee1":  {
+                            "eyebrow":  "Wire - Innovent Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "Global competition for share of China’s GLP-1 market set to heat up in 2027, report says",
+                            "source":  "South China Morning Post on MSN",
+                            "sourceUrl":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b2f8732b9f6415e8b00e482587a03ff\u0026url=https%3a%2f%2fwww.msn.com%2fen-xl%2fmoney%2fgeneral%2fglobal-competition-for-share-of-china-s-glp-1-market-set-to-heat-up-in-2027-report-says%2far-AA2kl0Gx\u0026c=16575180428226841729\u0026mkt=en-us",
+                            "date":  "2026-12-25",
+                            "read":  "1 min",
+                            "dek":  "Domestic firm Innovent Biologics is catching up to overseas rivals, a report says Global pharmaceutical giants are doubling down on their efforts to grab a bigger share of China\u0027s diabetes and obesity ...",
+                            "body":  [
+                                         "Domestic firm Innovent Biologics is catching up to overseas rivals, a report says Global pharmaceutical giants are doubling down on their efforts to grab a bigger share of China\u0027s diabetes and obesity ...",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-cc60adb016":  {
+                            "eyebrow":  "Wire - Hengrui Pharmaceutical",
+                            "sourceType":  "thirdparty",
+                            "title":  "Jiangsu Hengrui Pharmaceuticals Co. Ltd. A",
+                            "source":  "Barron\u0027s",
+                            "sourceUrl":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b2f8730aee74e6695d4f89635da4ce1\u0026url=https%3a%2f%2fwww.barrons.com%2fmarket-data%2fstocks%2f600276%2finteractive-chart%3fcountrycode%3dcn\u0026c=15262886161192110329\u0026mkt=en-us",
+                            "date":  "2026-12-25",
+                            "read":  "1 min",
+                            "dek":  "Stocks: Real-time U.S. stock quotes reflect trades reported through Nasdaq only; comprehensive quotes and volume reflect trading in all markets and are delayed at least 15 minutes. International stock ...",
+                            "body":  [
+                                         "Stocks: Real-time U.S. stock quotes reflect trades reported through Nasdaq only; comprehensive quotes and volume reflect trading in all markets and are delayed at least 15 minutes. International stock ...",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
                         }
 }
