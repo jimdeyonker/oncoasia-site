@@ -137,7 +137,8 @@ try {
     $corpusToks[$pr.Name] = $t
     foreach ($x in $t) { $tokDf[$x] = 1 + [int]$tokDf[$x] }
   }
-  $rareCut = [Math]::Max(2, [int]($arts.PSObject.Properties.Count * 0.02))
+  $artCount = @($arts.PSObject.Properties).Count
+  $rareCut = [Math]::Max(2, [int]($artCount * 0.02))
   function TokSim([string[]]$ta, [string[]]$tb) {
     $sa = @{}
     foreach ($x in $ta) { $sa[$x] = 1 }
