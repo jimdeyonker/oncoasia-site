@@ -1,6 +1,6 @@
 :root{
     --navy:#0e2a47; --navy-deep:#0b1f36; --red:#d92b2b; --blue:#1a56db;
-    --ink:#182430; --mut:#5c6b7a; --line:#e4e9f0; --soft:#f4f7fb;
+    --ink:#182430; --mut:#5c6b7a; --line:#e4e9f0; --soft:#f4f7fb; --gold:#f59e0b;
     /* Western convention: green = up, red = down */
     --up:#15803d; --down:#b91c1c;
     --up-tape:#4ade80; --down-tape:#f87171;
@@ -456,3 +456,84 @@
   .st-chip.miss{background:rgba(239,68,68,.14);color:#ef4444}
   .st-chip.pend{background:rgba(91,140,255,.14);color:#5b8cff}
   .poll-res{display:block;font-size:10.5px;color:var(--mut);margin-top:3px}
+
+  /* ---------- Company Focus cards (replaces Catalyst Call poll) ---------- */
+  .cc-sec{padding:26px 0 10px}
+  .cc-ctrl{display:flex;align-items:center;gap:6px}
+  .cc-count{font-size:11.5px;color:var(--mut);font-variant-numeric:tabular-nums;margin-right:6px;white-space:nowrap}
+  .cc-progress{height:3px;border-radius:2px;background:var(--line);overflow:hidden;margin:0 0 14px}
+  .cc-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--navy),var(--blue))}
+  @keyframes ccfill{from{width:0}to{width:100%}}
+  .cc-row{display:flex;gap:16px;align-items:stretch}
+  .cc-pin-slot{flex:0 0 auto}
+  .cc-pin-slot .cc-card{height:100%}
+  .cc-view{flex:1;min-width:0;overflow:hidden;padding:4px 2px 8px;display:flex}
+  .cc-track{display:flex;gap:16px;transition:transform .45s ease;align-items:stretch}
+  @media (max-width:639px){.cc-row{flex-direction:column}}
+  .cc-card{flex:0 0 auto;border:1px solid var(--line);border-radius:10px;background:#fff;padding:14px 16px 12px;
+    display:flex;flex-direction:column;gap:10px;box-shadow:0 1px 3px rgba(14,42,71,.06)}
+  .cc-card.pinned{border:2px solid var(--gold);background:linear-gradient(180deg,#fffdf4,#fff);box-shadow:0 4px 18px rgba(245,158,11,.16)}
+  .cc-ribbon{display:flex;align-items:center;gap:6px;background:var(--gold);color:#3d2800;font-size:10px;font-weight:800;
+    letter-spacing:1px;padding:4px 10px;border-radius:6px;margin:-2px -4px 0}
+  .cc-head{display:flex;gap:10px;align-items:center}
+  .cc-mono{width:42px;height:42px;border-radius:8px;display:flex;align-items:center;justify-content:center;
+    font-weight:800;color:#fff;font-size:15px;letter-spacing:.5px;flex:0 0 auto}
+  .cc-names{min-width:0}
+  .cc-names b{font-size:15px;color:var(--ink);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .cc-names small{color:var(--mut);font-size:12px}
+  .cc-tkr{margin-left:auto;font-family:Consolas,"Courier New",monospace;font-size:10.5px;background:var(--navy);color:#fff;
+    border-radius:4px;padding:3px 8px;white-space:nowrap;flex:0 0 auto}
+  .cc-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:9px 12px}
+  .cc-stat label{display:block;font-size:9.5px;letter-spacing:1px;text-transform:uppercase;color:var(--mut);margin-bottom:2px}
+  .cc-stat b{font-size:17px;color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .cc-stat .cc-chg{display:block;font-size:11.5px;font-variant-numeric:tabular-nums}
+  .cc-hit{background:rgba(52,211,153,.09);border:1px solid #bfe8cf;border-radius:6px;padding:7px 10px;font-size:12px;color:#14532d;line-height:1.4}
+  .cc-hit .cc-hitsrc{display:block;font-size:10.5px;color:#3f6b52;margin-top:2px}
+  .cc-cats-h{font-size:10.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--navy);font-weight:800;
+    border-bottom:1px solid var(--line);padding-bottom:5px}
+  .cc-cats-h span{color:var(--mut);font-weight:400;text-transform:none;letter-spacing:0}
+  .cc-cat{padding:6px 0;border-bottom:1px dashed var(--line)}
+  .cc-cat:last-child{border-bottom:none}
+  .cc-cat-top{display:flex;align-items:center;gap:6px;margin-bottom:2px}
+  .cc-when{font-size:10.5px;font-weight:700;color:var(--blue);white-space:nowrap}
+  .cc-type{font-size:9px;font-weight:800;letter-spacing:.6px;padding:1px 6px;border-radius:8px;white-space:nowrap}
+  .cc-type.t-data{background:#eef4ff;color:var(--blue)}
+  .cc-type.t-appr{background:#fde8e8;color:#b02a2a}
+  .cc-type.t-fin{background:#eef7ee;color:#22703a}
+  .cc-type.t-mile{background:#fdf3e0;color:#b45309}
+  .cc-src{margin-left:auto;font-size:10px;color:var(--mut);white-space:nowrap}
+  .cc-txt{font-size:12.5px;line-height:1.38;color:var(--ink)}
+  .cc-pinfoot{font-size:11px;color:#92400e;background:rgba(245,158,11,.1);border-radius:6px;padding:5px 9px}
+  .cc-dots{display:flex;gap:6px;justify-content:center;margin-top:10px}
+  .cc-dots button{width:8px;height:8px;border-radius:50%;border:none;padding:0;background:#c8d4e2;cursor:pointer}
+  .cc-dots button.on{background:var(--navy);transform:scale(1.25)}
+  .cc-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+  .cc-chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:18px;
+    padding:3px 10px 3px 4px;font-size:12px;font-weight:600;color:var(--ink);cursor:pointer}
+  .cc-chip:hover{border-color:var(--blue);color:var(--blue)}
+  .cc-chip.on{border-color:var(--navy);background:var(--soft)}
+  .cc-cmono{width:20px;height:20px;border-radius:5px;display:inline-flex;align-items:center;justify-content:center;
+    color:#fff;font-size:9px;font-weight:800}
+  .cc-cpx{font-size:11px;font-variant-numeric:tabular-nums}
+  .cc-note{font-size:11px;color:var(--mut);margin-top:10px;line-height:1.5}
+  /* hype-train banner (shown when 2+ catalysts hit at once) */
+  .cc-hype{display:flex;align-items:center;gap:10px;border:1px solid #fdba74;border-radius:10px;padding:10px 16px;margin-bottom:14px;
+    font-size:13.5px;font-weight:800;color:#7c2d12;letter-spacing:.2px;
+    background:linear-gradient(90deg,#fff7ed,#ffedd5,#fef3c7,#ffedd5,#fff7ed);background-size:300% 100%;
+    animation:hypeShift 4s linear infinite}
+  .cc-hype .cc-hype-dot{flex:0 0 auto;width:9px;height:9px;border-radius:50%;background:var(--red);animation:hypePulse 1s ease-in-out infinite}
+  @keyframes hypeShift{0%{background-position:0% 0}100%{background-position:300% 0}}
+  @keyframes hypePulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.6);opacity:.55}}
+  /* pinned row — used when 2+ cards are pinned at once */
+  .cc-pin-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+  .cc-pin-row .cc-card{width:100%!important}
+  .cc-hype[hidden],.cc-pin-row[hidden]{display:none}
+  /* per-exchange market-status chip on each card */
+  .cc-mkt{margin-left:8px;display:inline-flex;align-items:center;gap:5px;font-size:9.5px;font-weight:700;letter-spacing:.5px;
+    border-radius:10px;padding:2px 8px;white-space:nowrap}
+  .cc-mkt .cc-mkt-dot{width:6px;height:6px;border-radius:50%}
+  .cc-mkt.open{background:#ecfdf3;color:#15803d}.cc-mkt.open .cc-mkt-dot{background:#22c55e;animation:hypePulse 2s ease-in-out infinite}
+  .cc-mkt.closed{background:var(--soft);color:var(--mut)}.cc-mkt.closed .cc-mkt-dot{background:#9aa8b8}
+  /* delayed/awaiting catalyst tag (expected date passed, not yet confirmed) */
+  .cc-type.t-late{background:#fef3c7;color:#92400e}
+  @media (max-width:639px){.cc-pin-row{grid-template-columns:1fr}.cc-mkt{margin-left:0}}
