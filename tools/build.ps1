@@ -31,10 +31,19 @@ $css    = [regex]::Match($raw, '(?s)<style>(.*?)</style>').Groups[1].Value
 if (-not $css.Trim()) { $css = [IO.File]::ReadAllText("$Root\assets\site.css") }
 $navRaw = [regex]::Match($raw, '(?s)<nav[\s\S]*?</nav>').Value
 $fotRaw = [regex]::Match($raw, '(?s)<footer[\s\S]*?</footer>').Value
+# the profile signup modal is required by the companies/markets widget pages (renderProfPanel's
+# Create/Edit buttons call openProfileModal, which needs #profModal); extract it from index once
+$profModal = [regex]::Match($raw, '(?s)<!-- profile signup modal -->.*?</form>\s*</div>\s*</div>').Value
+if (-not $profModal.Trim()) { throw 'profile modal block not found in index (needed by companies/markets widget pages)' }
 
 function Set-ChromePaths([string]$html, [string]$prefix) {
   $html = $html -replace 'href="#"',  ('href="' + $prefix + 'index.html"')
   $html = $html -replace 'href="#([\w-]+)"', ('href="' + $prefix + 'index.html#$1"')
+  # bare root-page links (nav + footer) must be resolved relative to the page's own folder,
+  # otherwise story/<slug>.html pages link to /story/<page>.html which does not exist
+  $html = $html -replace 'href="(index|deals|industry|ipo|official|markets|companies|policy|about|contact)\.html(?=["#])', ('href="' + $prefix + '${1}.html')
+  # the nav search icon's inline handler targets companies.html; keep it page-relative too
+  $html = $html -replace "location\.href='companies\.html'", ("location.href='" + $prefix + "companies.html'")
   return $html
 }
 $navStory = Set-ChromePaths $navRaw '../'
@@ -85,6 +94,36 @@ function BodyBlocks($a) {
   $bp = ''
   if ($a.body) { $bp = (@($a.body) | ForEach-Object { '<p>' + $_ + '</p>' }) -join '' }
   return $bp + (SpList $a.list)
+}
+
+# --- Cloudflare email-protection cleanup: decode data-cfemail/#hex anchors to mailto ---
+function Convert-CfEmailHex([string]$hex) {
+  if ([string]::IsNullOrWhiteSpace($hex)) { return $null }
+  try {
+    $n = [int]($hex.Length / 2)
+    if ($n -lt 1) { return $null }
+    $bytes = New-Object byte[] $n
+    for ($i = 0; $i -lt $n; $i++) { $bytes[$i] = [Convert]::ToByte($hex.Substring($i * 2, 2), 16) }
+    $key = $bytes[0]
+    $sb = New-Object System.Text.StringBuilder
+    for ($i = 1; $i -lt $n; $i++) { [void]$sb.Append([char]($bytes[$i] -bxor $key)) }
+    return $sb.ToString()
+  } catch { return $null }
+}
+function Clean-CfEmail([string]$html) {
+  if ([string]::IsNullOrWhiteSpace($html)) { return $html }
+  if ($html.IndexOf('cdn-cgi/l/email-protection') -lt 0) { return $html }
+  $rx = New-Object System.Text.RegularExpressions.Regex('<a\s+href="/cdn-cgi/l/email-protection[^"]*"[^>]*>.*?</a>', [System.Text.RegularExpressions.RegexOptions]::Singleline)
+  foreach ($m in @($rx.Matches($html))) {
+    $anchor = $m.Value
+    $hex = $null
+    if ($anchor -match 'data-cfemail="([0-9a-fA-F]+)"') { $hex = $Matches[1] }
+    elseif ($anchor -match 'email-protection#([0-9a-fA-F]+)') { $hex = $Matches[1] }
+    $email = Convert-CfEmailHex $hex
+    $rep = if ($email -and $email -match '^[^@\s]+@[^@\s]+\.[^@\s]+$') { '<a href="mailto:' + $email + '">' + $email + '</a>' } else { '' }
+    $html = $html.Replace($anchor, $rep)
+  }
+  return $html
 }
 
 # --- story page body, mirrors storyHtml() in index.html ---
@@ -140,7 +179,7 @@ function StoryBody($id, $a) {
     if ($rel.Count -gt 0) { $h += '<div class="related"><h3>More from this thread</h3>' + ($rel -join '') + '</div>' }
   }
   $h += '<p class="sp-foot"><a href="../index.html">← Back to front page · 返回首页</a></p>'
-  return $h
+  return (Clean-CfEmail $h)
 }
 
 function MetaDesc($a) {
@@ -405,6 +444,9 @@ $genLog += ('hero lead: ' + $lead.Name)
 $navBlock = [regex]::Match($raw, '(?s)<nav class="mainnav">.*?</nav>').Value
 $footBlock = [regex]::Match($raw, '(?s)<footer.*?</footer>').Value
 if (-not $navBlock -or -not $footBlock) { throw 'nav/footer block not found in index for hub pages' }
+# hub pages live at the site root and have no #profile section of their own, so their nav needs
+# the same anchor resolution the static pages get (#profile -> index.html#profile, # -> index.html)
+$navHub = Set-ChromePaths $navBlock ''
 $assetV = (Get-Date).ToString('yyyyMMddHHmm')
 $hubDefs = @(
   @{ File = 'deals.html';    Sec = 'deals';      Title = 'Deals';           Sub = 'Licensing, acquisition and partnership deals across China biotech and oncology, tracked as they happen.' },
@@ -438,7 +480,7 @@ foreach ($hd in $hubDefs) {
     '<link rel="canonical" href="' + $Base + '/' + $hd.File + '">' + $nl +
     '<link rel="icon" type="image/svg+xml" href="assets/logos/logo1.svg">' + $nl +
     '<link rel="stylesheet" href="assets/site.css?v=' + $assetV + '">' + $nl + '</head>' + $nl + '<body>' + $nl +
-    $navBlock + $nl +
+    $navHub + $nl +
     '<main class="wrap"><div class="section-head"><h1>' + (Esc $hd.Title) + '</h1>' +
     '<span style="font-size:12px;color:var(--mut)">' + (Esc $hd.Sub) + '</span></div>' + $nl +
     '<div class="news-grid">' + $nl + ($cards -join $nl) + $nl + '</div>' + $nl
@@ -455,7 +497,9 @@ $coSec = [regex]::Match($raw, '(?s)<section class="wrap companies-sec" id="compa
 $wlSec = [regex]::Match($raw, '(?s)<section class="wrap profile-sec" id="profile">.*?</section>').Value
 $wlSec = $wlSec.Replace('href="#companies"', 'href="companies.html"')
 if (-not $coSec -or -not $wlSec) { throw 'widget section skeletons not found in index' }
-$navW = $navBlock.Replace('href="#profile"', 'href="index.html#profile"')
+# widget pages carry their own #profile section (extracted below), so keep the nav-profile anchor
+# local; only the dead nav-lang href="#" needs resolving to index.html (where the toggle lives)
+$navW = $navBlock.Replace('href="#"', 'href="index.html"')
 $widgetDefs = @(
   @{ File = 'companies.html'; Title = 'Public Companies';   Sub = 'Directory of China biotech and oncology listings with live delayed quotes and watchlist stars.'; Sections = @($coSec, $wlSec) },
   @{ File = 'markets.html';   Title = 'Markets · Watchlist'; Sub = 'Your starred companies with live delayed quotes.'; Sections = @($wlSec) }
@@ -471,7 +515,7 @@ foreach ($wd in $widgetDefs) {
     '<link rel="stylesheet" href="assets/site.css?v=' + $assetV + '">' + $nl + '</head>' + $nl + '<body>' + $nl +
     $navW + $nl + '<main>' + $nl + ($wd.Sections -join $nl) + $nl
   if ($wd.File -eq 'markets.html') { $body += '<div id="coGroups" hidden></div>' + $nl }
-  $body += '</main>' + $nl + '<div class="toast" id="toast"></div>' + $nl + $footBlock + $nl +
+  $body += '</main>' + $nl + $profModal + $nl + '<div class="toast" id="toast"></div>' + $nl + $footBlock + $nl +
     '<script src="assets/widgets.js?v=' + $assetV + '"></script>' + $nl + '</body></html>' + $nl
   [IO.File]::WriteAllText("$Root\$($wd.File)", $body, $Utf8)
   $genLog += ('widget page ' + $wd.File + ': ' + $wd.Sections.Count + ' sections')
