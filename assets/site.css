@@ -537,3 +537,14 @@
   /* delayed/awaiting catalyst tag (expected date passed, not yet confirmed) */
   .cc-type.t-late{background:#fef3c7;color:#92400e}
   @media (max-width:639px){.cc-pin-row{grid-template-columns:1fr}.cc-mkt{margin-left:0}}
+  /* --- OncoC4 priority company + cross-source dedupe (also-covered links) --- */
+  .src-chip.prio{background:#7c2d92;border-color:#7c2d92;color:#fff}
+  .also-covered{margin-top:14px;padding:10px 12px;background:var(--soft);border:1px solid var(--line);
+    border-radius:8px;font-size:13px;color:var(--mut);line-height:1.6}
+  .also-covered b{color:var(--ink)}
+  .also-covered a{color:var(--blue);text-decoration:none}
+  .also-covered a:hover{text-decoration:underline}
+  .cc-mkt.private{background:#efe9fb;color:#6b21a8}
+  .cc-mkt.private .cc-mkt-dot{background:#9333ea}
+  .cc-cpx-priv{font-size:9.5px;font-weight:700;letter-spacing:.4px;background:#efe9fb;color:#6b21a8;
+    padding:1px 6px;border-radius:5px;margin-left:4px;vertical-align:1px}
