@@ -1,0 +1,13 @@
+{
+  "enabled": false,
+  "zoneTag": "",
+  "apiToken": "",
+  "query": "",
+  "_howto": [
+    "1. Publish the site on Cloudflare (Pages or a zone you control) so requests are counted.",
+    "2. In the Cloudflare dashboard open the zone, then Manage Account > Analytics, or use GraphQL discovery to confirm the dataset name for your plan.",
+    "3. Create an API token with Analytics:Read permission.",
+    "4. Put the zone tag and token above and set enabled to true. Leave query empty to use the built-in httpRequestsAdaptiveGroups query, or paste a corrected query captured from GraphiQL (developers.cloudflare.com) if the built-in one errors.",
+    "5. The 15-minute task then refreshes content/analytics.json; story scoring starts using 7-day page views. Until then scoring is recency plus curation."
+  ]
+}
