@@ -11735,5 +11735,23 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-1c05e43582":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Key facts: VKTX takeover hopes hit; deal unlikely before 2027 Phase 3; nearly 28% drop Dec. 21",
+                            "source":  "TradingView",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdWpGbTFNYk4xM3dOVUJ0R0ZIaXZmcHFtb0ktOUcwb0xQWGVrb2FWQk15NWREN1ppNTJUM2VjZC1mdUdwb3liMGZvNWstUTNFbU1yRGw0dWFKVFoyNFI3TXdXM3g1dlRxYmZFTUxrUTRPMTdZYWtNR0FYdnZLbXJkT1haM0N0clRuQ3pzUkpoZEl3WnA3THpiTS1RTE12NmZGQWN2N3FrRVdrSzIzQ1plOFNLODYxS0R2YWpUcXhpZm00QTNUbk83M3NSUkZHTHItamZfdktWMGh3YkVnTmNFalJ6cld0Zw?oc=5",
+                            "date":  "2026-12-27",
+                            "read":  "1 min",
+                            "dek":  "Key facts: VKTX takeover hopes hit; deal unlikely before 2027 Phase 3; nearly 28% drop Dec. 21 TradingView",
+                            "body":  [
+                                         "Key facts: VKTX takeover hopes hit; deal unlikely before 2027 Phase 3; nearly 28% drop Dec. 21 TradingView",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
