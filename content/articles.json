@@ -11753,5 +11753,41 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-6a8cd3f0d5":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "UK biotech Compass Pathways wins FDA priority review for COMP360",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTWhldmhrUHJXQ21NdU1jYTM0ZDhzSWl4cXVXbGNrLTdNa0JMUFNCTjhBaTdtNUFRVEdYbFg1Z0Z2aDRwVGhnRGVzQmZOZUIzMVd2TEw5cXpJV21CRm9SV2xqYnNIYkNIaEVHRjY5SkRGN1JjY05NUk9wd1lmV05ITGVIdlRORkVyVkY0a09VRXZtUQ?oc=5",
+                            "date":  "2026-12-27",
+                            "read":  "1 min",
+                            "dek":  "UK biotech Compass Pathways wins FDA priority review for COMP360 더파마뉴스",
+                            "body":  [
+                                         "UK biotech Compass Pathways wins FDA priority review for COMP360 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-de63ff90fe":  {
+                            "eyebrow":  "Wire - NMPA oncology approval",
+                            "sourceType":  "thirdparty",
+                            "title":  "Kelun-Biotech Secures China’s NMPA Approval for Lunbotinib in Advanced Lung Cancer",
+                            "source":  "BioPharma APAC",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2loM2RZaWRfbkJoMWl6a3AtRUNydER5THh0a1VKNzNpWEtKNEpTcGNvVVNZY2JGRGh3Q1NHRnQ5cnFyMDh0Y0ttRHZQY2xIQjA0aHNaTUY2a1ZaNC1wSDQtd282a0tRbFdKRDdyb3BmQVZZdS1qYmdXRGIxTGpZRlBnTmg2QloyU1NfQ0h1Vi04c1c0b0xuYVZVWHBWWnB3akNEYjk2ZWlGMEtEem8zeGhGY1hJbFNQY1psNExvN0JEdG8?oc=5",
+                            "date":  "2026-12-27",
+                            "read":  "1 min",
+                            "dek":  "Kelun-Biotech Secures China’s NMPA Approval for Lunbotinib in Advanced Lung Cancer BioPharma APAC",
+                            "body":  [
+                                         "Kelun-Biotech Secures China’s NMPA Approval for Lunbotinib in Advanced Lung Cancer BioPharma APAC",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "policy"
+                                         ],
+                            "wire":  true
                         }
 }
