@@ -11717,5 +11717,23 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-f7de8765bb":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "The 2026 APAC Biopharma Glossary: 40 Terms Everyone Used This Year, Explained",
+                            "source":  "BioPharma APAC",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGJJYkowbFBYMHhqSC1jNEV6dEJIZmhqZDFwZzFUTDV2T29id0I4bnZfQ1ZnWWhON19hRWpiNnlYcVJZNk1qUFZpQ3dBWnZYWUtaby1EMzllSjBhOFN3S2M4NWs4VFE4SHhDd0xEeGZmdDhrQnNUWFlZeml5WHpwTDdzb0dQWDhyNVJYb1JtU0hfYUl4NVVMREVsb281RFItbkVpX0I3c1lBbFVLSHREX1p1QjhlZVpWN2U2SWdGWWI?oc=5",
+                            "date":  "2026-12-27",
+                            "read":  "1 min",
+                            "dek":  "The 2026 APAC Biopharma Glossary: 40 Terms Everyone Used This Year, Explained BioPharma APAC",
+                            "body":  [
+                                         "The 2026 APAC Biopharma Glossary: 40 Terms Everyone Used This Year, Explained BioPharma APAC",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
