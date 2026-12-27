@@ -11789,5 +11789,23 @@
                                              "policy"
                                          ],
                             "wire":  true
+                        },
+    "wire-ca500a0b82":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Japan revokes Tavneos approval, orders Kissei to improve operations",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vUG00RXRwQTIzWVBFTVlBMFJKSFpOTU5KSUxhYkxtUW9KY181LTZwREJNNjZlM01GX1RZaFVEakdPLTJWb3FKS3ZjUVBEdFI2ckxWYkNGVVFPcndmR1NNRldaQXZvRjBRNWg4R1NKNENtY2JHLUYydFI3Y0xJZw?oc=5",
+                            "date":  "2026-12-27",
+                            "read":  "1 min",
+                            "dek":  "Japan revokes Tavneos approval, orders Kissei to improve operations 더파마뉴스",
+                            "body":  [
+                                         "Japan revokes Tavneos approval, orders Kissei to improve operations 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
