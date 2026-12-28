@@ -12607,5 +12607,23 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-d5012845b1":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Korean drugmaker Yuhan licenses three allergy candidates from GI Innovation",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lZmJvNzE4ckxHNlNwcEFMdmNPSmdaUjhfSlBhU0FYdW8zdG55UzlTNUdBaFFCNTJIR04zUzNNOVVZa0FMN0gwbm5yRURSNUpGNGNPZnNtcUluMFJLcmFPcXBFbl9DeDZRZkFkZEVaaWUzSEFO?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "Korean drugmaker Yuhan licenses three allergy candidates from GI Innovation 더파마뉴스",
+                            "body":  [
+                                         "Korean drugmaker Yuhan licenses three allergy candidates from GI Innovation 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
