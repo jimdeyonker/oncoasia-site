@@ -5769,7 +5769,14 @@
                             "sections":  [
                                              "thirdparty"
                                          ],
-                            "wire":  true
+                            "wire":  true,
+                            "alsoCoveredBy":  [
+                                                  {
+                                                      "source":  "AASTOCKS.com",
+                                                      "url":  "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYml5NWNheHY4dzFNMHdJejBzR3o0clpnM2wxSkRiV3VWSER0NTJnZlFZbDJDQ2UwaTUtaGFTMU5xb2dzMDdMcTE2b010S2d1NEFDV1FPbVlGM0pfZkg3RkVMU05mNXU4RjBBZl9wZFpFaTk4RGRFOHAyY25iV2JLSnRrNmVhQQ?oc=5",
+                                                      "date":  "2026-12-28"
+                                                  }
+                                              ]
                         },
     "wire-b6badfabc8":  {
                             "eyebrow":  "Wire - China biotech licensing deal",
@@ -11985,6 +11992,186 @@
                                      ],
                             "sections":  [
                                              "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-8845120751":  {
+                            "eyebrow":  "Wire - Endpoints News",
+                            "sourceType":  "thirdparty",
+                            "title":  "Former HHS spokesperson calls Trump administration \u0027a joke\u0027",
+                            "source":  "Endpoints News",
+                            "sourceUrl":  "https://endpoints.news/former-hhs-spokesperson-calls-trump-administration-a-joke/",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "System.Xml.XmlElement",
+                            "body":  [
+                                         "System.Xml.XmlElement",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-bc59cac789":  {
+                            "eyebrow":  "Wire - Innovent Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "China Accepts NDA for Innovent\u0027s Ophthalmology Biologic Efdamrofusp Alfa in Wet AMD",
+                            "source":  "BioPharm International",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNXdqQ0JSN0F3cm9YSEhKSDdUXzdFTlR6QXZ0bDV5Tmsyamh6VnBFU2szVTJLd3hjS1VYdEVhQmZIY0xUQXZtSHNJakhodmYyc0JTbERuTU5DRlRlZS1OY2swcnJJQ0s2b3VCb21hbnEzUkJBWkp5RjNYbjYwWFNhbmx1OEt3ZEhUU21GRE9BVFg0c2lwM05vU3dGMFRHVEhTVW9Cdks4b2k1cHZpRE1WOWFWdnQxeFU1Q0JtbXpOSVRqZjdj?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "China Accepts NDA for Innovent\u0027s Ophthalmology Biologic Efdamrofusp Alfa in Wet AMD BioPharm International",
+                            "body":  [
+                                         "China Accepts NDA for Innovent\u0027s Ophthalmology Biologic Efdamrofusp Alfa in Wet AMD BioPharm International",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-31b8fef5bb":  {
+                            "eyebrow":  "Wire - Hengrui Pharmaceutical",
+                            "sourceType":  "thirdparty",
+                            "title":  "CSPC Pharmaceutical\u0027s In Vivo CAR-T Therapy SYS 6095 Injection Cleared for Clinical Trial in China",
+                            "source":  "BigGo Finance",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VV0lIWm55R0xqZDcxa20xenAyZ1UyQzRBU24xcFZNMjZGRjhfaGpaOEczajdaY0pWemFxZFdmSHdBWjJPLXpQTXpSc3I3Y1BDb21xRVRmRUFRNjRfLTVnLWJqbHVHYUhjTkh6d0N3a0h0bXFHSGc?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "CSPC Pharmaceutical\u0027s In Vivo CAR-T Therapy SYS 6095 Injection Cleared for Clinical Trial in China BigGo Finance",
+                            "body":  [
+                                         "CSPC Pharmaceutical\u0027s In Vivo CAR-T Therapy SYS 6095 Injection Cleared for Clinical Trial in China BigGo Finance",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-f9431bf487":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "How an Obesity-Drug Licensing Deal Put AbbVie (NYSE:ABBV) in the S\u0026P 500 Spotlight",
+                            "source":  "kalkine.com",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMFRWZmxLNWVTNnU1Q2ZaSE9WbWRac2EtVFdocW4xbVE1azFQeFVGX2h4MDNCUEJoUXA1S0lNV1FGNHlGYVJRYm05cjRvdHFMU09QWElIRUJZcTEwTmNMdU9pS1FnR3lWeUdqUnVCTlJjQ0pxZUI2d0lVTXB5emttYVRPWkl3NndhQk1PODBDcGZJdHNqM1dvOG9xUGFhazF1aVZaXzJxb1p4ekQxdDV6N0trVDc?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "How an Obesity-Drug Licensing Deal Put AbbVie (NYSE:ABBV) in the S\u0026P 500 Spotlight kalkine.com",
+                            "body":  [
+                                         "How an Obesity-Drug Licensing Deal Put AbbVie (NYSE:ABBV) in the S\u0026P 500 Spotlight kalkine.com",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-0071aad917":  {
+                            "eyebrow":  "Wire - NMPA oncology approval",
+                            "sourceType":  "thirdparty",
+                            "title":  "China Approves Lunbotinib for RET-Positive Lung Cancer",
+                            "source":  "Voice of Healthcare",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEdJYkdYZU5sdXkxRU8ySm5VSE5kcVliWVM4UUJNT0stdnFUNmt3Q2VPdmN5VUF4WWM0WEs0VkgtUXM1XzRZRDlGdW9Hb05YRndmYUZ3MWg4V1lkQkdJbUNXeHdTSE15UU5HamdkQ21iU1QxVWxyT3hUby1ZVVQ4QWtqa25rSW1NWkRURGxTZnlpc1ZMMGNGay1UbkM?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "China Approves Lunbotinib for RET-Positive Lung Cancer Voice of Healthcare",
+                            "body":  [
+                                         "China Approves Lunbotinib for RET-Positive Lung Cancer Voice of Healthcare",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "policy"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-56584d4875":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "AbbVie licenses long-acting GLP-1/GIP agonists from Raynovent in USD 2.2bn deal",
+                            "source":  "AllSci",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVdqLWl5bW5acXZoUzN4azc2SlFYckhOTVcxcmN1MWxId1lmUlZIY2ZwX0ZQeTc3V1hQQU5zSkQ3eGVfWlZYRnpVZndTVkdWY2UwTUQyUjBFWlZZajBzVF83NWFXMVRqNW9FLUYyODZFd0YtRFVhMjNsbjZUWVhMMnBkVWlGR3ZUUDN2N2tMbHRBQUcwR2ZWbi1n?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "AbbVie licenses long-acting GLP-1/GIP agonists from Raynovent in USD 2.2bn deal AllSci",
+                            "body":  [
+                                         "AbbVie licenses long-acting GLP-1/GIP agonists from Raynovent in USD 2.2bn deal AllSci",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-16a80e9a4b":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Fudan-Zhangjiang strikes CNY 120M deal with Guangzhou Pharma unit for China rights to DLL3 ADC",
+                            "source":  "AllSci",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQejlhVG9FemF4bENQbDctOEVyTmFCenpxbmE0Y2J1UjlhM3JZNGJjaV93eDhoak5KeVlvTXdDenNkUmlvWUFrZkhGVnkxZlVZU3hwUnFtU2haeXZXby1CQVQyR3Q3dFJyWkcwTS1vV2dxN19xVG52cHFuSEZhMi1wV1dkTXFRY2dqNVVGc1c4elJCMDN5a3BiZTVkVjAwNlppTkFv?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "Fudan-Zhangjiang strikes CNY 120M deal with Guangzhou Pharma unit for China rights to DLL3 ADC AllSci",
+                            "body":  [
+                                         "Fudan-Zhangjiang strikes CNY 120M deal with Guangzhou Pharma unit for China rights to DLL3 ADC AllSci",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-852a596bb1":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Chinese biotech Lannacheng licenses PET diagnostic LNC1007 for up to $236.25 million",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWUZtWktfVXdSaVpWWUhSYnlLM3NWSUdWd3ZqaG9CLU1BX0VnNFRlaUwzUmt0RzktTHlSZTlJU1psS2ZJeE1tSHlfMFVmTk9QWEN3NVNiRDBWUGt2VkFZQ0NWZzVXaHJMWXp2TGQzcWE5UnRySzJ5SGdqNFZic1BsQmxUTERQZ1U?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "Chinese biotech Lannacheng licenses PET diagnostic LNC1007 for up to $236.25 million 더파마뉴스",
+                            "body":  [
+                                         "Chinese biotech Lannacheng licenses PET diagnostic LNC1007 for up to $236.25 million 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-58d0390131":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Adagene sells antibody for ConjugateBio’s bispecific ADC for $8 million",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWFvVFlyNHVNTVNxczVBbXdhMVU1VEgwd01FMDNHX2NpSFBvbWgzWVhKbUxnVFFwYS1FekdrcU9KZVdKLUVXRFR5TElBRzFsOGhSSFlYamZQWEJ5OE1HSlU1QVRyRzdLYmZROFdIY0dKaWZMLXN1OUVjMVp4cFNCTnpiR25tVlk?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "Adagene sells antibody for ConjugateBio’s bispecific ADC for $8 million 더파마뉴스",
+                            "body":  [
+                                         "Adagene sells antibody for ConjugateBio’s bispecific ADC for $8 million 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-37bf96b9d5":  {
+                            "eyebrow":  "Wire - Innovent Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "Innovent wins NMPA acceptance for efdamrofusp alfa application",
+                            "source":  "Vietnam Investment Review",
+                            "sourceUrl":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b32ba7babd84ce78bceb23985ad7396\u0026url=https%3a%2f%2fvir.com.vn%2finnovent-wins-nmpa-acceptance-for-efdamrofusp-alfa-application-167993.html\u0026c=10661494553363757138\u0026mkt=en-us",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "Innovent Biologics announced regulatory acceptance of a new drug application for efdamrofusp alfa, a bispecific antibody for neovascular age-related macular degeneration, on 28 December 2026.",
+                            "body":  [
+                                         "Innovent Biologics announced regulatory acceptance of a new drug application for efdamrofusp alfa, a bispecific antibody for neovascular age-related macular degeneration, on 28 December 2026.",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
                                          ],
                             "wire":  true
                         }
