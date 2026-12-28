@@ -12571,5 +12571,23 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-6e9b502ea8":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Everest Medicines Inks RMB 4.38 Billion Licensing Deal With SinoCelltech for Autoimmune Therapy",
+                            "source":  "BioPharma APAC",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaDl1ZTJkUFloLW5XdkFDVXhlUzJPZ3UyRTZEN0FaTHV0dGdrQTVndXpNYmRIY3hGc05naFZYVGduZTAzLURKU3p2ZWhoSVY1RlpWQ1BjR3dOMGlmb19UT1czUGxEUGZJbncxQ1F3aXBNS0QwVlFxZlBlLVBWc2pUV29rVFV6RWFHMDAzVVlyc0R3ci04RDA3QU1OWm5teGpFMjM2U3JTYTV5Y3F1by0yRlZtZG5PSkVPTEJITDAxVG5EcWN2WWlYR2k2U0txWFJKbExlRnRR?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "Everest Medicines Inks RMB 4.38 Billion Licensing Deal With SinoCelltech for Autoimmune Therapy BioPharma APAC",
+                            "body":  [
+                                         "Everest Medicines Inks RMB 4.38 Billion Licensing Deal With SinoCelltech for Autoimmune Therapy BioPharma APAC",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
