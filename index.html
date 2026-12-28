@@ -575,14 +575,17 @@ rotateWire(); setInterval(rotateWire, 7000);
 const fmtTime=(tz,sec)=>new Intl.DateTimeFormat(undefined,sec?
   {timeZone:tz,hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}:
   {timeZone:tz,hour:'2-digit',minute:'2-digit',hour12:false});
+const fmtDate=new Intl.DateTimeFormat(undefined,{weekday:'long',year:'numeric',month:'long',day:'numeric'});
 const clockCells=[
   ['bjClock','Asia/Shanghai',1],['locClock',undefined,1],
   ['sgClock','Asia/Singapore',0],['tkClock','Asia/Tokyo',0],['slClock','Asia/Seoul',0],
   ['nyClock','America/New_York',0],['ldClock','Europe/London',0],['paClock','Europe/Paris',0]
 ].map(([id,tz,sec])=>[document.getElementById(id),fmtTime(tz,sec)]);
+const hdrDateEl=document.getElementById('hdrDate');
 function tick(){
   const now=new Date();
   for(const [el,f] of clockCells) el.textContent=f.format(now);
+  if(hdrDateEl) hdrDateEl.textContent=fmtDate.format(now);
 }
 tick(); setInterval(tick,1000);
 
