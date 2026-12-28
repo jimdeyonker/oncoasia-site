@@ -5775,6 +5775,11 @@
                                                       "source":  "AASTOCKS.com",
                                                       "url":  "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYml5NWNheHY4dzFNMHdJejBzR3o0clpnM2wxSkRiV3VWSER0NTJnZlFZbDJDQ2UwaTUtaGFTMU5xb2dzMDdMcTE2b010S2d1NEFDV1FPbVlGM0pfZkg3RkVMU05mNXU4RjBBZl9wZFpFaTk4RGRFOHAyY25iV2JLSnRrNmVhQQ?oc=5",
                                                       "date":  "2026-12-28"
+                                                  },
+                                                  {
+                                                      "source":  "AASTOCKS.com",
+                                                      "url":  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWlUQ0xWVlp2RjlGN19jYVNXcENpX3pLenFXcWRmR0VHby1nOXZNVjBiUEUzcWhib1RXRkU4dXVQdjAzbGFmY2hTWjRYSUNhNUlwcGhNNEI3aF95SnI1SktIc0ViTWExUjdFX1FnMktDS1ZpLUluX2JEQTJ3UzMwcGRiUXdlTU1nc3J1R000Y0ZqT3lJbnRTZGl1a29tN0VJQ2szSDVZc3pMUQ?oc=5",
+                                                      "date":  "2026-12-28"
                                                   }
                                               ]
                         },
@@ -11795,7 +11800,14 @@
                             "sections":  [
                                              "policy"
                                          ],
-                            "wire":  true
+                            "wire":  true,
+                            "alsoCoveredBy":  [
+                                                  {
+                                                      "source":  "더파마뉴스",
+                                                      "url":  "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVlZuQy13UGp0bm8tNGFWNFA3dWh3dHptdzNOM1FubmJDNG5XT1VRcHFRbzIwZjdoMjAtX0JocHpUUGVGSDFFbXB5YUJ5R3dkblN4RzUwMDRQOFNMazBQUHZGS2FKRjhGRTJCVzJ4Rl9LRzVodVRvTmpLUFRpaWhnTmVNZw?oc=5",
+                                                      "date":  "2026-12-28"
+                                                  }
+                                              ]
                         },
     "wire-ca500a0b82":  {
                             "eyebrow":  "Wire - China biotech licensing deal",
@@ -11867,7 +11879,14 @@
                             "sections":  [
                                              "thirdparty"
                                          ],
-                            "wire":  true
+                            "wire":  true,
+                            "alsoCoveredBy":  [
+                                                  {
+                                                      "source":  "TradingView",
+                                                      "url":  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcW1LdGFEU0tnQ1ZxV2RqRnBWWGZTb2h4UjlIVUkxS2p6cGlqSjBDc1dCeHg3WG5uNVc3cS1tdEQyZ2g4OHp0Z0FleXg4bldwZ0xhTlN3MWZpOVpXQ0N2WUFYNUpVUDJqMllCSlB1cTJ2RC1wZ0pTejllSno4WkQyZ3l2bUViWTFybmFpQjBmSFNWb1RhRlNhN3Q3eEhHSjJ4UDV5Mmg5UjFfOU5wSWlfaFZGMVMzQUhyejlFZmNYQ1FWa2JaX195ZnVyVUZaUDN2YWJ2SDhtdGIyZGQ4ZnZPbDFPMA?oc=5",
+                                                      "date":  "2026-12-28"
+                                                  }
+                                              ]
                         },
     "wire-ad5dd3e2cc":  {
                             "eyebrow":  "Wire - WuXi Biologics",
@@ -12172,6 +12191,186 @@
                                      ],
                             "sections":  [
                                              "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-3b63c264c2":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "U.S. biotech Cabaletta suspends rese-cel trials after patient death",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTkhJLTNPLWdaUV9SNmlmVFJVS1B3OHE2VXNTUnZjMnB2WmJJTzRUMGVOX2JLcjFwckZoTlFselk1TFdBTjRWLTFMcVpOUTZNMUpyY09SeEg5ZnhiNVFKRlpfTUhzVHdzYXl6RFR1N0pDMzNBaVlieE5UcFZkWWt0ZGJtcHZienFkT0pFeHgwTGdudDZwVkpr?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "U.S. biotech Cabaletta suspends rese-cel trials after patient death 더파마뉴스",
+                            "body":  [
+                                         "U.S. biotech Cabaletta suspends rese-cel trials after patient death 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-d95f5187b6":  {
+                            "eyebrow":  "Wire - WuXi Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "M Stanley: WUXI BIO (02269.HK) Signs Commercial Supply Agreement for Ficerafusp Alfa With Bicara, Breakthrough Expected in 2027",
+                            "source":  "AASTOCKS.com",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MdExwWDdSS1NYSUpRVXo0ZXlFRkVtMjRoRFYwOXVpSWtlWGNXNzY2Ti1rSmY1NTNfU1lzdHVsNDdpUm1MckJFaTJuMnFFWXhIT04xV19ZZmxuTnBSYmlHRlpVakVtWHBoZFF6b09TU2o?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "M Stanley: WUXI BIO (02269.HK) Signs Commercial Supply Agreement for Ficerafusp Alfa With Bicara, Breakthrough Expected in 2027 AASTOCKS.com",
+                            "body":  [
+                                         "M Stanley: WUXI BIO (02269.HK) Signs Commercial Supply Agreement for Ficerafusp Alfa With Bicara, Breakthrough Expected in 2027 AASTOCKS.com",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-988fcde68f":  {
+                            "eyebrow":  "Wire - Hengrui Pharmaceutical",
+                            "sourceType":  "thirdparty",
+                            "title":  "[2026 Year in Review] After a mixed 2026, Korean drugmakers await FDA decisions on liver cancer and reflux drugs",
+                            "source":  "Korea Biomedical Review",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jbzhncUhkd3c1SDRYVFBUSFZMbjJvWlFpUkRWdnpiZHl2SWZTRUZ3SlE0QVFTVEtKeEprTG1QQXU3c2Vjb3cwNlV2YzlvTlZ3V0IwN0xSMmdRckdBQW1uZFJuSFBqalZXTUlwU0hB0gFyQVVfeXFMTjhJU25oSVEwZjU5SENYUjd4Nm5HamZuMXA1ZGlnUmJjVXhsd3ktZFFHS0ZCRkwzTnpZRFpKREp1LUc5ZkQ3ZEhxR1NleWJ2b0hLV3FaUEVseTZLcktYYjBNUGlLUmc4ZFZXeDNBdXNGUHd3?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "[2026 Year in Review] After a mixed 2026, Korean drugmakers await FDA decisions on liver cancer and reflux drugs Korea Biomedical Review",
+                            "body":  [
+                                         "[2026 Year in Review] After a mixed 2026, Korean drugmakers await FDA decisions on liver cancer and reflux drugs Korea Biomedical Review",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-060b3b4546":  {
+                            "eyebrow":  "Wire - Innovent Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "AP Biosciences\u0027 Ophthalmic Drug IBI302 Wins Acceptance of China Marketing Application; 16-Week Dosing Interval Stands Out",
+                            "source":  "BigGo Finance",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkVVVUT21QenU4Y1luOTNxWmJkcS1RMFM2OWlZVXZwQ1hQa2dkajEzMnp5SUdZMmJacFVMSGd3LU9ya2ZBZzJzUUdMYXFUZmVzUGZnbFAyTkUwUTJkRV9DUnJRYTZENkg3ZTE5RU1CaEM2ekJJX0E?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "AP Biosciences\u0027 Ophthalmic Drug IBI302 Wins Acceptance of China Marketing Application; 16-Week Dosing Interval Stands Out BigGo Finance",
+                            "body":  [
+                                         "AP Biosciences\u0027 Ophthalmic Drug IBI302 Wins Acceptance of China Marketing Application; 16-Week Dosing Interval Stands Out BigGo Finance",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-952c2dbf35":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Behind the $100 Billion Out-Licensing Deals: Upfront Payments Just 6.3% as China\u0027s Innovative Drugs Enter a Realization-Rate Race",
+                            "source":  "BigGo Finance",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WSXYtN3hZQm9DYTB4T0pCODFZUHNiejY3b1pnRHRUMjV0OVRuYzR1ZEtYT2V1dkZwb0QxRDA5NjEyeElhaF9qSWFETndsVl9uUDQ3VEdrUlpUYm5fVW1yLU1wa2Y3R0hvRGpsZm5XNnBEQmdzd3c?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "Behind the $100 Billion Out-Licensing Deals: Upfront Payments Just 6.3% as China\u0027s Innovative Drugs Enter a Realization-Rate Race BigGo Finance",
+                            "body":  [
+                                         "Behind the $100 Billion Out-Licensing Deals: Upfront Payments Just 6.3% as China\u0027s Innovative Drugs Enter a Realization-Rate Race BigGo Finance",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-eb5b9dc308":  {
+                            "eyebrow":  "Wire - Simcere Pharmaceutical",
+                            "sourceType":  "thirdparty",
+                            "title":  "Simcere Pharmaceutical Pays CNY 1.5 Billion for Greater China Rights to InventisBio\u0027s Psoriasis Drug",
+                            "source":  "BigGo Finance",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOSkFRVjQ2d1FJZDlJWnBMQW9mUUR5M0NPbGJXa2o0Uk45MTl1TUtLbHVKcHpXajd2SVgzQ2luYlZCdHpRamozZVpvRmdiWXhvc3RYbnZWbUtheGVEeEJoMm5CQ2pSamR2b2RiZkFTRDVrMW52bmc?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "Simcere Pharmaceutical Pays CNY 1.5 Billion for Greater China Rights to InventisBio\u0027s Psoriasis Drug BigGo Finance",
+                            "body":  [
+                                         "Simcere Pharmaceutical Pays CNY 1.5 Billion for Greater China Rights to InventisBio\u0027s Psoriasis Drug BigGo Finance",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-234078fb94":  {
+                            "eyebrow":  "Wire - Simcere Pharmaceutical",
+                            "sourceType":  "thirdparty",
+                            "title":  "SIMCERE PHARMA (02096.HK) Obtains Manufacturing and Commercialization Licenses for Nimeixitini From INVENTISBIO (688382.SH)",
+                            "source":  "AASTOCKS.com",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYXlONG9jSzhpbm5oWlpsTG9lNGlwRUNHYlFsU1hGSjRqNTliaUZEOC01MEV0RnRWXzA3STMxa1NKOXJIQmNJNXFvQ0dhZmFOYm9ib1A0anZYbTRnbEVTT3JHbTlUb3BpdmVXdjRBcmxHUU4wclVqV3NyVjY2dkJwbDZ3Yjh6NEdRWXpXSWh6SWREYllJMFE?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "SIMCERE PHARMA (02096.HK) Obtains Manufacturing and Commercialization Licenses for Nimeixitini From INVENTISBIO (688382.SH) AASTOCKS.com",
+                            "body":  [
+                                         "SIMCERE PHARMA (02096.HK) Obtains Manufacturing and Commercialization Licenses for Nimeixitini From INVENTISBIO (688382.SH) AASTOCKS.com",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-3768e94988":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "EVEREST MED (01952.HK) Obtains Exclusive License for SCT 650C From Shenzhou Cell Engineering, Involving Up to RMB4.38B",
+                            "source":  "AASTOCKS.com",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOERFN3BrUFVhQk5pOFUtN3RmZmcwdzE5azNiVWl2SjUxakpXZ2E5OTRRd0JoN3g2VDVKdTQzTG5SVWZpVF9NWXBRVHpoV1p3akFoSDhFN1JGSlJEeHhhMVo5MjZlQzZhcFlrV3BkSmJYaF9IUDNKNHNsaHBjdWFpUXVZTjlJQQ?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "EVEREST MED (01952.HK) Obtains Exclusive License for SCT 650C From Shenzhou Cell Engineering, Involving Up to RMB4.38B AASTOCKS.com",
+                            "body":  [
+                                         "EVEREST MED (01952.HK) Obtains Exclusive License for SCT 650C From Shenzhou Cell Engineering, Involving Up to RMB4.38B AASTOCKS.com",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-df302a4c9b":  {
+                            "eyebrow":  "Wire - Innovent Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "INNOVENT BIO (01801.HK) IBI302 New Drug Application Accepted",
+                            "source":  "AASTOCKS.com",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4SXh1bkpEV01wQk9lSnpsWjdQVjdTeUNmdl9TXzRsVDEzaldwV1ZSdng3c3VMVWdWdi1xbEFFUUhkWXBvdjNTS0pXa0F3eFMxNGhEd0NQRDVnS0JlS3ZzYVo1US04X3dkZVp1cnlXNVQ?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "INNOVENT BIO (01801.HK) IBI302 New Drug Application Accepted AASTOCKS.com",
+                            "body":  [
+                                         "INNOVENT BIO (01801.HK) IBI302 New Drug Application Accepted AASTOCKS.com",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-77a0e384c3":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Year in Review: China’s Biotech Rise Tests Research Safeguards and Drug Funding",
+                            "source":  "Caixin Global",
+                            "sourceUrl":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b32c14164664284af47c507cf17e62d\u0026url=https%3a%2f%2fwww.caixinglobal.com%2f2026-12-28%2fyear-in-review-chinas-biotech-rise-tests-research-safeguards-and-drug-funding-102519890.html\u0026c=8656011649532779995\u0026mkt=en-us",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "Record overseas licensing deals and pioneering treatments strengthened China’s role in drug development, while research scandals and payment gaps exposed weaknesses ...",
+                            "body":  [
+                                         "Record overseas licensing deals and pioneering treatments strengthened China’s role in drug development, while research scandals and payment gaps exposed weaknesses ...",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
                                          ],
                             "wire":  true
                         }

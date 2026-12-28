@@ -30,5 +30,29 @@
         "matched":  "wire-68cda1a5cd",
         "jaccard":  0.429,
         "at":  "2026-12-28T19:37:38.9735322+00:00"
+    },
+    {
+        "title":  "M Stanley: WUXI BIO (02269.HK) Signs Commercial Supply Agreement for Ficerafusp Alfa With Bicara, Breakthrough Expected in 2027",
+        "src":  "AASTOCKS.com",
+        "url":  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MdExwWDdSS1NYSUpRVXo0ZXlFRkVtMjRoRFYwOXVpSWtlWGNXNzY2Ti1rSmY1NTNfU1lzdHVsNDdpUm1MckJFaTJuMnFFWXhIT04xV19ZZmxuTnBSYmlHRlpVakVtWHBoZFF6b09TU2o?oc=5",
+        "matched":  "wire-356f73e835",
+        "jaccard":  0.368,
+        "at":  "2026-12-28T20:06:30.5078276+00:00"
+    },
+    {
+        "title":  "INNOVENT BIO (01801.HK) IBI302 New Drug Application Accepted",
+        "src":  "AASTOCKS.com",
+        "url":  "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4SXh1bkpEV01wQk9lSnpsWjdQVjdTeUNmdl9TXzRsVDEzaldwV1ZSdng3c3VMVWdWdi1xbEFFUUhkWXBvdjNTS0pXa0F3eFMxNGhEd0NQRDVnS0JlS3ZzYVo1US04X3dkZVp1cnlXNVQ?oc=5",
+        "matched":  "wire-1830d312d7",
+        "jaccard":  0.308,
+        "at":  "2026-12-28T20:06:30.9356270+00:00"
+    },
+    {
+        "title":  "Year in Review: China’s Biotech Rise Tests Research Safeguards and Drug Funding",
+        "src":  "Caixin Global",
+        "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b32c14164664284af47c507cf17e62d\u0026url=https%3a%2f%2fwww.caixinglobal.com%2f2026-12-28%2fyear-in-review-chinas-biotech-rise-tests-research-safeguards-and-drug-funding-102519890.html\u0026c=8656011649532779995\u0026mkt=en-us",
+        "matched":  "wire-1b4e4d038a",
+        "jaccard":  0.308,
+        "at":  "2026-12-28T20:06:30.9841423+00:00"
     }
 ]
