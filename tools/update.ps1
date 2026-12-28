@@ -354,7 +354,9 @@ try {
           continue
         }
       } else {
-        $c.DupOf = $dupHit.Id
+        # Add-Member, not plain assignment: [pscustomobject] has a fixed property set,
+        # so $c.DupOf = x throws "property cannot be found" and kills the whole ingest run
+        $c | Add-Member -MemberType NoteProperty -Name DupOf -Value $dupHit.Id -Force
         $reviewQ += [pscustomobject]@{ title = $c.Title; src = $c.Src; url = $c.Link; matched = $dupHit.Id; jaccard = [math]::Round($dupHit.Score, 3); at = (Get-Date).ToString('o') }
         Log ('dedup review: "' + $c.Title + '" flagged vs ' + $dupHit.Id)
       }
