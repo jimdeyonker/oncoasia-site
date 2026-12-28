@@ -12553,5 +12553,23 @@
                                              "thirdparty"
                                          ],
                             "wire":  true
+                        },
+    "wire-a9fdc6163a":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Sanofi’s Cablivi wins FDA approval for adult aTTP without plasma exchange",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcWoyZU1jM051bzg0dDJ3Zl9ndGFIcGZEdlItSWRFYlNsWi1JamQwQWJiOUNVenNZRmprSjhySG1tUmV3X1lHWXBCRmlYS2l0ekI5QldCVldpaDBKYnlaMXVlMGhWMUFQQnhVU0Z6Mk1NLWI3SDVlT0dEclRWMUJZZG1zMHZRZS1ocWFhbEVPSm5lNWxj?oc=5",
+                            "date":  "2026-12-27",
+                            "read":  "1 min",
+                            "dek":  "Sanofi’s Cablivi wins FDA approval for adult aTTP without plasma exchange 더파마뉴스",
+                            "body":  [
+                                         "Sanofi’s Cablivi wins FDA approval for adult aTTP without plasma exchange 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
