@@ -166,5 +166,13 @@
         "matched":  "wire-dcec96b17f",
         "jaccard":  0.4,
         "at":  "2026-12-29T10:44:38.8722346+00:00"
+    },
+    {
+        "title":  "Journey Medical (DERM) Expands Maruho License Agreement For Qbrexza Into China; Stock Up",
+        "src":  "RTTNews",
+        "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b33ce71b2c448a0be38eb3986f6e41f\u0026url=https%3a%2f%2fwww.rttnews.com%2f3725898%2fjourney-medical-derm-expands-maruho-license-agreement-for-qbrexza-into-china-stock-up.aspx\u0026c=2532840536787089498\u0026mkt=en-us",
+        "matched":  "wire-4c765d3ae3",
+        "jaccard":  0.333,
+        "at":  "2026-12-29T15:15:02.2724280+00:00"
     }
 ]
