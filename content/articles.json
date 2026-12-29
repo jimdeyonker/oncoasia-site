@@ -12512,6 +12512,11 @@
                                                       "source":  "Pharmabiz",
                                                       "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b3414294f3c40f8a71eb6e461b4b7e0\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
                                                       "date":  "2026-12-29"
+                                                  },
+                                                  {
+                                                      "source":  "Pharmabiz",
+                                                      "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b341dee885f49a3b7bd15dca3c114dd\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
+                                                      "date":  "2026-12-29"
                                                   }
                                               ]
                         },
@@ -13206,6 +13211,24 @@
                             "dek":  "System.Xml.XmlElement",
                             "body":  [
                                          "System.Xml.XmlElement",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-716039b039":  {
+                            "eyebrow":  "Wire - Fierce Biotech",
+                            "sourceType":  "thirdparty",
+                            "title":  "The Future of Medicine Is Built in Ohio",
+                            "source":  "Fierce Biotech",
+                            "sourceUrl":  "https://www.fiercebiotech.com/resource/future-medicine-built-ohio-0",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "The Future of Medicine Is Built in Ohio From discovery to commercialization, Ohio brings together world-class research institutions, innovative life sciences companies and a skilled life sciences workforce. See how the O...",
+                            "body":  [
+                                         "The Future of Medicine Is Built in Ohio From discovery to commercialization, Ohio brings together world-class research institutions, innovative life sciences companies and a skilled life sciences workforce. See how the O...",
                                          "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
                                      ],
                             "sections":  [
