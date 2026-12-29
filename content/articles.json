@@ -12472,6 +12472,11 @@
                                                       "source":  "Pharmabiz",
                                                       "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b33b5ca6eaa45999b567e062ddc9f31\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
                                                       "date":  "2026-12-29"
+                                                  },
+                                                  {
+                                                      "source":  "Pharmabiz",
+                                                      "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b33c1a1987448f5921e83a6915fcef9\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
+                                                      "date":  "2026-12-29"
                                                   }
                                               ]
                         },
@@ -12959,7 +12964,14 @@
                             "sections":  [
                                              "deals"
                                          ],
-                            "wire":  true
+                            "wire":  true,
+                            "alsoCoveredBy":  [
+                                                  {
+                                                      "source":  "grafa.com",
+                                                      "url":  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQjlZb2tHUmFvbE5IOHUzRzBVQmE4QXlwM2VSbFBJUFJ0NWdTRjN2Uk54cUUtdjhyXzd1bk9xaktkS1dwbnl4b3NkVUFxUi16S3hGdHBZazE4cXNrcDk5YkhYSWQ0WFdacUdFZ0pvbEhqZDZHbW9EeUtfVG5lNkl1OFU0dFpQMndfeTNpamZKTlJ5NzQ?oc=5",
+                                                      "date":  "2026-12-29"
+                                                  }
+                                              ]
                         },
     "wire-658cb0e787":  {
                             "eyebrow":  "Wire - China biotech licensing deal",
@@ -12994,6 +13006,42 @@
                                      ],
                             "sections":  [
                                              "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-a08413a4c1":  {
+                            "eyebrow":  "Wire - Innovent Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "Innovent seeking China approval for potential first-in-class dual VEGF and complement inhibitor in wet AMD",
+                            "source":  "AllSci",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMnczNDJNTUNxNHZwTF91dEFiWjdjRHFadkRJY195N190dmRjTGh6YjJuR0taWTRkZzBOVUdWY3FBaThtTWpscFB2OFRORDRsVE1wNXI1N2JlcmVPd0YzNFdTRk1uSGl4N3FDVjlGOExlSjBXNk1Dc2RKZy1CajhYVFpHT3JuLUh3eEpRak5OQUtXQklRRldCMkV0M2J1aEZoNEUwR1VZNkw?oc=5",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "Innovent seeking China approval for potential first-in-class dual VEGF and complement inhibitor in wet AMD AllSci",
+                            "body":  [
+                                         "Innovent seeking China approval for potential first-in-class dual VEGF and complement inhibitor in wet AMD AllSci",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-be1e6849eb":  {
+                            "eyebrow":  "Wire - WuXi Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "In the final week of 2026, tech chips remain shrouded in fog",
+                            "source":  "Longbridge",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SaGRHQUYtNVFKdTBCM1B1YkJETGpGWEljVzlQZVpHRTA5MF9tcmExakhjWm00Y0IxOTRwT0hRVjBJUzdSOG1mbFQzWHRIQnRMaHZF?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "In the final week of 2026, tech chips remain shrouded in fog Longbridge",
+                            "body":  [
+                                         "In the final week of 2026, tech chips remain shrouded in fog Longbridge",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
                                          ],
                             "wire":  true
                         }
