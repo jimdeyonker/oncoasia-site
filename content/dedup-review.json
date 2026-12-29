@@ -174,5 +174,13 @@
         "matched":  "wire-4c765d3ae3",
         "jaccard":  0.333,
         "at":  "2026-12-29T15:15:02.2724280+00:00"
+    },
+    {
+        "title":  "China\u0027s first national centralized procurement of monoclonal antibody biologics opens bids in Hefei, with nearly 30 companies vying for a market exceeding 30 billion yuan",
+        "src":  "finance.biggo.com",
+        "url":  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PRW13N01fN2JKcFlHU01QQV9DUGI3VHFsMTJTZHUwU0F0Y21TcFlqQ0FVV2FXX2oxX0JtWm5LY1g5VWZES3JrbFB1S0FvLXoyZUpfcG90YmpYS3FXSGlnNkVZNEtfVkFJTk5ZY19QQnBwRXV6VXc?oc=5",
+        "matched":  "wire-5e90f71f05",
+        "jaccard":  0.32,
+        "at":  "2026-12-29T23:58:21.5574528+00:00"
     }
 ]

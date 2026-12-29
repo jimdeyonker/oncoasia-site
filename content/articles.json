@@ -12537,6 +12537,11 @@
                                                       "source":  "Pharmabiz",
                                                       "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b343f0dea1445a6a54f10210a576bb1\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
                                                       "date":  "2026-12-29"
+                                                  },
+                                                  {
+                                                      "source":  "Pharmabiz",
+                                                      "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b3449148d6c421b82e57c5dcbab213c\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
+                                                      "date":  "2026-12-29"
                                                   }
                                               ]
                         },
@@ -13254,6 +13259,42 @@
                             "dek":  "The Future of Medicine Is Built in Ohio From discovery to commercialization, Ohio brings together world-class research institutions, innovative life sciences companies and a skilled life sciences workforce. See how the O...",
                             "body":  [
                                          "The Future of Medicine Is Built in Ohio From discovery to commercialization, Ohio brings together world-class research institutions, innovative life sciences companies and a skilled life sciences workforce. See how the O...",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-b4db872be4":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Former Kingnet Executive Emerges as Frontrunner to Lead Wemade",
+                            "source":  "THE ELEC, Korea Electronics Industry Media",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XYUtiMk8yeHVpNXA3ekFIUlQ2UkJ1a2xSNkdvcUh3a0dRVmFNaHphQUZiRVRDWkU2Tld5aFFrc0xHOTJ6d21tM3FOdjB0aWNpSFJvSnE5MFRnSzR4bGYwTFZEYmw5SmM?oc=5",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "Former Kingnet Executive Emerges as Frontrunner to Lead Wemade THE ELEC, Korea Electronics Industry Media",
+                            "body":  [
+                                         "Former Kingnet Executive Emerges as Frontrunner to Lead Wemade THE ELEC, Korea Electronics Industry Media",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-769a84a716":  {
+                            "eyebrow":  "Wire - Innovent Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "China\u0027s first national centralized procurement of monoclonal antibody biologics opens bids in Hefei, with nearly 30 companies vying for a market exceeding 30 billion yuan",
+                            "source":  "finance.biggo.com",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PRW13N01fN2JKcFlHU01QQV9DUGI3VHFsMTJTZHUwU0F0Y21TcFlqQ0FVV2FXX2oxX0JtWm5LY1g5VWZES3JrbFB1S0FvLXoyZUpfcG90YmpYS3FXSGlnNkVZNEtfVkFJTk5ZY19QQnBwRXV6VXc?oc=5",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "China\u0027s first national centralized procurement of monoclonal antibody biologics opens bids in Hefei, with nearly 30 companies vying for a market exceeding 30 billion yuan finance.biggo.com",
+                            "body":  [
+                                         "China\u0027s first national centralized procurement of monoclonal antibody biologics opens bids in Hefei, with nearly 30 companies vying for a market exceeding 30 billion yuan finance.biggo.com",
                                          "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
                                      ],
                             "sections":  [
