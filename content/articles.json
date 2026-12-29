@@ -5780,6 +5780,11 @@
                                                       "source":  "AASTOCKS.com",
                                                       "url":  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWlUQ0xWVlp2RjlGN19jYVNXcENpX3pLenFXcWRmR0VHby1nOXZNVjBiUEUzcWhib1RXRkU4dXVQdjAzbGFmY2hTWjRYSUNhNUlwcGhNNEI3aF95SnI1SktIc0ViTWExUjdFX1FnMktDS1ZpLUluX2JEQTJ3UzMwcGRiUXdlTU1nc3J1R000Y0ZqT3lJbnRTZGl1a29tN0VJQ2szSDVZc3pMUQ?oc=5",
                                                       "date":  "2026-12-28"
+                                                  },
+                                                  {
+                                                      "source":  "AASTOCKS.com",
+                                                      "url":  "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PcWgtSXZMZXJJSGdsSDFqU3E1elBfZU9JcWRVd3hoN3c5QjBGMnk3T2xwdjY3Q2dfVk1CUURxYjV3LXpSb1UwTFdpamRWenFxUnRNSUc3M2s0TWFmTXlXbl9zcC04dzRkUFRkbEh3dm4?oc=5",
+                                                      "date":  "2026-12-28"
                                                   }
                                               ]
                         },
@@ -12426,7 +12431,14 @@
                             "sections":  [
                                              "thirdparty"
                                          ],
-                            "wire":  true
+                            "wire":  true,
+                            "alsoCoveredBy":  [
+                                                  {
+                                                      "source":  "Pharmabiz",
+                                                      "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b336921654d4ea88fd6a9270f189631\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fNewsDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=4854893159607259504\u0026mkt=en-us",
+                                                      "date":  "2026-12-28"
+                                                  }
+                                              ]
                         },
     "wire-08d9e82269":  {
                             "eyebrow":  "Wire - Hengrui Pharmaceutical",
@@ -12835,6 +12847,24 @@
                             "dek":  "Jiangsu Hengrui Pharmaceuticals Granted 385,800 Restricted Share Units on Dec. 28, 2026 TipRanks",
                             "body":  [
                                          "Jiangsu Hengrui Pharmaceuticals Granted 385,800 Restricted Share Units on Dec. 28, 2026 TipRanks",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-ec59ed2980":  {
+                            "eyebrow":  "Wire - WuXi Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "Sanyou Biopharmaceuticals",
+                            "source":  "yespress.io",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81V0MxOWdjMzBrbVI4bm14TVNEYWw1QXZ1bEloY0I0bEJYTFhmcTlWR055UFBEY1NveUJyTENtNTNXN2ZDd3V6S0NaOVZsMTdkVWVIZ0c3SG4?oc=5",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "Sanyou Biopharmaceuticals yespress.io",
+                            "body":  [
+                                         "Sanyou Biopharmaceuticals yespress.io",
                                          "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
                                      ],
                             "sections":  [
