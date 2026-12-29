@@ -12502,6 +12502,11 @@
                                                       "source":  "Pharmabiz",
                                                       "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b33fa5b6f3f4900964e3a97cdbf36b1\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
                                                       "date":  "2026-12-29"
+                                                  },
+                                                  {
+                                                      "source":  "Pharmabiz",
+                                                      "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b34091bbf024668ae89284a31b2c2ad\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
+                                                      "date":  "2026-12-29"
                                                   }
                                               ]
                         },
@@ -13128,6 +13133,42 @@
                                      ],
                             "sections":  [
                                              "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-08302167ef":  {
+                            "eyebrow":  "Wire - NMPA oncology approval",
+                            "sourceType":  "thirdparty",
+                            "title":  "Kelun wins China nod for lunbotinib as RET race heats up",
+                            "source":  "BioWorld News",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMingFBVV95cUxORVlONVRQV3lkOVl1OTdJdzc0ZEdNMFZzazkzbTMxcXU5WkhYWTJnMk1UX0Z4dEhBRXVhSGpacU9qZ3poLU1DMVRyRkNlNzB4VXpDRm9rcUdjb25lS1dMWTlndnQzQWtOWERRQ0ZjUlI2LUZMT1VqbFQxQlVVQmJfQmxfLW1FUnlYVnQ0MjJDSEhpRmVGRXIzMHJOSzY4Zw?oc=5",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "Kelun wins China nod for lunbotinib as RET race heats up BioWorld News",
+                            "body":  [
+                                         "Kelun wins China nod for lunbotinib as RET race heats up BioWorld News",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "policy"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-80b3208fa7":  {
+                            "eyebrow":  "Wire - NMPA oncology approval",
+                            "sourceType":  "thirdparty",
+                            "title":  "CSPC’s SYS-6095 gains clearance for clinical trials",
+                            "source":  "BioWorld News",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM0ZrVDBVQVFwSWZydVFyS2w1V0c3MmlpbDVuMzlBVUJYWXNpUHk5ekFhalN5aW1yV0h5SkFPNmtJcjJvN09hU0J1c1d3c3Bxd1FsOENkelBxUkhCeG1CZnVmT2RrcWg5OGl3X2YzYkhwUFVPMHdULUFHWWR1QlRKMXY4NGR2a1R6d3RSSy1GZS1JUElkSUE?oc=5",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "CSPC’s SYS-6095 gains clearance for clinical trials BioWorld News",
+                            "body":  [
+                                         "CSPC’s SYS-6095 gains clearance for clinical trials BioWorld News",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "policy"
                                          ],
                             "wire":  true
                         }
