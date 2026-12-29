@@ -12507,6 +12507,11 @@
                                                       "source":  "Pharmabiz",
                                                       "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b34091bbf024668ae89284a31b2c2ad\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
                                                       "date":  "2026-12-29"
+                                                  },
+                                                  {
+                                                      "source":  "Pharmabiz",
+                                                      "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b3414294f3c40f8a71eb6e461b4b7e0\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
+                                                      "date":  "2026-12-29"
                                                   }
                                               ]
                         },
@@ -13169,6 +13174,42 @@
                                      ],
                             "sections":  [
                                              "policy"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-a706acf5bc":  {
+                            "eyebrow":  "Wire - Fierce Biotech",
+                            "sourceType":  "thirdparty",
+                            "title":  "Former Pfizer CSO, NVIDIA \u0026 Lilly on AI Drug Discovery",
+                            "source":  "Fierce Biotech",
+                            "sourceUrl":  "https://www.fiercebiotech.com/resource/former-pfizer-cso-nvidia-lilly-ai-drug-discovery",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "Former Pfizer CSO, NVIDIA \u0026amp; Lilly on AI Drug Discovery Is AI delivering on its promise in drug discovery? Hear from former Pfizer CSO Dr. Mikael Dolsten and leaders from NVIDIA and Eli Lilly as they explore real-worl...",
+                            "body":  [
+                                         "Former Pfizer CSO, NVIDIA \u0026amp; Lilly on AI Drug Discovery Is AI delivering on its promise in drug discovery? Hear from former Pfizer CSO Dr. Mikael Dolsten and leaders from NVIDIA and Eli Lilly as they explore real-worl...",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-7537e5750a":  {
+                            "eyebrow":  "Wire - Endpoints News",
+                            "sourceType":  "thirdparty",
+                            "title":  "Moderna wins appeal in patent case against Roivant, Arbutus",
+                            "source":  "Endpoints News",
+                            "sourceUrl":  "https://endpoints.news/moderna-wins-appeal-in-patent-case-against-roivant-arbutus/",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "System.Xml.XmlElement",
+                            "body":  [
+                                         "System.Xml.XmlElement",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
                                          ],
                             "wire":  true
                         }
