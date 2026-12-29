@@ -11811,6 +11811,11 @@
                                                       "source":  "더파마뉴스",
                                                       "url":  "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVlZuQy13UGp0bm8tNGFWNFA3dWh3dHptdzNOM1FubmJDNG5XT1VRcHFRbzIwZjdoMjAtX0JocHpUUGVGSDFFbXB5YUJ5R3dkblN4RzUwMDRQOFNMazBQUHZGS2FKRjhGRTJCVzJ4Rl9LRzVodVRvTmpLUFRpaWhnTmVNZw?oc=5",
                                                       "date":  "2026-12-28"
+                                                  },
+                                                  {
+                                                      "source":  "Indian Pharma Post",
+                                                      "url":  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeVk0VVdyMHpxSkZ4ZHBBWGd4UThHZzJMSGNlc1pWM3FJSFpTSHczZnpCUnFrZFptcExHcF9lWEhTR285bXBUQzVRNExGV2kzTFNPR2Izc3BCR3ZkbVlEU2ZEU1VNMzR3QUZ4Q3l0SXpQajBLTEZBd2tLdzhEWDV4NTJFOWIyV0FoVk9UeUk3RHhXOHZMcHY4Yk1kWndVMWctbWI2b3FFLTB5WVFxWXVwUnpsZmZWUlZGZHfSAcABQVVfeXFMUG1rOEFFVFAxbFIzdnVMa0x4OUJOSUc2bV9ULW9RaWw5LUswN0habVhwWE0ycy1WZWlTX0xCbG9BaEZ0QnFBV0t3WUI4MmhqMFprZGkwQklPQ3d4OWVzNk4xWVFDd0M2N3FVUjlON2d3M0NNTEFQeHVkOGN5SmYtRTVJb0FacjFnNVpqR0tKSkwyd1VaZ1M4aDhIMm82WnE0SWUtSzFJM0p0dmJlRDB0MXFZMVBrVmZZVUdNUkZ5WXpL?oc=5",
+                                                      "date":  "2026-12-29"
                                                   }
                                               ]
                         },
@@ -12447,6 +12452,11 @@
                                                       "source":  "Pharmabiz",
                                                       "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b3384143cf74101a451943ca0f29d7a\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
                                                       "date":  "2026-12-28"
+                                                  },
+                                                  {
+                                                      "source":  "Pharmabiz",
+                                                      "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b338f0dc05240b3b81899d2e57fd226\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
+                                                      "date":  "2026-12-29"
                                                   }
                                               ]
                         },
@@ -12875,6 +12885,42 @@
                             "dek":  "Sanyou Biopharmaceuticals yespress.io",
                             "body":  [
                                          "Sanyou Biopharmaceuticals yespress.io",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-91c056416d":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Foresee Pharmaceuticals licenses ALDH2 activator pipeline to Mitovera in deal of $478 million",
+                            "source":  "Indian Pharma Post",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZWJZdnVwR0tmVHBPdXppV3RGTTVYa1NuNVAzcEhHUUZZNDhLWHdoSEFXc1JMaUVjS0xFZlZ4TGdhVGY5M05yeTZyQjJaOEhyNnJMNWtqcEVoamMzVi1LaURObXp4RjZhdjRNaW80elY3cVBaUWlsaGpPRXV6LTA5ZFJRS2tVRnppb2h3aUs0VnVsTHVqcVB5elV6X0kyNUwwd0lucFgtd284SWJ0alppQWlYb2t4WFlpXzQybVZXQzBNcWlOR19zdmFVU2pRcGvSAdYBQVVfeXFMTnJjZWhFZDFGZDRaR2hNWnN4OFhwNGJ0aFcyS3g4eV9OdnUwRmhSTThZbkt1dmR0cF9wbWJhWUd5Nkdtd0loQy0yT1pObUh3Wllzcm9hUXpzMFNBX0VsbFU5ek1tdkJXblRUTWJDUWJJZktMSzBQUEZ1RVJfemRnbTM2Y2pRdTRHMWJvZ2tWWWZCa1VrZ1NwX1NhMFM3ZjQ1bkYyc0dTUEhLcjNZNlBrZ2RoSXh0blJ0d1FDMDhWZlVrMmVZSC0zTE92b2t2ZmpUMENsQWNhZw?oc=5",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "Foresee Pharmaceuticals licenses ALDH2 activator pipeline to Mitovera in deal of $478 million Indian Pharma Post",
+                            "body":  [
+                                         "Foresee Pharmaceuticals licenses ALDH2 activator pipeline to Mitovera in deal of $478 million Indian Pharma Post",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-a73c29f6b2":  {
+                            "eyebrow":  "Wire - WuXi Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "1FW2.VI interactive stock chart | WUXI BIOLOGICS CAYMAN INC stock",
+                            "source":  "Yahoo Finance UK",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrVEhESW9HQnE2SVFhbnJ1MmdEQTl5TnktazZzMnRiZnFKR1VkcjBMc1RqMkpRYjJkd1NlNm92R3Fadkxtd1JNYUVBbHp6dUd0MWszUQ?oc=5",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "1FW2.VI interactive stock chart | WUXI BIOLOGICS CAYMAN INC stock Yahoo Finance UK",
+                            "body":  [
+                                         "1FW2.VI interactive stock chart | WUXI BIOLOGICS CAYMAN INC stock Yahoo Finance UK",
                                          "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
                                      ],
                             "sections":  [
