@@ -12482,6 +12482,11 @@
                                                       "source":  "Pharmabiz",
                                                       "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b33ce6f627242dd970f72c6cdfff82e\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
                                                       "date":  "2026-12-29"
+                                                  },
+                                                  {
+                                                      "source":  "Pharmabiz",
+                                                      "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b33d90256a949caab3688c7a67481ef\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
+                                                      "date":  "2026-12-29"
                                                   }
                                               ]
                         },
@@ -13066,6 +13071,13 @@
                             "sections":  [
                                              "deals"
                                          ],
-                            "wire":  true
+                            "wire":  true,
+                            "alsoCoveredBy":  [
+                                                  {
+                                                      "source":  "grafa.com",
+                                                      "url":  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQjlZb2tHUmFvbE5IOHUzRzBVQmE4QXlwM2VSbFBJUFJ0NWdTRjN2Uk54cUUtdjhyXzd1bk9xaktkS1dwbnl4b3NkVUFxUi16S3hGdHBZazE4cXNrcDk5YkhYSWQ0WFdacUdFZ0pvbEhqZDZHbW9EeUtfVG5lNkl1OFU0dFpQMndfeTNpamZKTlJ5NzQ?oc=5",
+                                                      "date":  "2026-12-29"
+                                                  }
+                                              ]
                         }
 }
