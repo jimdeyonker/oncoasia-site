@@ -12661,5 +12661,23 @@
                                              "policy"
                                          ],
                             "wire":  true
+                        },
+    "wire-40541f1d64":  {
+                            "eyebrow":  "Wire - WuXi Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "Morgan Stanley expects WuXi Biologics to see breakthrough next year, sets target price at HK$57, recommends overweight",
+                            "source":  "etnet",
+                            "sourceUrl":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b3312d1ea0a4c7ea7fed9f510276a0c\u0026url=https%3a%2f%2fwww.etnet.com.hk%2fwww%2feng%2fstocks%2frealtime%2fquote_news_detail.php%3fsection%3dresearch%26newsid%3d20261227399%26code%3d2269\u0026c=14351000200255018232\u0026mkt=en-us",
+                            "date":  "2026-12-27",
+                            "read":  "1 min",
+                            "dek":  "ET Net News Agency reported on the 28th that Morgan Stanley\u0027s research report stated WuXi Biologics (02269) has signed a commercial supply agreement with clinical-stage biotech company Bicara ...",
+                            "body":  [
+                                         "ET Net News Agency reported on the 28th that Morgan Stanley\u0027s research report stated WuXi Biologics (02269) has signed a commercial supply agreement with clinical-stage biotech company Bicara ...",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
                         }
 }

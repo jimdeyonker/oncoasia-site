@@ -126,5 +126,13 @@
         "matched":  "wire-5fb31804c3",
         "jaccard":  0.333,
         "at":  "2026-12-29T00:07:30.6242575+00:00"
+    },
+    {
+        "title":  "Morgan Stanley expects WuXi Biologics to see breakthrough next year, sets target price at HK$57, recommends overweight",
+        "src":  "etnet",
+        "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b3312d1ea0a4c7ea7fed9f510276a0c\u0026url=https%3a%2f%2fwww.etnet.com.hk%2fwww%2feng%2fstocks%2frealtime%2fquote_news_detail.php%3fsection%3dresearch%26newsid%3d20261227399%26code%3d2269\u0026c=14351000200255018232\u0026mkt=en-us",
+        "matched":  "wire-ad5dd3e2cc",
+        "jaccard":  0.35,
+        "at":  "2026-12-29T01:54:37.2416966+00:00"
     }
 ]
