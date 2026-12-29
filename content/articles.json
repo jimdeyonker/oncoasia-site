@@ -12487,6 +12487,11 @@
                                                       "source":  "Pharmabiz",
                                                       "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b33d90256a949caab3688c7a67481ef\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
                                                       "date":  "2026-12-29"
+                                                  },
+                                                  {
+                                                      "source":  "Pharmabiz",
+                                                      "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b33e3cfac5748baaabd65d610866c2d\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
+                                                      "date":  "2026-12-29"
                                                   }
                                               ]
                         },
@@ -13079,5 +13084,41 @@
                                                       "date":  "2026-12-29"
                                                   }
                                               ]
+                        },
+    "wire-16edf35e8a":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Big Pharma Is Making a $162 Billion Bet on China. Washington May Be About to Pull the Plug.",
+                            "source":  "24/7 Wall St.",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ29Fd3ZrSTFpVFktN2tBbS1ieVN3OWo1OXZ6RkxXRjFxTC01SEprNGE2S0dVeGFaaWl0eFNtUEdFYXlMTWU0NUJWNVRjb2lrWmstQWlTcU9ldzJURmo2TVRvZHZkbFlDQ2N5c2prSGtfRXJuZ2p1RGdKc3V6MF8xa3A2dExucGNTSm5scTJ6a2s5QzVacUFOVHJqeE9UNzhxZ054U1A4V2x4UV9xdWxhXzlVNjRYMzQ1TnBZNml2NS1SWDhMemZCNXhPbXk?oc=5",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "Big Pharma Is Making a $162 Billion Bet on China. Washington May Be About to Pull the Plug. 24/7 Wall St.",
+                            "body":  [
+                                         "Big Pharma Is Making a $162 Billion Bet on China. Washington May Be About to Pull the Plug. 24/7 Wall St.",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-70b0a1a70e":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "The Coming AI Biotech Revolution",
+                            "source":  "Life Science Leader",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQjZFNmJLQWtlTEd2NUVwbkhhUU15Y0R6cWg4cURiZHFrdU9qVXU2MVk4OGFYN1ptXzFtNHVpSWRxbnhIRmlXZUtUQ3VVNUVoT1Q3TF8yanQwRFJISFd1TVlZcEZTTlRGLXkzZXREUXBtelRtX1ZUM2RhamNlS3h1NA?oc=5",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "The Coming AI Biotech Revolution Life Science Leader",
+                            "body":  [
+                                         "The Coming AI Biotech Revolution Life Science Leader",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
