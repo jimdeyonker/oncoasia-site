@@ -12625,5 +12625,41 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-8802ebc9d4":  {
+                            "eyebrow":  "Wire - Hengrui Pharmaceutical",
+                            "sourceType":  "thirdparty",
+                            "title":  "Hengrui Pharma Wins Clinical Trial Approvals for Two Drug Candidates",
+                            "source":  "www.marketscreener.com",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdXlIV0dKMDlXTzYzYzlUQzNiOVBmNmUzRnI4UkVmeEFMRjhYMUFvbW56cEJkdmNFZ0VuSHlWU2d6VXlTMFNKZzV0MUV0WGl4bi12VUJXeXNPQVlpS1V0clNwZENXd0g2TkNqRlFIS3JsZVhDOU9GNXpjR0dRV3BDWjd4dF9nVk1VVlhGbG5qMXBXNVhVRW5LMkVJOFd0enZqX3dKajZiZEVvOXJoYUNnM2VSaW0tNmFzVzd2Z1RR?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "Hengrui Pharma Wins Clinical Trial Approvals for Two Drug Candidates www.marketscreener.com",
+                            "body":  [
+                                         "Hengrui Pharma Wins Clinical Trial Approvals for Two Drug Candidates www.marketscreener.com",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-0ac30c3187":  {
+                            "eyebrow":  "Wire - NMPA oncology approval",
+                            "sourceType":  "thirdparty",
+                            "title":  "HUTCHMED to present positive Phase III lung cancer data at ESMO 2026",
+                            "source":  "scanx.trade",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY01ycG5qcDN4bTNxbThGeVNKcDZEaGFab3llaXdPWWVpS2lZR1pKUjlaeUpLT083MHhZWVpoazJKMXNWYU5mMEtISHpDNmVoMEd4U2ZIenlBZVBsU3l5eU9qWW5KSF9NNHdMT2FlQ1h1X1BsM2x1aXVCVFZLaGxac0lWblo0LXFvMTdoVWd5MUVoX0R3Tk4xVTE5b05QLUNTeHdpd19VMEpzY0R3QWpSeEN5b0FnM0pRZjVV?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "HUTCHMED to present positive Phase III lung cancer data at ESMO 2026 scanx.trade",
+                            "body":  [
+                                         "HUTCHMED to present positive Phase III lung cancer data at ESMO 2026 scanx.trade",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "policy"
+                                         ],
+                            "wire":  true
                         }
 }
