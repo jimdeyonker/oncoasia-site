@@ -12467,6 +12467,11 @@
                                                       "source":  "Pharmabiz",
                                                       "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b33a693aa9e40e891ebe8ffe05ddc7b\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
                                                       "date":  "2026-12-29"
+                                                  },
+                                                  {
+                                                      "source":  "Pharmabiz",
+                                                      "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b33b5ca6eaa45999b567e062ddc9f31\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
+                                                      "date":  "2026-12-29"
                                                   }
                                               ]
                         },
@@ -12935,6 +12940,60 @@
                                      ],
                             "sections":  [
                                              "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-4c765d3ae3":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Journey Medical Corporation Expands Exclusive License",
+                            "source":  "GlobeNewswire",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMinAJBVV95cUxQREpreDBPR014V2N4SHA2SENZWGhQU3RtVUxPZjM4NVhMSGJES2NYSGpSUEliWG05eGItYm1Xc29FWFVrSEpuT0tFRW96cDhhTks3MEhXLThEQlhKSktNTklmT3lmUUxnQ2VKeHBrSHAxSUpnRXNYSDZlTXZlTlVVMENRRlVZUmYtWFN5a0E3RE5XM3B6aFkxN0Nmb01sUEJzWUNFYk5QSU1PMkZnYUNWOWlRYmRaQ3dtMHExcFUxZGZYZlZJYWtBWl81aGhwSHVUS2t2bGRTTnA3aGg2a1o4bjhXVFViVmtmX2QzNE9WTmFIS2gyRkxrbVNMTDRzYlllc1h3MDBIYW5TR3JTYkRjbHZUSFZTdUlLbndtcg?oc=5",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "Journey Medical Corporation Expands Exclusive License GlobeNewswire",
+                            "body":  [
+                                         "Journey Medical Corporation Expands Exclusive License GlobeNewswire",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-658cb0e787":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "China nets over half of global drug-licensing value as pharma commits $162B",
+                            "source":  "Dealroom",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc29JV2g0azE3bnZtVlpoUkdVSHRFMk9CaUdueDVQTzN4YUp2Ukp2akNFRVo0UEo4enI4aGFZcFhMZlFBLXQ1cWlSN2o5MmJjbGI1U3AyOGtHaWp4TnNTNzFLZkg4eFY1cEV1MC1WaHlJOFNKbmowdzYyUlhZSjRkTzMxVUNpUmh1QVBSRHlOV1RPdkp1VkY5eTJCOTRzLTR3T3Yxb2I5SXpZNm9B?oc=5",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "China nets over half of global drug-licensing value as pharma commits $162B Dealroom",
+                            "body":  [
+                                         "China nets over half of global drug-licensing value as pharma commits $162B Dealroom",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-47c81fa29b":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Global drugmakers turn to China for new medicines as licensing deals surge",
+                            "source":  "PRESS Insider",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSUdaX1NpeXE5aC1zbFBEZ0ZhOW4zTDRBdzIxYVZKVUs0dDU2c0VKeHJHR0poelVBSno3NnRGY2xwS1VISHpUeXR4b0FTNURmYkpJXzRPSEprcG1MdUJmb29LeG56TGFiQ1luQkp1TFJBZXRUM3UzSFBaVGQ5RWFMbFR1RjRucU0yenFaLQ?oc=5",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "Global drugmakers turn to China for new medicines as licensing deals surge PRESS Insider",
+                            "body":  [
+                                         "Global drugmakers turn to China for new medicines as licensing deals surge PRESS Insider",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
                                          ],
                             "wire":  true
                         }
