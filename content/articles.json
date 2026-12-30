@@ -13714,5 +13714,41 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-bb68473493":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "American patients could pay the price for China biotech restrictions | Opinion",
+                            "source":  "The Detroit News",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOGxvZEhyak5DbGdSLTdycXhnOUozUDFZMUFJWWhNSk02dFFOb1ZiT19BeVYtY2R4UWpDMllEN1FjS0RCMmJOVGpYeWc1eURIaTBvVzZ4OU9CQ2R1a2hybldlc0Q1Mm5rQnA2VW5UcF9VbElwdV9mLUhnUmZCRndndWdzSUdmVVRuOVNTNUNpemVQem9jekJyam9VQW1PTmRuOTlLeEFJSmRJYVZYNDZKZHNwTTRzZG40WnROVVBoNGRiUEQ4aE5XamtB?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "American patients could pay the price for China biotech restrictions | Opinion The Detroit News",
+                            "body":  [
+                                         "American patients could pay the price for China biotech restrictions | Opinion The Detroit News",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-e3c222a621":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Israeli regulator clears Alpha Tau’s Alpha DaRT for pancreatic cancer",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbkxYMXYwY2ZUM2xzT2lOZnBKOWVzZEdHQjFRNzFQYXg0OFJud1MxV2VxY2xoc1RhdGZzZ09hSzdyeEN2SDhrbXJCUHc0c0pqWnlIYnYxX20zVTVvempxM3JoVS1oTlFSNk1FOWk5VFRUMlNLdHZCbkM5M3lTMDR2NThnS0txNWpKUjZaUlJONlUzMDdmNkRuUWxTYTY?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "Israeli regulator clears Alpha Tau’s Alpha DaRT for pancreatic cancer 더파마뉴스",
+                            "body":  [
+                                         "Israeli regulator clears Alpha Tau’s Alpha DaRT for pancreatic cancer 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
