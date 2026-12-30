@@ -13480,5 +13480,23 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-abbefba658":  {
+                            "eyebrow":  "Wire - Hengrui Pharmaceutical",
+                            "sourceType":  "thirdparty",
+                            "title":  "Hengrui sheds FDA warning letter as liver cancer combo awaits 4th decision",
+                            "source":  "Korea Biomedical Review",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMibkFVX3lxTE40LVhJT0g3ODNhQ1dXQlJQV1ZRal9VbnNYQS0tUko4WVhKaVJFV0F5R0xnRUJMWEdJS18tWFo2QndYTVk1YzdXWU9Vb1VhTVBXVUNraWMwYk5SNXBkU0xoSVpDS2xHLTA1TWtSaWhR0gFyQVVfeXFMUEstYkxUMzJDdU5IWk9BRDhFMnVyUmg3WGxWTHRvMUZCMkUwZkdMendVNU5jVUxkYm1LWmRONFpuTHpza0VfaHEwSklWQlFPbmJ6elhGbmFmOUR6RF9SczNKUXRXa2N3OEtHOXR5U0ItR1JB?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "Hengrui sheds FDA warning letter as liver cancer combo awaits 4th decision Korea Biomedical Review",
+                            "body":  [
+                                         "Hengrui sheds FDA warning letter as liver cancer combo awaits 4th decision Korea Biomedical Review",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
                         }
 }
