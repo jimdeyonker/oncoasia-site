@@ -13552,5 +13552,23 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-a336ff3ba8":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Biotech\u0027s Record Year: Feuerstein Says 2027 Hinges on Moderna\u0027s Next Readout, a Caretaker FDA and a Democratic Congress",
+                            "source":  "BigGo Finance",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yRzBFWmFvOWY4aWd6MW1tZ1RVUkRzNUY1QzV5b0c0OEhqVlFvak1XWjZ1R3JsSHRjZnpmeG41WjhhR29qSkJhMDFJZFAyMGZYelEtUkFyLWk2TVk?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "Biotech\u0027s Record Year: Feuerstein Says 2027 Hinges on Moderna\u0027s Next Readout, a Caretaker FDA and a Democratic Congress BigGo Finance",
+                            "body":  [
+                                         "Biotech\u0027s Record Year: Feuerstein Says 2027 Hinges on Moderna\u0027s Next Readout, a Caretaker FDA and a Democratic Congress BigGo Finance",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
