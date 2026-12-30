@@ -13401,5 +13401,41 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-a357f8820a":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Chinese biotech Everest Medicines licenses SCT650C IL-17A antibody for Greater China",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3lhbzJPN3ZycUMyY2RQeWJJMjNZSndpZzY2dTVMTWJuVVBWMWE0b0Q4SXBpOFgwdDBqa1hlMVBuWjNxTXVZRWtMUl9QaTJXTTRvRllaZE9XOW1fR1kyd0tjRDZDQTl4bU55R3Y3c01FRmtOSmFRTmRtS2JESV9YdFBkWkZpRTViVjhvMWwxZXotQQ?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "Chinese biotech Everest Medicines licenses SCT650C IL-17A antibody for Greater China 더파마뉴스",
+                            "body":  [
+                                         "Chinese biotech Everest Medicines licenses SCT650C IL-17A antibody for Greater China 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-6e221b6978":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Korean medical institute licenses spine surgery planning software to Animedi Solution",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNFEyX3laU042a2lyT1l0eG42a3VvUnFNcm8xX0dhd0NWUTc2dmppZUlyN2h5N3plN2dJVnBDNllPRGs1b1FhUU1NMEowd1JNbHdvMlVZS2tqM2VNT2VXNTY5QTVoYmFHcFZPZFVIcDZMNGszZ19nQ3JvUGx1cnpZOUtGWmlQWkpnUnh0VQ?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "Korean medical institute licenses spine surgery planning software to Animedi Solution 더파마뉴스",
+                            "body":  [
+                                         "Korean medical institute licenses spine surgery planning software to Animedi Solution 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }

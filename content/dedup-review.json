@@ -182,5 +182,13 @@
         "matched":  "wire-5e90f71f05",
         "jaccard":  0.32,
         "at":  "2026-12-29T23:58:21.5574528+00:00"
+    },
+    {
+        "title":  "Chinese biotech Everest Medicines licenses SCT650C IL-17A antibody for Greater China",
+        "src":  "더파마뉴스",
+        "url":  "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3lhbzJPN3ZycUMyY2RQeWJJMjNZSndpZzY2dTVMTWJuVVBWMWE0b0Q4SXBpOFgwdDBqa1hlMVBuWjNxTXVZRWtMUl9QaTJXTTRvRllaZE9XOW1fR1kyd0tjRDZDQTl4bU55R3Y3c01FRmtOSmFRTmRtS2JESV9YdFBkWkZpRTViVjhvMWwxZXotQQ?oc=5",
+        "matched":  "wire-5821a25b31",
+        "jaccard":  0.333,
+        "at":  "2026-12-30T06:32:12.2303046+00:00"
     }
 ]
