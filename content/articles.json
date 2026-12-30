@@ -13588,5 +13588,23 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-fb33568d83":  {
+                            "eyebrow":  "Wire - NMPA oncology approval",
+                            "sourceType":  "thirdparty",
+                            "title":  "HUTCHMED secures US FDA orphan drug status for AIHA treatment",
+                            "source":  "scanx.trade",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGN0NXJQT2t1Z0hPTUJUbTJZM2FqNUZjVHVUM0JMSGFUZjRwTlZJcm10U1hwdTVyMm40QjBNTndzWm5HaldONVRISTNlSURVRzNmdlpMUFhvVTl0U3FEZ2gtUFJiZkFJYkhXSnlPOTAwLUVEMXJncmN1M0Q3S2JOMzBEbXM1QnFvcnh4cEoteklUNWpRZjlhY2lGN3hVcl9fdlJ6VTcycms5Z2RJOVUwU3NLcTQ?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "HUTCHMED secures US FDA orphan drug status for AIHA treatment scanx.trade",
+                            "body":  [
+                                         "HUTCHMED secures US FDA orphan drug status for AIHA treatment scanx.trade",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "policy"
+                                         ],
+                            "wire":  true
                         }
 }
