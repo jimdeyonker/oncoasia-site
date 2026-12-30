@@ -13750,5 +13750,23 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-6f2d4798fe":  {
+                            "eyebrow":  "Wire - Innovent Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "Signet SIGX1094 shows ovarian signal, lung Phase 2/3 cleared",
+                            "source":  "AI Weekly",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYlBZTmo0NmJDWThaMjNuODcwNGtlVzIwd0dtNUg4VzY5bkFJRU9PZ3EwVmpTWVNsR1dKZDcwNXRKSGg3WHVwMm42UTdMeDQxVW9EQ0N0Q284NzlPVUU3cWhudE0xWjlFSVViUzM3REwtekdfZEZTV0hFN0RQT0VIUzJVdnZWSi1ZU2FrbGlR?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "Signet SIGX1094 shows ovarian signal, lung Phase 2/3 cleared AI Weekly",
+                            "body":  [
+                                         "Signet SIGX1094 shows ovarian signal, lung Phase 2/3 cleared AI Weekly",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
                         }
 }
