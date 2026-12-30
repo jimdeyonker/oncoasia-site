@@ -13660,5 +13660,41 @@
                                              "thirdparty"
                                          ],
                             "wire":  true
+                        },
+    "wire-1897eb6823":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "J\u0026J to carry out $5.5 billion settlement of baby powder ovarian cancer claims",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQckd6dWw5TE1hM0dJNEN3T1dtc0ZkLVF0R182SGIwWGMwSnR1STRGeXMyNGh4OG1HdEcxVlVObEZraUZibkF0MTM1Z0Q5WWdKWEZqWjNxNFo1em9PMXdGN1hXXzY3T2h5aGZLQjNvRDY2OXFaYzVEbmNnRzhoVi1uaVRIRDMwQWpWMFp5dTVkX09mZw?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "J\u0026J to carry out $5.5 billion settlement of baby powder ovarian cancer claims 더파마뉴스",
+                            "body":  [
+                                         "J\u0026J to carry out $5.5 billion settlement of baby powder ovarian cancer claims 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-fc7e5f4304":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Mabworks and Kyinno Biotechnology Announce License Agreement With Bravera Bio",
+                            "source":  "Cooley",
+                            "sourceUrl":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b3572dc128449078662e49dc41b086b\u0026url=https%3a%2f%2fwww.cooley.com%2fnews%2fcoverage%2f2026%2f2026-12-30-mabworks-and-kyinno-biotechnology-announce-license-agreement-with-bravera-bio\u0026c=14775709298806063858\u0026mkt=en-us",
+                            "date":  "2026-12-29",
+                            "read":  "1 min",
+                            "dek":  "Under the agreement, Mabworks and Kyinno Biotechnology granted Bravera Bio an exclusive, sublicensable worldwide license to develop, obtain regulatory approvals for, manufacture and commercialize ...",
+                            "body":  [
+                                         "Under the agreement, Mabworks and Kyinno Biotechnology granted Bravera Bio an exclusive, sublicensable worldwide license to develop, obtain regulatory approvals for, manufacture and commercialize ...",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
