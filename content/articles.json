@@ -13606,5 +13606,23 @@
                                              "policy"
                                          ],
                             "wire":  true
+                        },
+    "wire-51f88442d6":  {
+                            "eyebrow":  "Wire - Innovent Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "Lilly’s dealmaking engine tops $75B in 2026",
+                            "source":  "BioWorld News",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLWJpd3FDNmtaUlNTMFVSbVYxNmpsMnRCWE00Um1ELS05dzc0NktaZHY2SnBCTnNoaUFyV2xNM083MjU4UHp3N0NfMGRLd2xCMzJjMFpSc1d6RHRoN3pwdmtfUEtkYV9Rb2FuaW1ObW90V3IwdkFQS2xZcjI1akhZaWY2QngxMkRKTmc?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "Lilly’s dealmaking engine tops $75B in 2026 BioWorld News",
+                            "body":  [
+                                         "Lilly’s dealmaking engine tops $75B in 2026 BioWorld News",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
                         }
 }
