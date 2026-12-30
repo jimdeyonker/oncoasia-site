@@ -190,5 +190,13 @@
         "matched":  "wire-5821a25b31",
         "jaccard":  0.333,
         "at":  "2026-12-30T06:32:12.2303046+00:00"
+    },
+    {
+        "title":  "Moderna wins U.S. appeal over COVID vaccine LNP patent liability",
+        "src":  "더파마뉴스",
+        "url":  "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmE1d2RNYzF6d0tMb0RQa25xWHNXR0o0MXNxQlpuaUMxMVo4b09HZnpsVS1QTE1fcWloVUtVUzB6NkdsVnhObzFOb1pFTnY1X1hfbWhzNFZUblN2cU9hd1VicUsxREZYTVV1MEFOOE1lYzBFZ0xWckNZb2F1cTIwaEdjUzNldmtnelI2ZFR5bFVYdw?oc=5",
+        "matched":  "wire-7537e5750a",
+        "jaccard":  0.333,
+        "at":  "2026-12-30T07:49:56.3373159+00:00"
     }
 ]

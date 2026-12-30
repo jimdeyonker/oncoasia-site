@@ -12058,7 +12058,14 @@
                             "sections":  [
                                              "thirdparty"
                                          ],
-                            "wire":  true
+                            "wire":  true,
+                            "alsoCoveredBy":  [
+                                                  {
+                                                      "source":  "Voice of Healthcare",
+                                                      "url":  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0I5Tkp4ck9QMjJKOUpVeUItZlVwb2hnMEVRVXVfZllwSW5lMFFhZ0dlQ1FRT0dUU3JvNU1BT3VaODNmWmZLdUVlWlVBRWhzRURPR2c3cVJxOGpCUFZweXdVbjcwOTlqX2xhd0cydkh3YnZDcnZlQUZJd0huNWp0SVJYMkM?oc=5",
+                                                      "date":  "2026-12-29"
+                                                  }
+                                              ]
                         },
     "wire-31b8fef5bb":  {
                             "eyebrow":  "Wire - Hengrui Pharmaceutical",
@@ -13431,6 +13438,24 @@
                             "dek":  "Korean medical institute licenses spine surgery planning software to Animedi Solution 더파마뉴스",
                             "body":  [
                                          "Korean medical institute licenses spine surgery planning software to Animedi Solution 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-9149fc05ba":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Moderna wins U.S. appeal over COVID vaccine LNP patent liability",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSmE1d2RNYzF6d0tMb0RQa25xWHNXR0o0MXNxQlpuaUMxMVo4b09HZnpsVS1QTE1fcWloVUtVUzB6NkdsVnhObzFOb1pFTnY1X1hfbWhzNFZUblN2cU9hd1VicUsxREZYTVV1MEFOOE1lYzBFZ0xWckNZb2F1cTIwaEdjUzNldmtnelI2ZFR5bFVYdw?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "Moderna wins U.S. appeal over COVID vaccine LNP patent liability 더파마뉴스",
+                            "body":  [
+                                         "Moderna wins U.S. appeal over COVID vaccine LNP patent liability 더파마뉴스",
                                          "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
                                      ],
                             "sections":  [
