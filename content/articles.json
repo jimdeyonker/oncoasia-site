@@ -13462,5 +13462,23 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-c50cc87207":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Korean biotech Oscotec says new SKI-O-703 formulation failed bioequivalence test",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUFp2NTZ4UVh3V0xXM1JGV2FsMUFPNDZ6VEZBcDRkaXphMVRRaktMd0JTYkdEWlN4SmFMVFB1V0RBSF9fS1ZLUGx5cTcyM19MWEJUWV9RdVlha0YwWkZRekpVdktkMFJMY01aQWRhU3hjd2liY1l2M05QbWNLNWZqcVpDbVVUS0Z1?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "Korean biotech Oscotec says new SKI-O-703 formulation failed bioequivalence test 더파마뉴스",
+                            "body":  [
+                                         "Korean biotech Oscotec says new SKI-O-703 formulation failed bioequivalence test 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
