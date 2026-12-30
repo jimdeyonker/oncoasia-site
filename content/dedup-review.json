@@ -198,5 +198,13 @@
         "matched":  "wire-7537e5750a",
         "jaccard":  0.333,
         "at":  "2026-12-30T07:49:56.3373159+00:00"
+    },
+    {
+        "title":  "China selects 45 antibody drug products in first national bulk-buying tender",
+        "src":  "더파마뉴스",
+        "url":  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRFRJaVlfZzVXdm1ucDZJdV9rNEpmRHNjSko2S0VWaWdhRzVlRTQ0VHRNQ2VncmhmX0IxOFZHRTNhTlRoTEc3SG5YMWlxS2NKdFVqX2lUb3VWMHlpQ1lHRldEWXA1TERRZWJtZF9IMmZnV0QyZ0lFM0xlVWh5YUltVzNLTFMycWxrcFItZnNLdzJPM2R3eDc5dHdQcVA?oc=5",
+        "matched":  "wire-a1c3602f02",
+        "jaccard":  0.412,
+        "at":  "2026-12-30T21:47:27.1598926+00:00"
     }
 ]

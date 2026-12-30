@@ -13696,5 +13696,23 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-02449a3255":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "China selects 45 antibody drug products in first national bulk-buying tender",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRFRJaVlfZzVXdm1ucDZJdV9rNEpmRHNjSko2S0VWaWdhRzVlRTQ0VHRNQ2VncmhmX0IxOFZHRTNhTlRoTEc3SG5YMWlxS2NKdFVqX2lUb3VWMHlpQ1lHRldEWXA1TERRZWJtZF9IMmZnV0QyZ0lFM0xlVWh5YUltVzNLTFMycWxrcFItZnNLdzJPM2R3eDc5dHdQcVA?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "China selects 45 antibody drug products in first national bulk-buying tender 더파마뉴스",
+                            "body":  [
+                                         "China selects 45 antibody drug products in first national bulk-buying tender 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
