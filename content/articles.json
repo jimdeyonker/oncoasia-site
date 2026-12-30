@@ -13534,5 +13534,23 @@
                                              "thirdparty"
                                          ],
                             "wire":  true
+                        },
+    "wire-d018c90d4c":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "The Year That Was in Biotech and What’s Ahead in 2027｜The Bio Report",
+                            "source":  "finance.biggo.com",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11SllqZVhNeWdjNl91MmR6Z3FJX09DY01jR3lnRWFJeTdSTV9FeTl2LTI0UHVXS09yajhfOXBmMDZJUjFlbTZRUG1IcnhvbmVfUFJzNlhxeDNuZkJ0WUpV?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "The Year That Was in Biotech and What’s Ahead in 2027｜The Bio Report finance.biggo.com",
+                            "body":  [
+                                         "The Year That Was in Biotech and What’s Ahead in 2027｜The Bio Report finance.biggo.com",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
