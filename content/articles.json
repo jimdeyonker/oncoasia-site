@@ -13624,5 +13624,41 @@
                                              "thirdparty"
                                          ],
                             "wire":  true
+                        },
+    "wire-62a8b289f2":  {
+                            "eyebrow":  "Wire - Endpoints News",
+                            "sourceType":  "thirdparty",
+                            "title":  "Oura refreshes registration filing months after postponing IPO",
+                            "source":  "Endpoints News",
+                            "sourceUrl":  "https://endpoints.news/oura-refreshes-registration-filing-months-after-postponing-ipo/",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "System.Xml.XmlElement",
+                            "body":  [
+                                         "System.Xml.XmlElement",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-fa22795890":  {
+                            "eyebrow":  "Wire - Simcere Pharmaceutical",
+                            "sourceType":  "thirdparty",
+                            "title":  "Will CFO Change Sinopharm Group\u0027s (SEHK:1099) Narrative",
+                            "source":  "Yahoo Finance",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPblJkMzRnWmJTYkhlMEp1QVY1RjFvQVd2ekg2c0FELVlkNVpFaFd3eTVKUHBhXzA2SXJUS3ZiUzhmRkgwbXBXY3dkLXVpYXZlZ0g3bHY2WlEwN3JkSjZ6TnljczZWN2RiS2loSnFvZFAwUEtudVJuQjZsV1ptR295bEgxSU9XcUdCYjRESl9OaXlneGhlTE5vWQ?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "Will CFO Change Sinopharm Group\u0027s (SEHK:1099) Narrative Yahoo Finance",
+                            "body":  [
+                                         "Will CFO Change Sinopharm Group\u0027s (SEHK:1099) Narrative Yahoo Finance",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
                         }
 }
