@@ -12547,6 +12547,11 @@
                                                       "source":  "Pharmabiz",
                                                       "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b3453d1feca43dcbbc618d5b471e308\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
                                                       "date":  "2026-12-29"
+                                                  },
+                                                  {
+                                                      "source":  "Pharmabiz",
+                                                      "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b346281f97f41cbab7d037dcbf9094f\u0026url=https%3a%2f%2fwww.pharmabiz.com%2fArticleDetails.aspx%3faid%3d192870%26sid%3d2\u0026c=12682236497940202158\u0026mkt=en-us",
+                                                      "date":  "2026-12-29"
                                                   }
                                               ]
                         },
@@ -13300,6 +13305,42 @@
                             "dek":  "China\u0027s first national centralized procurement of monoclonal antibody biologics opens bids in Hefei, with nearly 30 companies vying for a market exceeding 30 billion yuan finance.biggo.com",
                             "body":  [
                                          "China\u0027s first national centralized procurement of monoclonal antibody biologics opens bids in Hefei, with nearly 30 companies vying for a market exceeding 30 billion yuan finance.biggo.com",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-f5aaef4770":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Hotgen Biotech\u0027s Affiliate Yaojing Gene Licenses Heart-Targeted siRNA Drug Overseas, with $28.5 Million Upfront and Near-Term Milestones",
+                            "source":  "BigGo Finance",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hM0RFd2JuN2F5cTNnaHRGVDJCcklLWk9BRFA5NVhDbV85eU96MXpvV1RmbS14bEZGeDBEWWdYQUJPeDlrR1NsaTZsUHdmbHlQOUMxaFAtQmk1RVhpQ090MzNwck5uTzVoX0ZMSDhiNTFEVnBWT0E?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "Hotgen Biotech\u0027s Affiliate Yaojing Gene Licenses Heart-Targeted siRNA Drug Overseas, with $28.5 Million Upfront and Near-Term Milestones BigGo Finance",
+                            "body":  [
+                                         "Hotgen Biotech\u0027s Affiliate Yaojing Gene Licenses Heart-Targeted siRNA Drug Overseas, with $28.5 Million Upfront and Near-Term Milestones BigGo Finance",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-e7f03c45e0":  {
+                            "eyebrow":  "Wire - Innovent Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "Innovent’s Dual-Target Therapy for Wet AMD Accepted for Regulatory Review in China",
+                            "source":  "BioPharma APAC",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1BLbDR4ZmlGaHZnNC1WTU84Q2t2amN4M3FYeDZNdVRWOUhjRTZ2T1RjVzl0MWdnYnI3dXY2NmVSSHRmUDgzVFVKVEN4S2VHR1VlMHFXcFhRdUZpMm1EMG5yNS1lNVpsTnFCX2V2MFFMbHhFdzltUzdTMWY2cmhoMXp5eE9iNkJPTFluSS1HcW5RSHdTVFFobGt2WUZXM0tXVDA1eDhYV0haLV9FS1NYdTBaWGx4NVd3TFNodjVxSTlOaU0?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "Innovent’s Dual-Target Therapy for Wet AMD Accepted for Regulatory Review in China BioPharma APAC",
+                            "body":  [
+                                         "Innovent’s Dual-Target Therapy for Wet AMD Accepted for Regulatory Review in China BioPharma APAC",
                                          "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
                                      ],
                             "sections":  [
