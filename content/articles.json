@@ -13347,5 +13347,41 @@
                                              "thirdparty"
                                          ],
                             "wire":  true
+                        },
+    "wire-3c22abe552":  {
+                            "eyebrow":  "Wire - NMPA oncology approval",
+                            "sourceType":  "thirdparty",
+                            "title":  "China’s Biopharma Engine Keeps Accelerating: Four Drug Approvals, Advanced Biologics and a Challenge to Western Oncology",
+                            "source":  "Trial Site News",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS2JlZTJOcVE2NWRLdk5FM21ZQk5mRWFnOTFPaWFqaE5ZS3RpWlJVMG1CQ0lTVmRJdGt5UUYyOTk4NGlyRVM2bC1vb0FlVm9Db2JXTFVKaU5XaVZ0S0JFd0ZGbUJORDZURmVpSE1fSGRHcmI1RW4zQ0hCdzJyRExNNkxWNC0tR3AxRkptanNlRDZzTldvRnJOazdIZlN0QXFLOFJGQ3IzQ3VuUnRlaE5nWG5uMFpPUlRhaF9NcmFpWG14WU1EelB3N01qWElCcnVJQ0l1c2drNzFZcTlDQV84Z3VuV1NKUU9JX3NYaG9sQQ?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "China’s Biopharma Engine Keeps Accelerating: Four Drug Approvals, Advanced Biologics and a Challenge to Western Oncology Trial Site News",
+                            "body":  [
+                                         "China’s Biopharma Engine Keeps Accelerating: Four Drug Approvals, Advanced Biologics and a Challenge to Western Oncology Trial Site News",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "policy"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-a568d67a52":  {
+                            "eyebrow":  "Wire - Hengrui Pharmaceutical",
+                            "sourceType":  "thirdparty",
+                            "title":  "Ennature Bio Pharma Limited (ENNATURE.BO) cash flow",
+                            "source":  "Yahoo Finance UK",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81REZ3ZG95cTFwZ3M2Nmk1RGE5VHRiMzFRbDBKeHZhNUczUTBJUzdfMjBlbEdCWXhMVm14YkFPWS1MVWt4bG5nX3llbnZ2Q1JUZldiS0FRNFlhYUlSTW5NbVFsYjlPQlVV?oc=5",
+                            "date":  "2026-12-28",
+                            "read":  "1 min",
+                            "dek":  "Ennature Bio Pharma Limited (ENNATURE.BO) cash flow Yahoo Finance UK",
+                            "body":  [
+                                         "Ennature Bio Pharma Limited (ENNATURE.BO) cash flow Yahoo Finance UK",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
                         }
 }
