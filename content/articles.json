@@ -13383,5 +13383,23 @@
                                              "thirdparty"
                                          ],
                             "wire":  true
+                        },
+    "wire-1695fdb393":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Europe and China’s biotech bridge buckling under geopolitics",
+                            "source":  "Asia Times",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdE1ybVR0ZUR3VlRFWXBxLWNKdlRFSUVJSURjZVhfbkxrQXpkNHV5R1hHR0MyRDZDcVROVGhCVUp3aENoQkZ4Qm4yU2txaUd0akFZUHJuR3AwWlRyUUV2ZUFLTXBoV1oySUx6UGIzQVhjWVpoZ05NUmIySm1TRkh5a3FNQlptS2ZNeU9fUVdtc2Zia19h?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "Europe and China’s biotech bridge buckling under geopolitics Asia Times",
+                            "body":  [
+                                         "Europe and China’s biotech bridge buckling under geopolitics Asia Times",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
