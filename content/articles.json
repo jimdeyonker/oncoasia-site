@@ -13570,5 +13570,23 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-0ca096ddda":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "US-China competition drives APAC’s biotech evolution",
+                            "source":  "BioWorld News",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYkVnaFM3U1F1bTMzRDdSM2huTFZPdEZ1TXByUFpnM001eTBNaDltRzB1UmJyeVpUVGpjeDB3YUNqU1FTanhiLUY5QzMzWk0yTzBOSnViNkpZWFdjYWs2bzc0RGxVT0pfSXc5bWxQYVFoT3B5ZGhnQWJxM3RnLVJNX2lqSm1NMnVfTE1aRl9PLW40ZmFPWkFV?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "US-China competition drives APAC’s biotech evolution BioWorld News",
+                            "body":  [
+                                         "US-China competition drives APAC’s biotech evolution BioWorld News",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
