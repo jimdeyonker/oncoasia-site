@@ -13159,6 +13159,16 @@
                                                       "source":  "AD HOC NEWS",
                                                       "url":  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbHBabnVuVU45UDE4SGEzRkpESVZWTTJKS0hIUlVvODlrdFlQTmNTOXUtTWlKUGJCRzZGa0EwclQ1Z015LVY2YlZTSkdKSGlFaVZVVmlCSEVLamY5VUxRR3pMQ0lHUm9LRmNNUUt6ZzVlV2pVWXJaNkt0Q1lzUFUyZ2pQeExveG5wbjc4RENCMjdQTTdSMl9yeTNpX01IOXRYOGNfS3lMUGVhSXRCb2VYMjFNYUhhS2E0Z1p3?oc=5",
                                                       "date":  "2026-12-31"
+                                                  },
+                                                  {
+                                                      "source":  "grafa.com",
+                                                      "url":  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ3lKTUdmYURXcmJMUG1NZWpSNG4zbEVvMVBndG0xMHlWcVZPQngxREdnOGVwbGpMWXVHMXVfSzBQeW1mRFFYZDRDdUNlT2hSWjRSNTVVSWluanJoS0g5TGpwSnRuV2p4YmlSRUtRRlRrQWRsWk9BNTdoNUpHcUFCWGRRdlZaX21rWU0wVGV6Zw?oc=5",
+                                                      "date":  "2026-12-29"
+                                                  },
+                                                  {
+                                                      "source":  "Yahoo Finance",
+                                                      "url":  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVVBfcVplMHU5RnZrcFRmWGhmNU1TSzRYUFREcmF4UVZhQ2ttZDY2VHpfaW43MWR1U0JNN2tiYXFHMkVHX0FORkJaczd6SDJGbTNwbklEQ1diX09IcHVKTmFidXhiQXJ5M2RlMlpnTnRjT3dVSWgzZl9ndFN2UndMOVFrZ3NvSHI4ZXc5LXhEVEt5ZDNXcjF5N0RfNTE1R0gyRmVoUjFCR1FTQQ?oc=5",
+                                                      "date":  "2026-12-29"
                                                   }
                                               ]
                         },
@@ -13918,6 +13928,24 @@
                             "dek":  "Taiwan’s Foresee licenses ALDH2 activator mirivadelgat to Mitovara 더파마뉴스",
                             "body":  [
                                          "Taiwan’s Foresee licenses ALDH2 activator mirivadelgat to Mitovara 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-61be6106a3":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "China\u0027s Biotech Licensing Deals Near $190 Billion in Record Year",
+                            "source":  "Seoul Economic Daily",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcVdmT1NiYWNVZGNSWGNCZUE1MWlsbE9vS2k1aUkxbkZmS1JNYnNZeWYzY3pZM0FTeVlRTFdkUFFvY19GSWZycE10RjBOYW8zUEVEWmF6YjU0dUZNeUJoZVJObGp6M0FRMkpZTUZjVm5qVk9PdG81bE15bWhCR294RGMzb3NYb2paWTlETGFScTBXaHBpNVYyQjlSUVJhSWdLVEE?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "China\u0027s Biotech Licensing Deals Near $190 Billion in Record Year Seoul Economic Daily",
+                            "body":  [
+                                         "China\u0027s Biotech Licensing Deals Near $190 Billion in Record Year Seoul Economic Daily",
                                          "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
                                      ],
                             "sections":  [
