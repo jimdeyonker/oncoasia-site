@@ -14078,5 +14078,41 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-c302d53144":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "U.S. weighs biotech policy changes as drug licensing shifts toward China",
+                            "source":  "Traders Union",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY0tvSTRUSVJPNnJJVm81NEtuVFhCTUhiSk5rV1l4MEpYcmFBa0JfQ3hRNWlwUFJMWFlsdGtqTlh2RHpON0VWWVI2eTFBd3BCa19mTXBYNXVTQ25jUVVUMXRyTE5CRlJNazB5S1hZU3lZeTJvNnJ0OWdrSEo4cFdoc1hqbktEY01kUW1lMWJkcHRRdTQ?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "U.S. weighs biotech policy changes as drug licensing shifts toward China Traders Union",
+                            "body":  [
+                                         "U.S. weighs biotech policy changes as drug licensing shifts toward China Traders Union",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-c37d025658":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Korean biotech Oscotec warns control fight could disrupt R\u0026D",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpX3BiM3Z4X2FhODVGOUFVZU9idzNFN1dyRjBxaWNxby1QbUhzdktaaUUtTzdvOUljWm9aU3Q0RVVfMW8wak1pczktWjdSQ3VsZEFKZHE2a0tNRGhzRjYzeDBJT29fVUJpM2ZwQmdFRUZybjFNVmszdkNWN19PUQ?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "Korean biotech Oscotec warns control fight could disrupt R\u0026D 더파마뉴스",
+                            "body":  [
+                                         "Korean biotech Oscotec warns control fight could disrupt R\u0026D 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
