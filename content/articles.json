@@ -14006,5 +14006,23 @@
                                              "thirdparty"
                                          ],
                             "wire":  true
+                        },
+    "wire-b53696222c":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Indian drugmaker Zydus secures FYB206 rights in 21 European countries",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNkZnQ2VXblZEUG5KTUx5cHl6NEhRS1BBTmYtRkFXNG1lNURMa2t0cm1OaUZERDJNNHJ3QUhaTF9iS2psZk1IQmJaMzhlNkdtSlFuWWNjdnpkVzc3SnVTWUsyZFBHblNiOEc3cV9fT19GX0tQWFRtNkZ2TkFxSmY4Znh3Q3owS2dFUnlhbnpJVnNhcVV1?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "Indian drugmaker Zydus secures FYB206 rights in 21 European countries 더파마뉴스",
+                            "body":  [
+                                         "Indian drugmaker Zydus secures FYB206 rights in 21 European countries 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
