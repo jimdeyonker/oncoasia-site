@@ -14294,5 +14294,23 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-d59cff63b2":  {
+                            "eyebrow":  "Wire - BeiGene",
+                            "sourceType":  "thirdparty",
+                            "title":  "Australia eyes bigger biotech role as global industry shifts",
+                            "source":  "BioWorld News",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZG8zWXF6bDRIa0d3a0J1TVhudG1qT25VVnRub3E4Vk13c2lYb08xSDBHaUZwQ0pKZWZJQ28ycVc5TWR5OEFZMm5wVkw3Uks2QVFxaXlBOUhiTzlvM1JzcDh2d1JPYTgyWnhMMFRqVGdyV1A4azV2QndPQW5VZUZLNUR1REVHZ092WmZRc1UzTllJR3lPM2E4YmMwOWhvLXRQVHF3?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "Australia eyes bigger biotech role as global industry shifts BioWorld News",
+                            "body":  [
+                                         "Australia eyes bigger biotech role as global industry shifts BioWorld News",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
                         }
 }
