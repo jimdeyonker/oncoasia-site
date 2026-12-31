@@ -238,5 +238,13 @@
         "matched":  "wire-dc48136e46",
         "jaccard":  0.3,
         "at":  "2026-12-31T11:15:50.2296206+00:00"
+    },
+    {
+        "title":  "China’s NMPA accepts Leads Biolabs’ IND for LBL-066",
+        "src":  "BioWorld News",
+        "url":  "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVFvVHlSWjlGS2ZvNHhwb21HTFNtbm5SNHJyRkhkM1VLSWdydmhaTWxMT0dFNE1rMDFoMk8xTm5UaXl3dDBlLWhkYVBmOVJyajgxS1Rnc2tUeFpIV25lRkdHYnRxZkpDNG5vNlk2a0dmZTI2bndVVENXMnlxc2NpclVScDg3N2JLNFI5eDBGYnZRdkpZ?oc=5",
+        "matched":  "wire-f44c7fb0d0",
+        "jaccard":  0.318,
+        "at":  "2026-12-31T17:14:20.4870757+00:00"
     }
 ]

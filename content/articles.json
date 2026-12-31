@@ -14204,5 +14204,41 @@
                                              "thirdparty"
                                          ],
                             "wire":  true
+                        },
+    "wire-6bf01e35f7":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Ipsen Licenses Corellia ADC and Veraxa Biotech Partners with Johnson \u0026 Johnson on T-Cell Engagers",
+                            "source":  "GeneOnline",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOXZpeE1ncTFlSkpCNHk2SHNPM2NKQmdyNVFOc3FCdVJpSHpPOFJDVHpIcjQ4aWp0Y3FhTmtuMlU5d0pLazBRTW5NUW1kTnNBMU5XeHpSVEVzNWk0MVpaTi1uX3MtOEZlMXRCVFdWaWtoSGlxQXFROUd2VTkyQTVoU01vY2NveURvS1dhZUlQMUVMNHJ4SDd6bGt0bVlBbXkzTjdBMk1VVEF3Ukp3Z2N1R2R4aTZ2YlF5QU1ZejRIN08?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "Ipsen Licenses Corellia ADC and Veraxa Biotech Partners with Johnson \u0026 Johnson on T-Cell Engagers GeneOnline",
+                            "body":  [
+                                         "Ipsen Licenses Corellia ADC and Veraxa Biotech Partners with Johnson \u0026 Johnson on T-Cell Engagers GeneOnline",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-67fbccb99f":  {
+                            "eyebrow":  "Wire - NMPA oncology approval",
+                            "sourceType":  "thirdparty",
+                            "title":  "China’s NMPA accepts Leads Biolabs’ IND for LBL-066",
+                            "source":  "BioWorld News",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVFvVHlSWjlGS2ZvNHhwb21HTFNtbm5SNHJyRkhkM1VLSWdydmhaTWxMT0dFNE1rMDFoMk8xTm5UaXl3dDBlLWhkYVBmOVJyajgxS1Rnc2tUeFpIV25lRkdHYnRxZkpDNG5vNlk2a0dmZTI2bndVVENXMnlxc2NpclVScDg3N2JLNFI5eDBGYnZRdkpZ?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "China’s NMPA accepts Leads Biolabs’ IND for LBL-066 BioWorld News",
+                            "body":  [
+                                         "China’s NMPA accepts Leads Biolabs’ IND for LBL-066 BioWorld News",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "policy"
+                                         ],
+                            "wire":  true
                         }
 }
