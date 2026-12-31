@@ -14114,5 +14114,23 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-5a88681f68":  {
+                            "eyebrow":  "Wire - Endpoints News",
+                            "sourceType":  "thirdparty",
+                            "title":  "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
+                            "source":  "Endpoints News",
+                            "sourceUrl":  "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "System.Xml.XmlElement",
+                            "body":  [
+                                         "System.Xml.XmlElement",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
                         }
 }
