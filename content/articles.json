@@ -14168,5 +14168,41 @@
                                              "thirdparty"
                                          ],
                             "wire":  true
+                        },
+    "wire-6f35e71f44":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Chinese Biotech Rebound Sparks 2027 Hope",
+                            "source":  "Briefs Finance",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZTh0ZDYzMmlSaGFzZEFZdkdjY2pYSVNmdGhOYXVEQjBwZV9SR0x5LTRyaUYzc2o2ODk5dk9SRUlaS2ppUzVpb0NNTVdzLTdfMFhWbzZVU0hPVDY0TS1GVWN5aHZmYm9KOHh5U29tV1E1am1uNXlPRXpsc0t1RkVKbm40dUIwMndIRnc?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "Chinese Biotech Rebound Sparks 2027 Hope Briefs Finance",
+                            "body":  [
+                                         "Chinese Biotech Rebound Sparks 2027 Hope Briefs Finance",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-3af0b37483":  {
+                            "eyebrow":  "Wire - Endpoints News",
+                            "sourceType":  "thirdparty",
+                            "title":  "Seres caps 2026 with search for a new home for live biotherapeutics",
+                            "source":  "Endpoints News",
+                            "sourceUrl":  "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "System.Xml.XmlElement",
+                            "body":  [
+                                         "System.Xml.XmlElement",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
                         }
 }
