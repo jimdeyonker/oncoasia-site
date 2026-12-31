@@ -230,5 +230,13 @@
         "matched":  "wire-df302a4c9b",
         "jaccard":  0.364,
         "at":  "2026-12-31T08:35:37.6126437+00:00"
+    },
+    {
+        "title":  "Innovent Biologics, Inc. Announces Nmpa Acceptance of New Drug Application for Trastuzumab Bultecan for Her2-Expressing Platinum-Resistant Ovarian Cancer",
+        "src":  "MarketScreener",
+        "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b36395cf7ef4b90a4b1393a4a33a8a4\u0026url=https%3a%2f%2fwww.marketscreener.com%2fnews%2finnovent-biologics-inc-announces-nmpa-acceptance-of-new-drug-application-for-trastuzumab-bultecan-ce7959d9db88f424\u0026c=9325140920124993098\u0026mkt=en-us",
+        "matched":  "wire-dc48136e46",
+        "jaccard":  0.3,
+        "at":  "2026-12-31T11:15:50.2296206+00:00"
     }
 ]

@@ -14024,5 +14024,41 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-1e924a5100":  {
+                            "eyebrow":  "Wire - Akeso ivonescimab",
+                            "sourceType":  "thirdparty",
+                            "title":  "Pharma Investors Face Obesity and Cancer Tests in 2027",
+                            "source":  "Oz Arab Media",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMihAJBVV95cUxQN0pBQjNRWUlWN1RNY1ZvRkZuZ25HYnFmTk9lRnJMWDhQcVJNazFCclFRb2dNYlAyZWpMWlJwNDlmWXBqZFZUdjZOcnFpZlhwUlVmeEZvcXBFaG5peldidGhNdnU1cEdyQnlDbjNIM3l4eW1kSTkwNkIyblZLN0pPenBPMjZweDJCQ2ktLTdHSEs3a2RwLS13WmpaQ0J3YXk2OTljZC1OYml6dzVnako1VXBjVmNrOWpYUjVFWXlxMS0wTjk3Q1RtOEhTb0tzUktzLVlIaGhXZjRJRVZiOThmUWdqZWFMdHFodEdzOFJqZ0pfVG93eGl3TUV1MHBUdzBDV3BCSg?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "Pharma Investors Face Obesity and Cancer Tests in 2027 Oz Arab Media",
+                            "body":  [
+                                         "Pharma Investors Face Obesity and Cancer Tests in 2027 Oz Arab Media",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-d5c34feea6":  {
+                            "eyebrow":  "Wire - Innovent Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "Innovent Biologics, Inc. Announces Nmpa Acceptance of New Drug Application for Trastuzumab Bultecan for Her2-Expressing Platinum-Resistant Ovarian Cancer",
+                            "source":  "MarketScreener",
+                            "sourceUrl":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b36395cf7ef4b90a4b1393a4a33a8a4\u0026url=https%3a%2f%2fwww.marketscreener.com%2fnews%2finnovent-biologics-inc-announces-nmpa-acceptance-of-new-drug-application-for-trastuzumab-bultecan-ce7959d9db88f424\u0026c=9325140920124993098\u0026mkt=en-us",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "Innovent Biologics, Inc. announced that the new drug application for trastuzumab bultecan (R\u0026D code: IBI354) has been accepted and granted priority review by the Center for Drug Evaluation of the ...",
+                            "body":  [
+                                         "Innovent Biologics, Inc. announced that the new drug application for trastuzumab bultecan (R\u0026D code: IBI354) has been accepted and granted priority review by the Center for Drug Evaluation of the ...",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
                         }
 }
