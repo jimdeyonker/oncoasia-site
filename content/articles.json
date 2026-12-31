@@ -13768,5 +13768,23 @@
                                              "thirdparty"
                                          ],
                             "wire":  true
+                        },
+    "wire-77efdf8bdc":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Innovent bets on small-molecule drugs with Puhe takeover",
+                            "source":  "thebambooworks.com",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVE1TRWxaeEtqQzhBQ0RRRy1lU293VFhfVXZZT29wMWhsRGtRd0hjcFZzUVVGM3VIdVpDejJ4S3o1WGI4YVE2UGMxUThZMUR6U0pnMjY4TURsd3liWnZ5emVfVklJZ2NKZW5yenk0bmlzbGtDMFBxS05GODJFWjVKbE1PN2lNVkdYak85eQ?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "Innovent bets on small-molecule drugs with Puhe takeover thebambooworks.com",
+                            "body":  [
+                                         "Innovent bets on small-molecule drugs with Puhe takeover thebambooworks.com",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
