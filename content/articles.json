@@ -13786,5 +13786,41 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-864cfc518f":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Deals with global pharma set for record",
+                            "source":  "China Daily",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CSVlNNHJ0cFB2ai12bkFwTlBzS0t0d3UwdHR2OGlDZXEwUDl6RHlyTjNzMFlzMlVkU2RrcUg2MGZwOWUtU1FGSUhqWXVBTHBZcVhhOHdPRHM4UEpERlpMNE5iZVhSVEFrWmcybUh5RFozSXhxQ1lfQWRlS0x4QQ?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "Deals with global pharma set for record China Daily",
+                            "body":  [
+                                         "Deals with global pharma set for record China Daily",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-f44c7fb0d0":  {
+                            "eyebrow":  "Wire - NMPA oncology approval",
+                            "sourceType":  "thirdparty",
+                            "title":  "NMPA Accepts Leads Biolabs\u0027 IND Application for Innovative Trispecific Antibody LBL-066, Advancing Next-Generation 4-1BB Co-Stimulation Immuno-Oncology Pipeline Toward Clinical ...",
+                            "source":  "Markets Insider",
+                            "sourceUrl":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b35b02bd1c241bdbad8297a6f8249c6\u0026url=https%3a%2f%2fmarkets.businessinsider.com%2fnews-release%2f2026%2f12%2f31%2f3428712%2f0%2fen%2fnmpa-accepts-leads-biolabs-ind-application-for-innovative-trispecific-antibody-lbl-066-advancing-next-generation-4-1bb-co-stimulation-immuno-oncology-pipeline-toward-clinical-devel-pqz68l\u0026c=7426713188951933434\u0026mkt=en-us",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "Nanjing Leads Biolabs Co., Ltd. (\"Leads Biolabs\" or the \"Company,\" Stock Code: 9887.HK) today announced that China\u0027s National Medical Products Administration (NMPA) has accepted its investigational ...",
+                            "body":  [
+                                         "Nanjing Leads Biolabs Co., Ltd. (\"Leads Biolabs\" or the \"Company,\" Stock Code: 9887.HK) today announced that China\u0027s National Medical Products Administration (NMPA) has accepted its investigational ...",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "policy"
+                                         ],
+                            "wire":  true
                         }
 }
