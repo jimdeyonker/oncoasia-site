@@ -13888,5 +13888,41 @@
                                              "thirdparty"
                                          ],
                             "wire":  true
+                        },
+    "wire-06aee32ca0":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "China\u0027s siRNA Drug Market Insights and Future Outlook",
+                            "source":  "Spherical Insights",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWW9WTEk0aHZDRGNYYkVXTWtPQ0pTaGdvMHR1SXhXdkNta0MzRGdoWFVucEdXTDZnbFdzRzMta2xIOWI4T3hfNkZ5Rnh2akVRMmlZS05ZcmR3cGNyal9CTmpXTllGbWJFdlJtUy1JYzZTYnFDN3ZFN3lHMU1tU1l0NzVSMmdNWXdwaDVRMVJRN2IyaHBRckF1dVBPVHdhYUNnU3ZrSFBZdU5MSm1maGkwV2stb3hzanoyM05FSkZBcW9mSnRnNnJiSnRHU0FfaTNxcmpPMlVUSDVJWTBwU3E4N0lwdzFvdHd1NzR6dQ?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "China\u0027s siRNA Drug Market Insights and Future Outlook Spherical Insights",
+                            "body":  [
+                                         "China\u0027s siRNA Drug Market Insights and Future Outlook Spherical Insights",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-87f686b917":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Taiwan’s Foresee licenses ALDH2 activator mirivadelgat to Mitovara",
+                            "source":  "더파마뉴스",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU2xJaXY4WkFwUDJLRFNHVzNOQi1JQlNpMWF6bDJfbEpkc1JtQlgtRXVZblI4eC1NMVU0enhuYXVWWGRXb0lwWFY5bmhkMXphbVNfWHF4Rzd0cFhsR0h2TFozR01TYWdDcGtDY2liWVVnVFBiQVhieGZWb2t0ZHNYcWl3VDRUN2xXWWlsb3VB?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "Taiwan’s Foresee licenses ALDH2 activator mirivadelgat to Mitovara 더파마뉴스",
+                            "body":  [
+                                         "Taiwan’s Foresee licenses ALDH2 activator mirivadelgat to Mitovara 더파마뉴스",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
