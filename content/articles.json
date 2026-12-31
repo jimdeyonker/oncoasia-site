@@ -13826,7 +13826,14 @@
                             "sections":  [
                                              "policy"
                                          ],
-                            "wire":  true
+                            "wire":  true,
+                            "alsoCoveredBy":  [
+                                                  {
+                                                      "source":  "The Manila Times",
+                                                      "url":  "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNMG5YM3hHY3Y2aVVVMHdnT2R2cWJrMHFISWdQSGphUWZfbUtXSi01cWtMWU1BXzgwYWY0WldOVmRuREhDdU4zbmY5ejRnSXdzdlBjQ0NRUXZLVXB1RmFmZV9BWHhYZVJydW1lM1pkOHlLbVFoSUZqcVdKOW52ay1SbU13THEzZllHRVB5UEJVR08yYmNrT2xJbWtvcTBaemttZHFlUEJhUnlkM3picy0yNlpwaWUtcDQ5SGNocC1jZFBjdGNTTnQ5NFpsdW5zcmtnTFhjMDRmNVFtU2U3c0c1Z1FxLUkxYnZlOWVFMFZwd19BZl9oaHlGNFlSa2g5Y0pDbGVFR2NmMkFtdHdOSXJNNExEa1Z6VUNrcXl0WGI4d2hxcDVsMF91eWNIS1JhMm1NVTF1V3lLR3F6VlBTU3NZRUpZcnk4V2N0NWdSQ000alV6M2NNSzgzamRiaFJrbHctdkJTZjAyYnQ2N2hUS2h1VzVueVJvV2fSAfwCQVVfeXFMTXV1Nnpzc3ozUThtY3dKdktPYU5LNjA5dHhFYjRhMDhzaVlfRTBPQjVUTV84M2dNcTlFOWZKRjFOVGt0RmNFWW0td0tvNXpXMlJkVHp3SkZiN05DU2FBaVNIRWh6UjNRem1hamJIQk5ibFBMUFNBU29sWTl5dDAwS25KZl83eEd2Vm5samtxd0liNXNHNmRtVnhaeWJIeHpBZ1ZqREh2N0I4T1VyVUhobzNwQjBZMVBpdExEaU5IYUVGRUg4Sl85YlhJc0czTWc2RkNocU5zQWtfdm56U1lQMFZ6ZnlaSGRXSkhLaVNLMjFqbzh5M0tkcGRaN19YZXJfdWVZa2pkanVTM0wwNjZOc0hKbFJQX1ZDQ3UwUEZENzI4dDdSZEgwZ05tZlhiQWR6VlZMWXVkZWhTYWJ5cklfb256VjhfcHo4T3J5MTlkclhDa0dKOTV4U0dJeHZmekRJa0RIRHZCUkJBcjNVWDlFdHQ1MGVfVWJERzM1UnI?oc=5",
+                                                      "date":  "2026-12-31"
+                                                  }
+                                              ]
                         },
     "wire-d26afc498e":  {
                             "eyebrow":  "Wire - BeiGene",
@@ -13857,6 +13864,24 @@
                             "dek":  "Innovent Biologics (1801 HK) - Manageable VBP impact as new product ramp underpins growth Smartkarma",
                             "body":  [
                                          "Innovent Biologics (1801 HK) - Manageable VBP impact as new product ramp underpins growth Smartkarma",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-a27632ab03":  {
+                            "eyebrow":  "Wire - BeiGene",
+                            "sourceType":  "thirdparty",
+                            "title":  "HSI Closes Midday at 22,773, Up 49 pts; HSTI Closes Midday at 3,528, Up 3 pts; CMOC Up over 13%; CCB, ABC, BEIGENE, CHINA STATE CON, SINOTRANS Hit New Highs",
+                            "source":  "AASTOCKS.com",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2dOcDBvZUJoM1REU0NsTW5vVUlmMWVmMl95NjBsaXNNc3RueUQ2emw5aWwxY0J6c1ZRSnlqODdRem9ZSlh1RGMxVkVOeWpvYXgtZkRuSEJzVTNBdnlIYlJEMmZHYzVvR1FOc2VCZnVobkJGZG9Oa0lIS0t0TlVycUFCNjE?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "HSI Closes Midday at 22,773, Up 49 pts; HSTI Closes Midday at 3,528, Up 3 pts; CMOC Up over 13%; CCB, ABC, BEIGENE, CHINA STATE CON, SINOTRANS Hit New Highs AASTOCKS.com",
+                            "body":  [
+                                         "HSI Closes Midday at 22,773, Up 49 pts; HSTI Closes Midday at 3,528, Up 3 pts; CMOC Up over 13%; CCB, ABC, BEIGENE, CHINA STATE CON, SINOTRANS Hit New Highs AASTOCKS.com",
                                          "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
                                      ],
                             "sections":  [
