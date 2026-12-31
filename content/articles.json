@@ -14312,5 +14312,23 @@
                                              "thirdparty"
                                          ],
                             "wire":  true
+                        },
+    "wire-e9baca5fe2":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Larry Lei Xiao - Founder, Chairman, CEO and CSO, Innovative Cellular Therapeutics",
+                            "source":  "yespress.io",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5XM1oyT2l2ckRLdVZkd0dESkJxQXVKbE5LZ0FxUlM3Ykt0R28tam9IdzhjUEhJcXdDWGZJdUFkTGNEc0Q4ZzdrbDNn?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "Larry Lei Xiao - Founder, Chairman, CEO and CSO, Innovative Cellular Therapeutics yespress.io",
+                            "body":  [
+                                         "Larry Lei Xiao - Founder, Chairman, CEO and CSO, Innovative Cellular Therapeutics yespress.io",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
