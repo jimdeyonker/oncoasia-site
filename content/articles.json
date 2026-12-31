@@ -14132,5 +14132,41 @@
                                              "thirdparty"
                                          ],
                             "wire":  true
+                        },
+    "wire-6640ab93c6":  {
+                            "eyebrow":  "Wire - BeiGene",
+                            "sourceType":  "thirdparty",
+                            "title":  "CICC: Implementation of centralized procurement for monoclonal antibody biologics; assigns \"Outperform\" rating to BeiGene (06160) and others",
+                            "source":  "富途牛牛",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV29uYUo1TEVDdHdvM1FjdnJrWTdqYUF2ZlNzQXF3UEMtOEE1R1dLcjRCX3gxaFFWc2s4ZnA2QVpNODRKdkVjNm1YUmJmd2ttQTczdE05MW1pUjZWSTh4THlJYURucWJZQXRkUFp1amxRV1NSRnNoT3J1UDNqUDJtZ2I4OTZBT0pUNExjSV96VTg2cmhpVHh4aGdOUmkzbm1DMWtQN2RGZndUeG9qZ1NhR0lOOUI5dXp6NlRsVmVONzk2S0JzZVlkOXQ4OA?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "CICC: Implementation of centralized procurement for monoclonal antibody biologics; assigns \"Outperform\" rating to BeiGene (06160) and others 富途牛牛",
+                            "body":  [
+                                         "CICC: Implementation of centralized procurement for monoclonal antibody biologics; assigns \"Outperform\" rating to BeiGene (06160) and others 富途牛牛",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-f1666a017c":  {
+                            "eyebrow":  "Wire - Innovent Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "Innovent Biologics-B (09606.HK) saw First Beijing Investment Limited increase its holding by 76,500 ordinary shares, valued at approximately HK$6.8336 million.",
+                            "source":  "富途牛牛",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcW5BRE45YzFHME1rS3hZT1BnSjdVZEdCN0xIVzlPVGJiVU9vODV4Sjk3UXVrSHdmdXd5YmFUbDJzOTkyeXh1V05qVklXU2I0aUlPRTk5ZnV0SHk5UlZWa2xvRjZxM21BcmtWUGk4by1JSWRVYUJsX0NZNG1zYjRjMW4zRDJhT1A5RHdUc2RpSUo5V3dwYUQ0Q3FwcnRNd21UQzFLMk5rQU0tUlJIYUE?oc=5",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "Innovent Biologics-B (09606.HK) saw First Beijing Investment Limited increase its holding by 76,500 ordinary shares, valued at approximately HK$6.8336 million. 富途牛牛",
+                            "body":  [
+                                         "Innovent Biologics-B (09606.HK) saw First Beijing Investment Limited increase its holding by 76,500 ordinary shares, valued at approximately HK$6.8336 million. 富途牛牛",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
                         }
 }
