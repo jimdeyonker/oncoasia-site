@@ -13154,6 +13154,11 @@
                                                       "source":  "Contract Pharma",
                                                       "url":  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQS1hVS1UamtPT0NtUGQwOERza09fcEF0Mnl4OGtkX3lXTEd2eU1POUJLQVpyVWhlaC1pc3FUVUx6WTQ2UGh3bU13QXNPaWl3ZDd1V3AtZ1R6RUZ6MjZmUU56QkxxUmJ1Y29KY2tIc0N3S2UyRTZ4Q0FISHdGTmJGVTRuMHdBNUN5dmNqUkVrV283ekhXMEpoZHVCdVhGRjlPWF9pR1dnT2RVNy1t?oc=5",
                                                       "date":  "2026-12-29"
+                                                  },
+                                                  {
+                                                      "source":  "AD HOC NEWS",
+                                                      "url":  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbHBabnVuVU45UDE4SGEzRkpESVZWTTJKS0hIUlVvODlrdFlQTmNTOXUtTWlKUGJCRzZGa0EwclQ1Z015LVY2YlZTSkdKSGlFaVZVVmlCSEVLamY5VUxRR3pMQ0lHUm9LRmNNUUt6ZzVlV2pVWXJaNkt0Q1lzUFUyZ2pQeExveG5wbjc4RENCMjdQTTdSMl9yeTNpX01IOXRYOGNfS3lMUGVhSXRCb2VYMjFNYUhhS2E0Z1p3?oc=5",
+                                                      "date":  "2026-12-31"
                                                   }
                                               ]
                         },
@@ -13820,6 +13825,42 @@
                                      ],
                             "sections":  [
                                              "policy"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-d26afc498e":  {
+                            "eyebrow":  "Wire - BeiGene",
+                            "sourceType":  "thirdparty",
+                            "title":  "BeOne Medicines stock: TER-2013 trial registered in China",
+                            "source":  "AD HOC NEWS",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUW1VcU5leWdmRW9CZndsaVF1QWlDWEpmTEhpS2VOVmxtWG9ZaW5HZ1BJbHhiT05oaUh5c096OG9UYXNQSzBrRjhsTDNQUkRYMW9VcnNUS2QwejRjYTFsb0pxYUp5ZkJRNGxaWENRc1NnVzBFWjE4VXNNajV5Tm1ZSDN4UnliTDVXaWk0STFFcktndnJDT2Zzd0FjNDZoaVZwQ2wtS0ZIVmk1X25xRXo3SmJOWkZYZw?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "BeOne Medicines stock: TER-2013 trial registered in China AD HOC NEWS",
+                            "body":  [
+                                         "BeOne Medicines stock: TER-2013 trial registered in China AD HOC NEWS",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-ac007f4628":  {
+                            "eyebrow":  "Wire - Innovent Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "Innovent Biologics (1801 HK) - Manageable VBP impact as new product ramp underpins growth",
+                            "source":  "Smartkarma",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOX1dVREY2dWdXSFExcGZvbzNWOHFZX1Q0eXBGbVQtcjB1VDFGTERsOW5QaTdoaUJYSGFqaHJqUG5LTmVYTlVVU2VHSzVqV0xGOGNDb2NYdDNRRkZIZFJMZ2ZxSEhvOXBNZE9Od2paOG1ZTHhhc2N6SE5Na25EUWRSQ2NEd1E3SGp2LXI0bkRHVHJRNUhOSmpLSThLTkNBS1VNSzdPdWdpZHlVSE52bGlsNkItZVBxY0pjSDV2czA0Mzg3X3RVUG0tYkpOVG45bFllcTdha0NjU3RBLWpXTVJlQi1ycDVBQ1E?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "Innovent Biologics (1801 HK) - Manageable VBP impact as new product ramp underpins growth Smartkarma",
+                            "body":  [
+                                         "Innovent Biologics (1801 HK) - Manageable VBP impact as new product ramp underpins growth Smartkarma",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
                                          ],
                             "wire":  true
                         }
