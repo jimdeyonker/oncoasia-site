@@ -14060,5 +14060,23 @@
                                              "thirdparty"
                                          ],
                             "wire":  true
+                        },
+    "wire-e7b3186a3e":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Zydus inks deal with Formycon to launch cancer drug Keytruda biosimilar in 21 European markets",
+                            "source":  "Livemint",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZGZWU2JhTllDWkV1bDZNZTlncTJCQ3NuX2FKREF2TVNNd3JmVXp3YWoxRDZERDB1ZjdtOHNVUmp2TXM3QVBNeGZzYkpfVmhUbWxOdUNPVmw5dDRzRDhhbWpoMFJGUG5icGN1aVMtNkpVSlVKMmMwQkM1b1pYNmd1Ym10N0hacWdqV1BVRDZrZEFXbXktTjVYTF9mWW1VRHl6UmZvOW1vRlMwb0FHbmwyckYyVWR4bDdmU0RhYl9QVldUS3VYWDJr?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "Zydus inks deal with Formycon to launch cancer drug Keytruda biosimilar in 21 European markets Livemint",
+                            "body":  [
+                                         "Zydus inks deal with Formycon to launch cancer drug Keytruda biosimilar in 21 European markets Livemint",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
