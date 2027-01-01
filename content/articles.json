@@ -14330,5 +14330,23 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-3084781c97":  {
+                            "eyebrow":  "Wire - WuXi Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "2027 Opens Without a BIOSECURE List. What Should APAC\u0027s Contract Manufacturers Do With the Gap?",
+                            "source":  "BioPharma APAC",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNN0dfVzI1TVJuMUVhLUxZNEMtUmxmQVJ4R2l2TzdSZGtiUHhncWVPYjFuVm9Bak0zV29pQnpwWE1MTnNVWDNfbTlzX2cxMHJvc2FKTENtWFZpbmltZzM5UjFOMzBHZFlCU3p4X1lqai1feEVQVjJYQ2hidzhXanBjbnJ6VWlSWFlwdDlCRFNDcHhvTWFuaUQ4cC1qMUZDbkNGcWE1NlNYcFM4SkNkR1hucVJhaW80OElTV01MbFhyQXBWUHRmNFQ3MWtvMFVPWUZpSkE?oc=5",
+                            "date":  "2027-01-01",
+                            "read":  "1 min",
+                            "dek":  "2027 Opens Without a BIOSECURE List. What Should APAC\u0027s Contract Manufacturers Do With the Gap? BioPharma APAC",
+                            "body":  [
+                                         "2027 Opens Without a BIOSECURE List. What Should APAC\u0027s Contract Manufacturers Do With the Gap? BioPharma APAC",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
                         }
 }
