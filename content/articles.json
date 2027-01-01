@@ -14420,5 +14420,41 @@
                                              "deals"
                                          ],
                             "wire":  true
+                        },
+    "wire-d1f06b5472":  {
+                            "eyebrow":  "Wire - Hengrui Pharmaceutical",
+                            "sourceType":  "thirdparty",
+                            "title":  "Compact DNA switches boost yield for a single-target antibody | Newswise",
+                            "source":  "Newswise",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQS11aE40c2ZMQk9RcHpvSzMxZk85WUZ1aWhaUVp1eWM1TURYbnFxdzJCeW5ZZ2ZwTUtVRzFDbTMzNGF2NjVZc1ZsSWFDcTJqdElVNThKVjV1V1ZVc3RoNFJ4TUE3OHhnWVoxa2FxR09CbzBfUmlWZERRcjRPLU1oTXdNZU5RbjlydlB5bFZYRUFlTHA1ZUlXeVc0ONIBmwFBVV95cUxOQS11aE40c2ZMQk9RcHpvSzMxZk85WUZ1aWhaUVp1eWM1TURYbnFxdzJCeW5ZZ2ZwTUtVRzFDbTMzNGF2NjVZc1ZsSWFDcTJqdElVNThKVjV1V1ZVc3RoNFJ4TUE3OHhnWVoxa2FxR09CbzBfUmlWZERRcjRPLU1oTXdNZU5RbjlydlB5bFZYRUFlTHA1ZUlXeVc0OA?oc=5",
+                            "date":  "2027-01-01",
+                            "read":  "1 min",
+                            "dek":  "Compact DNA switches boost yield for a single-target antibody | Newswise Newswise",
+                            "body":  [
+                                         "Compact DNA switches boost yield for a single-target antibody | Newswise Newswise",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-6c6b18829e":  {
+                            "eyebrow":  "Wire - WuXi Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "Vicore Pharma Holding AB (publ) (VCRE) Seasonal Returns Chart - Yahoo Finance",
+                            "source":  "Yahoo! Finance Canada",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hSlZycGh5ODkzS3dOOTBmd1AtT0hGUlkteWRvaVFiLVNIbk9HdUpvZFdUcmc0ZlhfalpIT25oblRJcV9nRTl2aGVINkpHTlNRUkZZOEJ3dDBkR3h3d1IzMkZ3?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "Vicore Pharma Holding AB (publ) (VCRE) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada",
+                            "body":  [
+                                         "Vicore Pharma Holding AB (publ) (VCRE) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
                         }
 }

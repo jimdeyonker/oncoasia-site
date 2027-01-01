@@ -246,5 +246,13 @@
         "matched":  "wire-f44c7fb0d0",
         "jaccard":  0.318,
         "at":  "2026-12-31T17:14:20.4870757+00:00"
+    },
+    {
+        "title":  "Vicore Pharma Holding AB (publ) (VCRE) Seasonal Returns Chart - Yahoo Finance",
+        "src":  "Yahoo! Finance Canada",
+        "url":  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hSlZycGh5ODkzS3dOOTBmd1AtT0hGUlkteWRvaVFiLVNIbk9HdUpvZFdUcmc0ZlhfalpIT25oblRJcV9nRTl2aGVINkpHTlNRUkZZOEJ3dDBkR3h3d1IzMkZ3?oc=5",
+        "matched":  "wire-7da025b19c",
+        "jaccard":  0.385,
+        "at":  "2027-01-01T16:18:05.7508521+00:00"
     }
 ]
