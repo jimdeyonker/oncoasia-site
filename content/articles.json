@@ -14402,5 +14402,23 @@
                                              "thirdparty"
                                          ],
                             "wire":  true
+                        },
+    "wire-79fae0f521":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "ALGS Stock Rallies 16% After-Hours On $25M Cash Boost From China Hepatitis B Drug Deal",
+                            "source":  "Stocktwits",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU0VkdDUtZmMwajcwSkNrTmlUY3dpZHdTRVBmLVdmWE1xOHY0NXI1Wm5aYk9zN3ZmNnhmbXBYOVV0UXdNNlpWNjFKWlNnQTVJeUJaOVdFMWJnR0N0YnNXZ2t5amJjZDlPNEtMQmtuTUxyZm8wWmtlQnZzMllfcWdXNk1SaHlKOVJnWnhqYmVBUlhGdnBGOGhHaFg4TUdDVDFRRGJ4N1o2UGxLZ1dBYmlrR2gzUzh2THd4YzUtLVhKWXlvbHdvU0hIa19yZ3VrV09kTThrNnpWRmpnZkgyY0dad0JlYUU3NFU?oc=5",
+                            "date":  "2027-01-01",
+                            "read":  "1 min",
+                            "dek":  "ALGS Stock Rallies 16% After-Hours On $25M Cash Boost From China Hepatitis B Drug Deal Stocktwits",
+                            "body":  [
+                                         "ALGS Stock Rallies 16% After-Hours On $25M Cash Boost From China Hepatitis B Drug Deal Stocktwits",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
                         }
 }
