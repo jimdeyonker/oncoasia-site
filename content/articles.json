@@ -14348,5 +14348,59 @@
                                              "thirdparty"
                                          ],
                             "wire":  true
+                        },
+    "wire-34d4e897ed":  {
+                            "eyebrow":  "Wire - WuXi Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "Startup of the Year 2026- HanchorBio (Taiwan)",
+                            "source":  "BioSpectrum Asia",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQlNQNmctRWptUndZUXh5X2FCZ0pudVVrZFE0a3pfcXcxb1gtM3VuYUpoRlJmOFhEQVJ3bVFzd2lpVy1qekZaLUtPUlRxSHdGMHJrT2NlYk9rZzMxal9VNkJsRzAybTNwdFllcEotRjBibzhOU2ttS0l1RW9YS1pQOUw1dEFTbHVBVE5WVUZZcmxrQmhMaWpMVWFDbnBybUZ0Z2c?oc=5",
+                            "date":  "2027-01-01",
+                            "read":  "1 min",
+                            "dek":  "Startup of the Year 2026- HanchorBio (Taiwan) BioSpectrum Asia",
+                            "body":  [
+                                         "Startup of the Year 2026- HanchorBio (Taiwan) BioSpectrum Asia",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-9b17b88513":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "APAC Life Sciences 2027: The Trends Set to Shape the Industry",
+                            "source":  "BioSpectrum Asia",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzNzQlFSWTh2anFhNnRXOHd6aEgwWGlRV1VkWWppUHBJX0tCeFZSTDdvNlJDSGRQNUNKaTJQdDdCSjRRRjFNSm9KRU1iQjBrVUx5YUpFY1d3V2VCWWM0UWl2UTRiMWdIS3NhUk1tYUdGNnd3TUVNNDZlTUl3ZWt1VFBIMGx0RGQ2RUlrM2RhS3lOQ05aSVVnWDREc0dVV1B5MXg5V0I5RnJ4REhkcmJ3TkhTVFRMdw?oc=5",
+                            "date":  "2027-01-01",
+                            "read":  "1 min",
+                            "dek":  "APAC Life Sciences 2027: The Trends Set to Shape the Industry BioSpectrum Asia",
+                            "body":  [
+                                         "APAC Life Sciences 2027: The Trends Set to Shape the Industry BioSpectrum Asia",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-ece10a95be":  {
+                            "eyebrow":  "Wire - Innovent Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "Takeda Pharmaceutical Company Limited (TAK)",
+                            "source":  "Milk Road",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Xd01JX3hydmtRcV9wR1d3bHZINFJwVlRWTy1HTnhPWDk0NURVQXpEOHZhUURBOWRyQVg4RkRoZTQ1R1REMlFJ?oc=5",
+                            "date":  "2026-12-31",
+                            "read":  "1 min",
+                            "dek":  "Takeda Pharmaceutical Company Limited (TAK) Milk Road",
+                            "body":  [
+                                         "Takeda Pharmaceutical Company Limited (TAK) Milk Road",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
+                                         ],
+                            "wire":  true
                         }
 }
