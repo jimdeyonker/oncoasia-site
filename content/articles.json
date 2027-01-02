@@ -13229,6 +13229,11 @@
                                                       "source":  "Ad Hoc News",
                                                       "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b38c74427c04f3dbfe5a4ee264eb740\u0026url=https%3a%2f%2fwww.ad-hoc-news.de%2fboerse%2fnews%2fnebenwerte%2ffortress-biotech-stock-journey-medical-expands-china-license%2f70713321\u0026c=9907998521354770771\u0026mkt=en-us",
                                                       "date":  "2026-12-30"
+                                                  },
+                                                  {
+                                                      "source":  "Ad Hoc News",
+                                                      "url":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b38d059d80f44c1942a46cc48426efa\u0026url=https%3a%2f%2fwww.ad-hoc-news.de%2fboerse%2fnews%2fnebenwerte%2ffortress-biotech-stock-journey-medical-expands-china-license%2f70713321\u0026c=9907998521354770771\u0026mkt=en-us",
+                                                      "date":  "2026-12-30"
                                                   }
                                               ]
                         },
@@ -14622,6 +14627,42 @@
                                      ],
                             "sections":  [
                                              "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-f089164a85":  {
+                            "eyebrow":  "Wire - China biotech licensing deal",
+                            "sourceType":  "thirdparty",
+                            "title":  "Rejecting Chinese Breakthroughs Won’t Help Win the Biotech Race | Opinion",
+                            "source":  "Newsweek",
+                            "sourceUrl":  "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUE9NcmlEQmd2d1J2cTlsNnhSbGtEem5ndFJqU0NVdXVEVzk3akhKYmpxdlpFUk5yZ2JiQ2ZXZ3BlMkFEMDZxaFRmclA4YkRmUWs4M25hRFpoTnk4N2dHMDA1dkc1SlNnMjU2OVVmeE5qX0Uza1lPbzBTZFZ0N0tyYmdhVFVCQ2c0NEJWZF9UaGRFeElkeGN1NVpmLXVkV0V3UkxNNmplMA?oc=5",
+                            "date":  "2027-01-02",
+                            "read":  "1 min",
+                            "dek":  "Rejecting Chinese Breakthroughs Won’t Help Win the Biotech Race | Opinion Newsweek",
+                            "body":  [
+                                         "Rejecting Chinese Breakthroughs Won’t Help Win the Biotech Race | Opinion Newsweek",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "deals"
+                                         ],
+                            "wire":  true
+                        },
+    "wire-bc31f4ef7e":  {
+                            "eyebrow":  "Wire - WuXi Biologics",
+                            "sourceType":  "thirdparty",
+                            "title":  "Wuxi Biologics Revises Nomination Committee Terms on Dec. 30, 2026",
+                            "source":  "The Globe and Mail",
+                            "sourceUrl":  "http://www.bing.com/news/apiclick.aspx?ref=FexRss\u0026aid=\u0026tid=6b38d055dcbb4ea5a911964a3b5ec015\u0026url=https%3a%2f%2fwww.theglobeandmail.com%2finvesting%2fmarkets%2fstocks%2fWXIBF%2fpressreleases%2f9495235%2fwuxi-biologics-revises-nomination-committee-terms-on-dec-30-2026%2f\u0026c=17285164235161716621\u0026mkt=en-us",
+                            "date":  "2026-12-30",
+                            "read":  "1 min",
+                            "dek":  "Detailed price information for Wuxi Biologics Cay New (WXIBF) from The Globe and Mail including charting and trades.",
+                            "body":  [
+                                         "Detailed price information for Wuxi Biologics Cay New (WXIBF) from The Globe and Mail including charting and trades.",
+                                         "Discovered automatically from a news wire feed; the OncoAsia desk has not added commentary yet."
+                                     ],
+                            "sections":  [
+                                             "thirdparty"
                                          ],
                             "wire":  true
                         }
