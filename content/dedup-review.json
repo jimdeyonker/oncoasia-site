@@ -254,5 +254,29 @@
         "matched":  "wire-7da025b19c",
         "jaccard":  0.385,
         "at":  "2027-01-01T16:18:05.7508521+00:00"
+    },
+    {
+        "title":  "Rani Therapeutics Withholds 309 Shares for Javadi’s Taxes",
+        "src":  "StockTitan",
+        "url":  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTUdoRUJaTUNmSDlMUElPTG5wajhLbVliekJhOXNUR1NWaXM5UlFFTmxOZmluN3RfUFVHYXBteDdSaUZWYXBRYTVpbHN1YWt3dWZsTlhhanJsNVc5UmJfVUlBMGU4dmp1VldReV9LYTJOdUJ5UWhLY3NETmRSaHhVaE01ZF9tR09GaDhzSVhZaXFid3hubzByU0dpM1FRZ1RPYzFidjN6MkVXTkVvX2xycnBzS2RCMUdnbnVUN2ZRTUEtZw?oc=5",
+        "matched":  "wire-1f8f1be094",
+        "jaccard":  0.364,
+        "at":  "2027-01-02T01:03:20.8388293+00:00"
+    },
+    {
+        "title":  "Junshi Licenses Phase 3 CD20/CD3 Bispecific Antibody JS203 to Fosun Wanbang in China",
+        "src":  "BioPharm International",
+        "url":  "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWGdQU285aVdkYU5ySkZZWXN1MUNoOThDTllHazdVSTRfUE9GWXhVdEJ0a09VTDhWSmRTREloVXB2LTBpRXhhLWozeTMwS0xnSnhmemEzeG1sZldzY3J3WUVCTjFfdzY5b2VjTXNhQVdPN0ZLb2g0eTJ0TTh3U0hsV19tck4tNUdfbzRMRFoyUmNzb3Y0SDkzZ2JnQzVvMjlOWElXcUl5UVl0ZThNcGdzVlB3djNkSXpON21pQkhPSFJMZWE2R0E?oc=5",
+        "matched":  "wire-3c8b2714dd",
+        "jaccard":  0.375,
+        "at":  "2027-01-02T01:03:21.0270155+00:00"
+    },
+    {
+        "title":  "Journey Medical Adds China to Maruho License for $7.5 Million Upfront",
+        "src":  "TradingView",
+        "url":  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRHZMcnJCMlRvWGlhaHRjM3hPX1gtaXVZM0gzZnBYeWx1b0prUkxESndvVmtDaDlXQkVXeThCV1B6MTJGNnVDTEVFTXVINzdCX2F6TmExMEZBRklpS1FHczVsTmNaYmR1b3BUaHdVS0tRLVZwVTlLMDVuTVE0cmh6bVMtMFFTNnVaWXZYbTRIc0VUVkZIVVV2MV9HQUF5aGdXSmw3cmtKZGd6RWhud1pUZFktQ1JMMjc0Z2NnbXFRaFQzd2FJcDlpY3V3?oc=5",
+        "matched":  "wire-bc5274c3a0",
+        "jaccard":  0.385,
+        "at":  "2027-01-02T01:03:21.2591798+00:00"
     }
 ]
